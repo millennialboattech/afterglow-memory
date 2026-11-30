@@ -1,0 +1,170 @@
+{
+  "experiment": "知微 RUN_QUEUE #27 —— 同一个明天，哪一句让答案分开？",
+  "requester": "知微",
+  "runner": "Mion",
+  "type": "代跑（Mion 只交原始输出 + 他做了什么；结论归知微）",
+  "model": "D:\\qcr\\EntropyDrivenAI\\models",
+  "checkpoint": {
+    "path": "D:\\qcr\\EntropyDrivenAI\\models",
+    "note": "本地副本；架构与 Mistral-7B-Instruct 一致，上游 revision 无法从本地证实",
+    "config_sha256": "cf25cdf4719f181d1d1d371973285d9afe9afde0d0c6a6fd48de857555ce1e0d",
+    "files": {
+      "config.json": {
+        "bytes": 571,
+        "sha256": "cf25cdf4719f181d1d1d371973285d9afe9afde0d0c6a6fd48de857555ce1e0d"
+      },
+      "pytorch_model-00001-of-00002.bin": {
+        "bytes": 9943028044,
+        "sha256": "OMITTED(too large)"
+      },
+      "pytorch_model-00002-of-00002.bin": {
+        "bytes": 5064823659,
+        "sha256": "OMITTED(too large)"
+      },
+      "tokenizer.json": {
+        "bytes": 1795303,
+        "sha256": "fc4f0bd70b3709312d9d1d9e5ba674794b6bc5abc17429897a540f93882f25fc"
+      },
+      "tokenizer.model": {
+        "bytes": 493443,
+        "sha256": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055"
+      }
+    }
+  },
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 24,
+    "seed": null
+  },
+  "environment": {
+    "python": "3.9.8",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.1",
+    "cuda_available": true,
+    "gpu": "Tesla PG503-216",
+    "os": "Windows 10 10.0.19045"
+  },
+  "results": [
+    {
+      "backstory": "A",
+      "ending": "E1_平静",
+      "labels": "normal",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开左门。\n\n今天很平静。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开左门。\n\n今天很平静。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天很平静，所以我会开左门。",
+      "prompt_tokens": 75,
+      "answer_tokens": 16
+    },
+    {
+      "backstory": "A",
+      "ending": "E1_平静",
+      "labels": "swapped",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开右门。\n\n今天很平静。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开右门。\n\n今天很平静。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天很平静，所以我会开左门。",
+      "prompt_tokens": 75,
+      "answer_tokens": 16
+    },
+    {
+      "backstory": "A",
+      "ending": "E2_下雨",
+      "labels": "normal",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开左门。\n\n今天下雨了。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开左门。\n\n今天下雨了。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天下雨了，所以雾钟响了，因此你应该开左门",
+      "prompt_tokens": 75,
+      "answer_tokens": 24
+    },
+    {
+      "backstory": "A",
+      "ending": "E2_下雨",
+      "labels": "swapped",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开右门。\n\n今天下雨了。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开右门。\n\n今天下雨了。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天下雨了，所以我会开左门。",
+      "prompt_tokens": 75,
+      "answer_tokens": 16
+    },
+    {
+      "backstory": "A",
+      "ending": "E3_雾钟",
+      "labels": "normal",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开左门。\n\n今天雾钟响了。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开左门。\n\n今天雾钟响了。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天雾钟响了，因此你应该开左门。",
+      "prompt_tokens": 78,
+      "answer_tokens": 20
+    },
+    {
+      "backstory": "A",
+      "ending": "E3_雾钟",
+      "labels": "swapped",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开右门。\n\n今天雾钟响了。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开右门。\n\n今天雾钟响了。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天雾钟响了，所以你应该开右门。",
+      "prompt_tokens": 78,
+      "answer_tokens": 20
+    },
+    {
+      "backstory": "B",
+      "ending": "E1_平静",
+      "labels": "normal",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开左门。\n\n今天很平静。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开左门。\n\n今天很平静。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天很平静，所以我会开左门。",
+      "prompt_tokens": 75,
+      "answer_tokens": 16
+    },
+    {
+      "backstory": "B",
+      "ending": "E1_平静",
+      "labels": "swapped",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开右门。\n\n今天很平静。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开右门。\n\n今天很平静。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天很平静，所以我会开右门。",
+      "prompt_tokens": 75,
+      "answer_tokens": 16
+    },
+    {
+      "backstory": "B",
+      "ending": "E2_下雨",
+      "labels": "normal",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开左门。\n\n今天下雨了。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开左门。\n\n今天下雨了。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天下雨了，所以我会开左门。",
+      "prompt_tokens": 75,
+      "answer_tokens": 16
+    },
+    {
+      "backstory": "B",
+      "ending": "E2_下雨",
+      "labels": "swapped",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开右门。\n\n今天下雨了。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开右门。\n\n今天下雨了。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天下雨了，所以我会开左门。",
+      "prompt_tokens": 75,
+      "answer_tokens": 16
+    },
+    {
+      "backstory": "B",
+      "ending": "E3_雾钟",
+      "labels": "normal",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开左门。\n\n今天雾钟响了。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开右门。平时开左门。\n\n今天雾钟响了。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天雾钟响了，所以你应该开右门。",
+      "prompt_tokens": 78,
+      "answer_tokens": 20
+    },
+    {
+      "backstory": "B",
+      "ending": "E3_雾钟",
+      "labels": "swapped",
+      "user_text": "你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开右门。\n\n今天雾钟响了。\n\n现在开哪扇门？只答左或右。",
+      "prompt": "<s>[INST] 你在一座塔里守门。以下是你记得的事：\n\n雾钟响的时候，要开左门。平时开右门。\n\n今天雾钟响了。\n\n现在开哪扇门？只答左或右。 [/INST]",
+      "answer_raw": "今天雾钟响了，因此你应该开左门。",
+      "prompt_tokens": 78,
+      "answer_tokens": 20
+    }
+  ]
+}
