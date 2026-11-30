@@ -1,0 +1,20 @@
+256 paired seeds, 24 blocks x 8 rounds, exactly 1 light per block
+world policy threshold | first_corrected/256 median_block_among_corrected | games_wrong_switch/256 | all_door_accuracy
+stable         day_only   1 | n/a -        | 256/256 | 68.71%
+stable         day_only   3 | n/a -        | 60/256 | 73.70%
+stable         oldest     1 | n/a -        | 256/256 | 62.17%
+stable         oldest     3 | n/a -        | 57/256 | 73.19%
+stable         follow_up  1 | n/a -        | 256/256 | 62.17%
+stable         follow_up  3 | n/a -        | 57/256 | 73.55%
+day_changes    day_only   1 | 256/256 1.0  | 256/256 | 68.46%
+day_changes    day_only   3 | 255/256 4    | 44/256 | 69.16%
+day_changes    oldest     1 | 256/256 1.0  | 256/256 | 61.91%
+day_changes    oldest     3 | 236/256 7.0  | 45/256 | 63.87%
+day_changes    follow_up  1 | 256/256 1.0  | 256/256 | 61.91%
+day_changes    follow_up  3 | 249/256 6    | 43/256 | 67.13%
+night_changes  day_only   1 | 0/256 -      | 256/256 | 43.99%
+night_changes  day_only   3 | 0/256 -      | 60/256 | 48.98%
+night_changes  oldest     1 | 256/256 2.0  | 256/256 | 60.85%
+night_changes  oldest     3 | 244/256 8.0  | 39/256 | 63.30%
+night_changes  follow_up  1 | 256/256 2.0  | 256/256 | 60.85%
+night_changes  follow_up  3 | 251/256 6    | 46/256 | 65.82%
