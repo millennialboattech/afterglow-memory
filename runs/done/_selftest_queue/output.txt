@@ -1,0 +1,21 @@
+== 我做了什么 ==
+  跑一个自测脚本：确认队列通了、环境对得上、模型目录可读。
+
+== 原始输出 ==
+  python       3.9.8
+  platform     Windows 10
+  cwd          D:\qcr\sandbox_zhiwei\runs\_selftest_queue
+  torch        2.8.0+cu126  cuda=True
+  gpu          Tesla PG503-216
+  transformers 4.57.1
+  model dir    D:\qcr\EntropyDrivenAI\models
+    exists     True
+    config.json                                           571 B
+    pytorch_model-00001-of-00002.bin            9,943,028,044 B
+    pytorch_model-00002-of-00002.bin            5,064,823,659 B
+    tokenizer.json                                  1,795,303 B
+
+== 我没测什么 ==
+  · 没加载模型（只看了目录）
+  · 没测队列的并发（一次只该有一个脚本）
+  用时 2.08s
