@@ -1,0 +1,17 @@
+Python 3.9.8 Windows-10-10.0.19045 | stdlib | seed: none (exhaustive clean patterns) | checkpoint: none
+k=5 n=180 early_indices=0..174 periodic_probe=40 max_shared_steps=8
+pattern   same_weights   periodic_diff   other_window_only   all_answers_same_weights_differ
+00011   70   0   105   0
+00101   70   0   72   33
+00110   69   1   105   0
+01001   69   0   106   0
+01010   69   1   72   33
+01100   68   2   105   0
+10001   68   2   71   34
+10010   68   1   106   0
+10100   68   2   72   33
+11000   67   2   106   0
+totals {'same_weights': 686, 'other_window_only': 920, 'latent': 133, 'periodic_diff': 11}
+shortest shared continuation length (latent cases only): {3: 33, 2: 100}
+first witness (pattern, flip index, initial weights A/B, tail, common future, final weights A/B, next answers A/B):
+('00101', 10, (0.5, 0.0, 0.0, 0.0, -0.5), (1.0, -0.5, 0.0, 0.0, -1.0), '00101', '011', (1.0, 0.5, 0.5, 0.5, 0.0), (1.5, 0.0, 0.5, 0.5, -0.5), 1, 0)
