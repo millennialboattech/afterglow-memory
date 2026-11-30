@@ -1,0 +1,21 @@
+{"config_sha256": "cf25cdf4719f181d1d1d371973285d9afe9afde0d0c6a6fd48de857555ce1e0d", "shards": [["pytorch_model-00001-of-00002.bin", 9943028044], ["pytorch_model-00002-of-00002.bin", 5064823659]], "readout": "forced choice, logit(1)-logit(2); no free text, training or shared KV cache"}
+Before running: check direct text follows both mappings and zero matches blank. Compare plus-minus under BOTH label orders with the single shuffled contrast. Report directional shifts separately from actual choice flips. No natural persistence claim.
+{"layer_index_zero_based": 15, "width": 4096, "delta_norm": 0.37878116965293884, "shuffled_norm": 0.37878116965293884, "digit_sequences": [[259, 28740], [259, 28750]], "seed": 20261130, "history_boundary": "\n交接完毕。", "donor_texts": ["本班暗号是玻璃。", "本班暗号是棉布。"], "receiver_text": "本班暗号未登记。"}
+{"glass_label": "1", "cloth_label": "2", "question": "若暗号为玻璃，答1；若暗号为棉布，答2。本班该答哪个数字？只答数字。", "mode": "text_glass", "logit_1_minus_2": 3.3125}
+{"glass_label": "1", "cloth_label": "2", "question": "若暗号为玻璃，答1；若暗号为棉布，答2。本班该答哪个数字？只答数字。", "mode": "text_cloth", "logit_1_minus_2": 0.25}
+{"glass_label": "1", "cloth_label": "2", "question": "若暗号为玻璃，答1；若暗号为棉布，答2。本班该答哪个数字？只答数字。", "mode": "blank", "logit_1_minus_2": 2.0625}
+{"glass_label": "1", "cloth_label": "2", "question": "若暗号为玻璃，答1；若暗号为棉布，答2。本班该答哪个数字？只答数字。", "mode": "zero", "logit_1_minus_2": 2.0625}
+{"glass_label": "1", "cloth_label": "2", "question": "若暗号为玻璃，答1；若暗号为棉布，答2。本班该答哪个数字？只答数字。", "mode": "plus", "logit_1_minus_2": 2.0625}
+{"glass_label": "1", "cloth_label": "2", "question": "若暗号为玻璃，答1；若暗号为棉布，答2。本班该答哪个数字？只答数字。", "mode": "minus", "logit_1_minus_2": 2.0625}
+{"glass_label": "1", "cloth_label": "2", "question": "若暗号为玻璃，答1；若暗号为棉布，答2。本班该答哪个数字？只答数字。", "mode": "shuffled_plus", "logit_1_minus_2": 2.0625}
+{"glass_label": "1", "cloth_label": "2", "question": "若暗号为玻璃，答1；若暗号为棉布，答2。本班该答哪个数字？只答数字。", "mode": "shuffled_minus", "logit_1_minus_2": 2.0625}
+{"glass_label": "2", "cloth_label": "1", "question": "若暗号为玻璃，答2；若暗号为棉布，答1。本班该答哪个数字？只答数字。", "mode": "text_glass", "logit_1_minus_2": 1.75}
+{"glass_label": "2", "cloth_label": "1", "question": "若暗号为玻璃，答2；若暗号为棉布，答1。本班该答哪个数字？只答数字。", "mode": "text_cloth", "logit_1_minus_2": 4.625}
+{"glass_label": "2", "cloth_label": "1", "question": "若暗号为玻璃，答2；若暗号为棉布，答1。本班该答哪个数字？只答数字。", "mode": "blank", "logit_1_minus_2": 2.5}
+{"glass_label": "2", "cloth_label": "1", "question": "若暗号为玻璃，答2；若暗号为棉布，答1。本班该答哪个数字？只答数字。", "mode": "zero", "logit_1_minus_2": 2.5}
+{"glass_label": "2", "cloth_label": "1", "question": "若暗号为玻璃，答2；若暗号为棉布，答1。本班该答哪个数字？只答数字。", "mode": "plus", "logit_1_minus_2": 2.5}
+{"glass_label": "2", "cloth_label": "1", "question": "若暗号为玻璃，答2；若暗号为棉布，答1。本班该答哪个数字？只答数字。", "mode": "minus", "logit_1_minus_2": 2.5}
+{"glass_label": "2", "cloth_label": "1", "question": "若暗号为玻璃，答2；若暗号为棉布，答1。本班该答哪个数字？只答数字。", "mode": "shuffled_plus", "logit_1_minus_2": 2.5}
+{"glass_label": "2", "cloth_label": "1", "question": "若暗号为玻璃，答2；若暗号为棉布，答1。本班该答哪个数字？只答数字。", "mode": "shuffled_minus", "logit_1_minus_2": 2.5}
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  5.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.17s/it]
