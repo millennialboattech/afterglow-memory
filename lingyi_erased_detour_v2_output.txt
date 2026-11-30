@@ -1,0 +1,61 @@
+《忘了走过的路，和从没走过一样吗？》 | 凌翼 | afterglow-memory
+两种世界：TRACE=NO（物理行动不改变未来奖励法则）；TRACE=YES（行动留下逐渐衰退的外部痕迹）
+固定随机种子和潜在结果；干预仅在 t=80 一次；之后40回合无进一步强制绕路。
+五臂：baseline / remember / delete_one / rollback / omission
+因原脚本 epsilon=0.08，若 t=80 本来是探索回合则跳过；所有组使用同一批有效种子。
+指标 B2：比较未受探索指令影响的贪心偏好；不拿偏好和随机硬币比较。
+
+== 旧实验基线对照（同源随机流，默认 window=5） ==
+STABLE: 分叉=85/240  free=4.24 shadow=0.98 对齐=True
+REVERSAL: 分叉=86/240  free=4.84 shadow=1.00 对齐=True
+
+== 负对照：没有外部痕迹时，完全回滚记忆 == 未绕路且漏记 ==
+STABLE   win=2  valid=215 / 240: rollback vs omission = 0 in all 40 future decisions and records ✓
+STABLE   win=5  valid=215 / 240: rollback vs omission = 0 in all 40 future decisions and records ✓
+STABLE   win=20 valid=215 / 240: rollback vs omission = 0 in all 40 future decisions and records ✓
+REVERSAL win=2  valid=215 / 240: rollback vs omission = 0 in all 40 future decisions and records ✓
+REVERSAL win=5  valid=215 / 240: rollback vs omission = 0 in all 40 future decisions and records ✓
+REVERSAL win=20 valid=215 / 240: rollback vs omission = 0 in all 40 future decisions and records ✓
+
+== 五臂：未来40回合不同【贪心偏好】均值（均相对 baseline）==
+mode     win trace   n   remember  delete_one  rollback  omission  delete!=rollback(%)
+STABLE     2   NO   215      2.67         2.82      0.22      0.22           100.0
+STABLE     2   YES  215      7.92         9.42      4.77      0.22           100.0
+STABLE     5   NO   215      4.95         3.88      1.90      1.90           100.0
+STABLE     5   YES  215     13.60        13.50     11.24      1.90           100.0
+STABLE    20   NO   215      2.37         2.11      2.25      2.25            44.7
+STABLE    20   YES  215     15.05        14.74     14.53      2.25            44.7
+REVERSAL   2   NO   215      2.91         2.97      0.22      0.22           100.0
+REVERSAL   2   YES  215      9.01        10.47      5.74      0.22           100.0
+REVERSAL   5   NO   215      5.58         4.15      2.16      2.16           100.0
+REVERSAL   5   YES  215     15.28        15.48     12.73      2.16           100.0
+REVERSAL  20   NO   215      2.72         2.11      2.07      2.07            44.7
+REVERSAL  20   YES  215     15.80        15.34     15.25      2.07            44.7
+
+== 绕路以后【完整遗忘】vs【根本没绕路、同样漏记】：两条世界分岔吗？ ==
+mode     win trace  seeds  有偏好分歧种子  平均偏好分歧  平均实际分路  首次偏好分歧中位回合
+STABLE     2   NO    215         0 / 215           0.00            0.00         -
+STABLE     2   YES   215       117 / 215           4.73            4.35         12
+STABLE     5   NO    215         0 / 215           0.00            0.00         -
+STABLE     5   YES   215       153 / 215          11.38           10.51         10
+STABLE    20   NO    215         0 / 215           0.00            0.00         -
+STABLE    20   YES   215       165 / 215          14.76           13.60         13
+REVERSAL   2   NO    215         0 / 215           0.00            0.00         -
+REVERSAL   2   YES   215       129 / 215           5.71            5.24         13
+REVERSAL   5   NO    215         0 / 215           0.00            0.00         -
+REVERSAL   5   YES   215       164 / 215          12.87           11.89         10
+REVERSAL  20   NO    215         0 / 215           0.00            0.00         -
+REVERSAL  20   YES   215       189 / 215          15.42           14.15         15
+
+== 同一个过去，单次行为，三种遗忘；检查 t=80 奖励是否相同 ==
+STABLE win=5 TRACE=YES 即时两门奖励相同=True, n=108, rollback vs omission 后40步偏好分歧=11.93
+STABLE win=5 TRACE=YES 即时两门奖励相同=False, n=107, rollback vs omission 后40步偏好分歧=10.83
+
+== 我没回答什么 ==
+· 在 NO-TRACE 模型中等价是构造性质（同一内部状态+同一未来输入），不是实验发现的自然定律。
+· TRACE=YES 的痕迹是人为设定的改变奖励概率，不代表真实宇宙是否保留道路痕迹。
+· delete_one 只删除新事件；更新时挤掉的旧事件未恢复。rollback 则恢复整个事件列表。
+· omission 是「没绕路且漏记本轮」，不同于 baseline（没绕路且记得本轮）。
+· 智能体只看事件列表选门；外部累计奖励、身体变化、他人记忆、物理世界历史均未建模。
+· 只跑 240 个合成种子、单一 t=80、两种人为世界，不证明记忆、身份或宇宙决定论。
+不问彼岸，只问同舟。
