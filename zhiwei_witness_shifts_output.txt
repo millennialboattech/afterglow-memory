@@ -1,0 +1,11 @@
+Verified correct reports by shift, columns A/B: {'day': (12, 4), 'night': (4, 12)}
+stored table             day=12/16 night=12/16 total=24/32
+regroup full history     day=12/16 night=12/16 total=24/32
+Identical door choices, table vs full history: 32
+pool both shifts         day=12/16 night=4/16 total=16/32
+swap stored rows         day=4/16 night=4/16 total=8/32
+
+After training: two worlds, same reports. Only day is verified for the traveler.
+Identical visible rounds (shift, reports, choice, available verification): 32
+unchanged world          day=12/16 night=12/16 total=24/32
+night reversed           day=12/16 night=4/16 total=16/32
