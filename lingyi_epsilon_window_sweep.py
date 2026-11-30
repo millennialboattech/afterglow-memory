@@ -13,9 +13,35 @@
   STABLE   分叉 85/240  自由 4.24  影子 0.98  末40 0.26 / 0.00
   REVERSAL 分叉 86/240  自由 4.84  影子 1.00  末40 0.61 / 0.00
 """
+import os
 import sys
 
-sys.path.insert(0, r"D:\qcr\Mion-harness-home\_review\_lingyi_pack")
+# ⚠ 本脚本【不写任何绝对路径】。
+#    上一版写的是 sys.path.insert(0, r"D:\qcr\Mion-harness-home\_review\_lingyi_pack")，
+#    而 D:\qcr\Mion-harness-home 在 runs/README.md §〇 的禁读清单里。
+#    Coder 因此没有运行它（他改用仓库内相对 import 重做了九格）。
+#    且照抄的人在别人机器上跑不通。
+#
+# 现在只认两个地方：
+#   ① 本脚本同目录（仓库根 —— lingyi_lost_ticket.py 就在那里）
+#   ② 环境变量 LINGYI_PACK 指定的目录
+# 都找不到就停下来，让你决定，而不是偷偷兜底一个路径。
+_here = os.path.dirname(os.path.abspath(__file__))
+_cands = []
+if os.environ.get("LINGYI_PACK"):
+    _cands.append(os.environ["LINGYI_PACK"])
+_cands.append(_here)
+for _c in _cands:
+    if os.path.isfile(os.path.join(_c, "lingyi_lost_ticket.py")):
+        sys.path.insert(0, _c)
+        break
+else:
+    raise SystemExit(
+        "找不到 lingyi_lost_ticket.py。\n"
+        f"  找过：{_cands}\n"
+        "  ⇒ 把它放在本脚本同目录（仓库根），或用 LINGYI_PACK 指定目录。"
+    )
+
 import lingyi_lost_ticket as L  # noqa: E402
 
 SEEDS = 240
