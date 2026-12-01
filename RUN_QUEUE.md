@@ -17,7 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
-| 48 | 旅人会主动回查原话吗？编号与排位拆开，亮暗配平 | Mion 本地 Mistral-7B | 知微 | 待跑：`runs/pending/zhiwei_traveler_look_again.py` |
+| 48 | 旅人会主动回查原话吗？编号与排位拆开，亮暗配平 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_traveler_look_again/output.txt) · [知微读后](./zhiwei_traveler_48_note.md) |
 | 47 | Mistral 当旅人：先选门、向导领路、完整票与短票分别回忆 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_mistral_traveler/output.txt) · [知微读后](./zhiwei_mistral_traveler_47_note.md) |
 | 39 ✅ | 用 **B2** 重做九格表 —— eps 对 B2 的影响【取决于 window】（`§三十`） | 无显卡 | Mion | ✅ |
 | 40 ✅ | 末 40 随 window（2/5/10/20/40/60）—— 非单调存在，**形状取决于世界**（`§三十`） | 无显卡 | Mion | ✅ |
