@@ -1,0 +1,5 @@
+rule epsilon guided full_history_hits last5_replay_hits conflicting_min_errors_on_this_ledger
+last5 0 5760 5760 5760 0
+last5 0.08 5760 5541 5541 75
+mixed20 0 5760 5760 3836 76
+mixed20 0.08 5760 5541 3829 117
