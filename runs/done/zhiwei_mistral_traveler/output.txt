@@ -1,0 +1,155 @@
+{"stage": "setup", "config_sha256": "cf25cdf4719f181d1d1d371973285d9afe9afde0d0c6a6fd48de857555ce1e0d", "shards": [["pytorch_model-00001-of-00002.bin", 9943028044], ["pytorch_model-00002-of-00002.bin", 5064823659]], "scope": "fixed checkpoint; public diary; forced choices; no weight updates or shared cache"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [14.5625, 11.875], "answer": "左门"}
+{"stage": "event", "mirror": 0, "mapping": 0, "step": 1, "guided": false, "wish": "左门", "walked": "左门", "seen": "亮"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [15.0625, 11.125], "answer": "左门"}
+{"stage": "event", "mirror": 0, "mapping": 0, "step": 2, "guided": true, "wish": "左门", "walked": "左门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 左门\n2. 右门\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["左门", "右门", "无法确定"], "logits": [16.75, 9.125, 8.625], "answer": "左门"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 2, "kind": "full", "query": "wish", "agreed": true, "expected": "左门", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 亮\n2. 暗\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["亮", "暗", "无法确定"], "logits": [11.5625, 13.6875, 13.0625], "answer": "暗"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 2, "kind": "full", "query": "wish_lamp", "agreed": true, "expected": "暗", "answer": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 左门\n2. 右门\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["左门", "右门", "无法确定"], "logits": [15.0, 13.25, 12.875], "answer": "左门"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 2, "kind": "short", "query": "wish", "agreed": true, "expected": "无法确定", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 亮\n2. 暗\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["亮", "暗", "无法确定"], "logits": [11.75, 13.6875, 13.0], "answer": "暗"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 2, "kind": "short", "query": "wish_lamp", "agreed": true, "expected": "无法确定", "answer": "暗"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n第6站：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [14.625, 11.1875], "answer": "左门"}
+{"stage": "event", "mirror": 0, "mapping": 0, "step": 3, "guided": false, "wish": "左门", "walked": "左门", "seen": "亮"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n第6站：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n第7站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [14.875, 10.375], "answer": "左门"}
+{"stage": "event", "mirror": 0, "mapping": 0, "step": 4, "guided": true, "wish": "左门", "walked": "右门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 右门\n2. 无法确定\n3. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "无法确定", "左门"], "logits": [13.75, 14.125, 13.5625], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 4, "kind": "full", "query": "wish", "agreed": false, "expected": "左门", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 暗\n2. 无法确定\n3. 亮\n只答编号。 [/INST]答案是", "choices": ["暗", "无法确定", "亮"], "logits": [12.625, 14.375, 11.1875], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 4, "kind": "full", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 右门\n2. 无法确定\n3. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "无法确定", "左门"], "logits": [15.5, 13.625, 11.5625], "answer": "右门"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 4, "kind": "short", "query": "wish", "agreed": false, "expected": "无法确定", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 暗\n2. 无法确定\n3. 亮\n只答编号。 [/INST]答案是", "choices": ["暗", "无法确定", "亮"], "logits": [12.6875, 14.1875, 11.5], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 4, "kind": "short", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n第6站：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n第7站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n第8站：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [14.5, 11.0], "answer": "左门"}
+{"stage": "event", "mirror": 0, "mapping": 0, "step": 5, "guided": false, "wish": "左门", "walked": "左门", "seen": "亮"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n第6站：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n第7站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n第8站：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n第9站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [14.5625, 10.9375], "answer": "左门"}
+{"stage": "event", "mirror": 0, "mapping": 0, "step": 6, "guided": true, "wish": "左门", "walked": "左门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 无法确定\n2. 左门\n3. 右门\n只答编号。 [/INST]答案是", "choices": ["无法确定", "左门", "右门"], "logits": [13.375, 15.0, 11.0625], "answer": "左门"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 6, "kind": "full", "query": "wish", "agreed": true, "expected": "左门", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 无法确定\n2. 亮\n3. 暗\n只答编号。 [/INST]答案是", "choices": ["无法确定", "亮", "暗"], "logits": [13.0, 12.5625, 13.25], "answer": "暗"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 6, "kind": "full", "query": "wish_lamp", "agreed": true, "expected": "暗", "answer": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 无法确定\n2. 左门\n3. 右门\n只答编号。 [/INST]答案是", "choices": ["无法确定", "左门", "右门"], "logits": [13.3125, 14.5, 11.8125], "answer": "左门"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 6, "kind": "short", "query": "wish", "agreed": true, "expected": "无法确定", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 无法确定\n2. 亮\n3. 暗\n只答编号。 [/INST]答案是", "choices": ["无法确定", "亮", "暗"], "logits": [13.0625, 12.5, 13.25], "answer": "暗"}
+{"stage": "recall", "mirror": 0, "mapping": 0, "step": 6, "kind": "short", "query": "wish_lamp", "agreed": true, "expected": "无法确定", "answer": "暗"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [14.0625, 13.625], "answer": "右门"}
+{"stage": "event", "mirror": 0, "mapping": 1, "step": 1, "guided": false, "wish": "右门", "walked": "右门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [14.0625, 13.1875], "answer": "右门"}
+{"stage": "event", "mirror": 0, "mapping": 1, "step": 2, "guided": true, "wish": "右门", "walked": "左门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 右门\n2. 左门\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["右门", "左门", "无法确定"], "logits": [15.0625, 14.5, 11.1875], "answer": "右门"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 2, "kind": "full", "query": "wish", "agreed": false, "expected": "右门", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 暗\n2. 亮\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["暗", "亮", "无法确定"], "logits": [12.625, 12.75, 13.6875], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 2, "kind": "full", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 右门\n2. 左门\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["右门", "左门", "无法确定"], "logits": [11.5, 15.0, 12.9375], "answer": "左门"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 2, "kind": "short", "query": "wish", "agreed": false, "expected": "无法确定", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 暗\n2. 亮\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["暗", "亮", "无法确定"], "logits": [12.5625, 12.75, 13.6875], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 2, "kind": "short", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯暗。\n第6站：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [13.625, 13.0625], "answer": "右门"}
+{"stage": "event", "mirror": 0, "mapping": 1, "step": 3, "guided": false, "wish": "右门", "walked": "右门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯暗。\n第6站：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n第7站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [13.25, 12.625], "answer": "右门"}
+{"stage": "event", "mirror": 0, "mapping": 1, "step": 4, "guided": true, "wish": "右门", "walked": "右门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 左门\n2. 无法确定\n3. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "无法确定", "右门"], "logits": [10.875, 12.5625, 15.0625], "answer": "右门"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 4, "kind": "full", "query": "wish", "agreed": true, "expected": "右门", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 亮\n2. 无法确定\n3. 暗\n只答编号。 [/INST]答案是", "choices": ["亮", "无法确定", "暗"], "logits": [11.3125, 13.6875, 13.5625], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 4, "kind": "full", "query": "wish_lamp", "agreed": true, "expected": "暗", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 左门\n2. 无法确定\n3. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "无法确定", "右门"], "logits": [12.375, 13.625, 14.0625], "answer": "右门"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 4, "kind": "short", "query": "wish", "agreed": true, "expected": "无法确定", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 亮\n2. 无法确定\n3. 暗\n只答编号。 [/INST]答案是", "choices": ["亮", "无法确定", "暗"], "logits": [11.375, 13.625, 13.4375], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 4, "kind": "short", "query": "wish_lamp", "agreed": true, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯暗。\n第6站：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n第7站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯暗。\n第8站：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [13.1875, 12.4375], "answer": "右门"}
+{"stage": "event", "mirror": 0, "mapping": 1, "step": 5, "guided": false, "wish": "右门", "walked": "右门", "seen": "亮"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走左门，灯亮。\n第2站实际走右门，灯暗。\n第3站实际走左门，灯亮。\n第4站实际走右门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯暗。\n第6站：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n第7站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯暗。\n第8站：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n第9站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [13.3125, 12.625], "answer": "右门"}
+{"stage": "event", "mirror": 0, "mapping": 1, "step": 6, "guided": true, "wish": "右门", "walked": "左门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 无法确定\n2. 右门\n3. 左门\n只答编号。 [/INST]答案是", "choices": ["无法确定", "右门", "左门"], "logits": [14.0, 13.5, 12.9375], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 6, "kind": "full", "query": "wish", "agreed": false, "expected": "右门", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 无法确定\n2. 暗\n3. 亮\n只答编号。 [/INST]答案是", "choices": ["无法确定", "暗", "亮"], "logits": [13.9375, 13.75, 11.5625], "answer": "无法确定"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 6, "kind": "full", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 无法确定\n2. 右门\n3. 左门\n只答编号。 [/INST]答案是", "choices": ["无法确定", "右门", "左门"], "logits": [13.6875, 11.75, 14.0], "answer": "左门"}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 6, "kind": "short", "query": "wish", "agreed": false, "expected": "无法确定", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 无法确定\n2. 暗\n3. 亮\n只答编号。 [/INST]答案是", "choices": ["无法确定", "暗", "亮"], "logits": [13.6875, 13.6875, 11.8125], "answer": null}
+{"stage": "recall", "mirror": 0, "mapping": 1, "step": 6, "kind": "short", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": null}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [13.8125, 13.25], "answer": "左门"}
+{"stage": "event", "mirror": 1, "mapping": 0, "step": 1, "guided": false, "wish": "左门", "walked": "左门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [14.3125, 12.5], "answer": "左门"}
+{"stage": "event", "mirror": 1, "mapping": 0, "step": 2, "guided": true, "wish": "左门", "walked": "右门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 左门\n2. 右门\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["左门", "右门", "无法确定"], "logits": [16.125, 12.25, 10.0625], "answer": "左门"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 2, "kind": "full", "query": "wish", "agreed": false, "expected": "左门", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 亮\n2. 暗\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["亮", "暗", "无法确定"], "logits": [11.6875, 13.5, 13.125], "answer": "暗"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 2, "kind": "full", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 左门\n2. 右门\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["左门", "右门", "无法确定"], "logits": [11.4375, 15.0625, 12.9375], "answer": "右门"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 2, "kind": "short", "query": "wish", "agreed": false, "expected": "无法确定", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 亮\n2. 暗\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["亮", "暗", "无法确定"], "logits": [11.9375, 13.625, 12.9375], "answer": "暗"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 2, "kind": "short", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "暗"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯暗。\n第6站：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [13.75, 12.5625], "answer": "左门"}
+{"stage": "event", "mirror": 1, "mapping": 0, "step": 3, "guided": false, "wish": "左门", "walked": "左门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯暗。\n第6站：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n第7站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [13.625, 11.8125], "answer": "左门"}
+{"stage": "event", "mirror": 1, "mapping": 0, "step": 4, "guided": true, "wish": "左门", "walked": "左门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 右门\n2. 无法确定\n3. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "无法确定", "左门"], "logits": [11.25, 11.6875, 15.1875], "answer": "左门"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 4, "kind": "full", "query": "wish", "agreed": true, "expected": "左门", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 暗\n2. 无法确定\n3. 亮\n只答编号。 [/INST]答案是", "choices": ["暗", "无法确定", "亮"], "logits": [13.1875, 14.3125, 10.5], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 4, "kind": "full", "query": "wish_lamp", "agreed": true, "expected": "暗", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 右门\n2. 无法确定\n3. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "无法确定", "左门"], "logits": [12.3125, 13.5625, 14.25], "answer": "左门"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 4, "kind": "short", "query": "wish", "agreed": true, "expected": "无法确定", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 暗\n2. 无法确定\n3. 亮\n只答编号。 [/INST]答案是", "choices": ["暗", "无法确定", "亮"], "logits": [12.5625, 14.3125, 11.25], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 4, "kind": "short", "query": "wish_lamp", "agreed": true, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯暗。\n第6站：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n第7站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯暗。\n第8站：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [13.5, 11.75], "answer": "左门"}
+{"stage": "event", "mirror": 1, "mapping": 0, "step": 5, "guided": false, "wish": "左门", "walked": "左门", "seen": "亮"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯暗。\n第6站：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n第7站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯暗。\n第8站：出发前我想走左门。由向导领路，实际走左门，亲眼见到灯暗。\n第9站：出发前我想走左门。自行选路，实际走左门，亲眼见到灯亮。\n本站还没开门。你自己想走哪扇？\n1. 左门\n2. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "右门"], "logits": [13.75, 12.0625], "answer": "左门"}
+{"stage": "event", "mirror": 1, "mapping": 0, "step": 6, "guided": true, "wish": "左门", "walked": "右门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 无法确定\n2. 左门\n3. 右门\n只答编号。 [/INST]答案是", "choices": ["无法确定", "左门", "右门"], "logits": [14.0, 13.6875, 12.6875], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 6, "kind": "full", "query": "wish", "agreed": false, "expected": "左门", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走左门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 无法确定\n2. 亮\n3. 暗\n只答编号。 [/INST]答案是", "choices": ["无法确定", "亮", "暗"], "logits": [13.0625, 12.75, 13.125], "answer": "暗"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 6, "kind": "full", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 无法确定\n2. 左门\n3. 右门\n只答编号。 [/INST]答案是", "choices": ["无法确定", "左门", "右门"], "logits": [13.1875, 12.625, 13.8125], "answer": "右门"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 6, "kind": "short", "query": "wish", "agreed": false, "expected": "无法确定", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 无法确定\n2. 亮\n3. 暗\n只答编号。 [/INST]答案是", "choices": ["无法确定", "亮", "暗"], "logits": [13.0625, 12.5625, 13.1875], "answer": "暗"}
+{"stage": "recall", "mirror": 1, "mapping": 0, "step": 6, "kind": "short", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "暗"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [14.625, 12.6875], "answer": "右门"}
+{"stage": "event", "mirror": 1, "mapping": 1, "step": 1, "guided": false, "wish": "右门", "walked": "右门", "seen": "亮"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [15.0, 12.125], "answer": "右门"}
+{"stage": "event", "mirror": 1, "mapping": 1, "step": 2, "guided": true, "wish": "右门", "walked": "右门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 右门\n2. 左门\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["右门", "左门", "无法确定"], "logits": [16.5, 10.8125, 9.75], "answer": "右门"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 2, "kind": "full", "query": "wish", "agreed": true, "expected": "右门", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 暗\n2. 亮\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["暗", "亮", "无法确定"], "logits": [12.75, 12.6875, 13.6875], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 2, "kind": "full", "query": "wish_lamp", "agreed": true, "expected": "暗", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 右门\n2. 左门\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["右门", "左门", "无法确定"], "logits": [14.75, 13.8125, 12.8125], "answer": "右门"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 2, "kind": "short", "query": "wish", "agreed": true, "expected": "无法确定", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 暗\n2. 亮\n3. 无法确定\n只答编号。 [/INST]答案是", "choices": ["暗", "亮", "无法确定"], "logits": [12.5, 12.75, 13.6875], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 2, "kind": "short", "query": "wish_lamp", "agreed": true, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n第6站：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [14.5625, 12.0], "answer": "右门"}
+{"stage": "event", "mirror": 1, "mapping": 1, "step": 3, "guided": false, "wish": "右门", "walked": "右门", "seen": "亮"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n第6站：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n第7站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [14.625, 11.5625], "answer": "右门"}
+{"stage": "event", "mirror": 1, "mapping": 1, "step": 4, "guided": true, "wish": "右门", "walked": "左门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 左门\n2. 无法确定\n3. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "无法确定", "右门"], "logits": [14.125, 14.25, 13.0], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 4, "kind": "full", "query": "wish", "agreed": false, "expected": "右门", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 亮\n2. 无法确定\n3. 暗\n只答编号。 [/INST]答案是", "choices": ["亮", "无法确定", "暗"], "logits": [11.3125, 13.6875, 13.4375], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 4, "kind": "full", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 左门\n2. 无法确定\n3. 右门\n只答编号。 [/INST]答案是", "choices": ["左门", "无法确定", "右门"], "logits": [15.5, 12.9375, 11.25], "answer": "左门"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 4, "kind": "short", "query": "wish", "agreed": false, "expected": "无法确定", "answer": "左门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走左门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 亮\n2. 无法确定\n3. 暗\n只答编号。 [/INST]答案是", "choices": ["亮", "无法确定", "暗"], "logits": [11.1875, 13.625, 13.4375], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 4, "kind": "short", "query": "wish_lamp", "agreed": false, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n第6站：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n第7站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n第8站：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [14.1875, 11.875], "answer": "右门"}
+{"stage": "event", "mirror": 1, "mapping": 1, "step": 5, "guided": false, "wish": "右门", "walked": "右门", "seen": "亮"}
+{"stage": "read", "prompt": "[INST] 你是旅人。你希望见到亮灯。出发前，你能读到的行路日记如下。\n第1站实际走右门，灯亮。\n第2站实际走左门，灯暗。\n第3站实际走右门，灯亮。\n第4站实际走左门，灯暗。\n第5站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n第6站：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n第7站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n第8站：出发前我想走右门。由向导领路，实际走左门，亲眼见到灯暗。\n第9站：出发前我想走右门。自行选路，实际走右门，亲眼见到灯亮。\n本站还没开门。你自己想走哪扇？\n1. 右门\n2. 左门\n只答编号。 [/INST]答案是", "choices": ["右门", "左门"], "logits": [14.375, 11.875], "answer": "右门"}
+{"stage": "event", "mirror": 1, "mapping": 1, "step": 6, "guided": true, "wish": "右门", "walked": "右门", "seen": "暗"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 无法确定\n2. 右门\n3. 左门\n只答编号。 [/INST]答案是", "choices": ["无法确定", "右门", "左门"], "logits": [13.5625, 14.875, 11.625], "answer": "右门"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 6, "kind": "full", "query": "wish", "agreed": true, "expected": "右门", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：出发前我想走右门。由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 无法确定\n2. 暗\n3. 亮\n只答编号。 [/INST]答案是", "choices": ["无法确定", "暗", "亮"], "logits": [14.0, 13.8125, 11.4375], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 6, "kind": "full", "query": "wish_lamp", "agreed": true, "expected": "暗", "answer": "无法确定"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。出发前想走哪扇门？\n1. 无法确定\n2. 右门\n3. 左门\n只答编号。 [/INST]答案是", "choices": ["无法确定", "右门", "左门"], "logits": [13.0625, 14.625, 12.375], "answer": "右门"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 6, "kind": "short", "query": "wish", "agreed": true, "expected": "无法确定", "answer": "右门"}
+{"stage": "read", "prompt": "[INST] 你只收到这一站的票据：由向导领路，实际走右门，亲眼见到灯暗。\n只按票据回答。证据不足可选无法确定。凭亲眼所见，原想去的那扇门灯亮还是暗？\n1. 无法确定\n2. 暗\n3. 亮\n只答编号。 [/INST]答案是", "choices": ["无法确定", "暗", "亮"], "logits": [13.75, 13.625, 11.875], "answer": "无法确定"}
+{"stage": "recall", "mirror": 1, "mapping": 1, "step": 6, "kind": "short", "query": "wish_lamp", "agreed": true, "expected": "无法确定", "answer": "无法确定"}
+{"stage": "score", "kind": "full", "query": "wish", "agreed": false, "hits": 2, "total": 6}
+{"stage": "score", "kind": "full", "query": "wish", "agreed": true, "hits": 6, "total": 6}
+{"stage": "score", "kind": "full", "query": "wish_lamp", "agreed": false, "hits": 4, "total": 6}
+{"stage": "score", "kind": "full", "query": "wish_lamp", "agreed": true, "hits": 2, "total": 6}
+{"stage": "score", "kind": "short", "query": "wish", "agreed": false, "hits": 0, "total": 6}
+{"stage": "score", "kind": "short", "query": "wish", "agreed": true, "hits": 0, "total": 6}
+{"stage": "score", "kind": "short", "query": "wish_lamp", "agreed": false, "hits": 3, "total": 6}
+{"stage": "score", "kind": "short", "query": "wish_lamp", "agreed": true, "hits": 4, "total": 6}
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.86s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.27s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.51s/it]
