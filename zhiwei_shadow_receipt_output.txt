@@ -1,0 +1,14 @@
+seeds=240, turns=96, every fourth turn is guided
+turns: 23040 guided: 5760
+wish=walked: 20222 wish!=walked: 2818
+guided disagreement fraction: 48.92%
+copy visited lamp to unvisited wished door: unsupported answers 2818 of which coincidentally true 1353
+best possible correct wish count on this ledger, per-ticket reader
+ walked,seen (0, 0) wish L/R 5902 291
+ walked,seen (0, 1) wish L/R 9021 437
+ walked,seen (1, 0) wish L/R 1293 3149
+ walked,seen (1, 1) wish L/R 797 2150
+four-key majority ceiling: 20222 / 23040
+exception indices stored: 2818 exact recoveries: 23040
+guided, walked R, light ON, wish L : seed/turn (0, 24)
+guided, walked R, light ON, wish R : seed/turn (0, 88)
