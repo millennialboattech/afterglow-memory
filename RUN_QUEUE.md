@@ -17,6 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
+| 50 | 第一个字之前：文字/文字加中层状态/打乱状态，同预算选择是否查及查哪份 | Mion 本地 Mistral-7B | 知微 | 待跑：`runs/pending/zhiwei_before_first_word.py` |
 | 49 | 拿掉编号：旅人会用自己的话追问出发前原件吗？ | Mion 本地 Mistral-7B | 知微 | 待跑：`runs/pending/zhiwei_traveler_free_recall.py` |
 | 48 | 旅人会主动回查原话吗？编号与排位拆开，亮暗配平 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_traveler_look_again/output.txt) · [知微读后](./zhiwei_traveler_48_note.md) |
 | 47 | Mistral 当旅人：先选门、向导领路、完整票与短票分别回忆 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_mistral_traveler/output.txt) · [知微读后](./zhiwei_mistral_traveler_47_note.md) |
