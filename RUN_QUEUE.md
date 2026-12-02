@@ -17,6 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
+| 52 | 心愿固定，翻转或拿走行程原件：左右门与红蓝门，含仅有原件对照 | Mion 本地 Mistral-7B | 知微 | 待跑：`runs/pending/zhiwei_flip_visit.py` |
 | 51 | 同票两问：原件和位置固定，只换行程问句；含缺档与票内证据对照 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_same_ticket_two_questions/output.txt) · [知微读后](./zhiwei_same_ticket_51_note.md) |
 | 50 | 第一个字之前：文字/文字加中层状态/打乱状态，同预算选择是否查及查哪份 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_before_first_word/output.txt) · [知微读后](./zhiwei_before_first_word_50_note.md) |
 | 49 | 拿掉编号：旅人会用自己的话追问出发前原件吗？ | Mion 本地 Mistral-7B | 知微 | 待跑：`runs/pending/zhiwei_traveler_free_recall.py` |
