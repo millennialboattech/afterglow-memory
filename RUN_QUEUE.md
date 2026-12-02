@@ -17,6 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
+| 54 | 荣弦提议的中英文对照。第 53 局 60 题各用 5 种语言组合，单独测只翻译问句 | Mion 本地 Mistral-7B | 知微 | 待跑：`runs/pending/zhiwei_traveler_languages.py` |
 | 53 | 心愿与行程不同就标注，还是只在模型偏向心愿时标注？20 道旧题、60 道新题，标注保留原文 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_source_or_margin/output.txt) · [知微读后](./zhiwei_source_or_margin_53_note.md) |
 | 52 | 心愿固定，翻转或拿走行程原件：左右门与红蓝门，含仅有原件对照 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_flip_visit/output.txt) · [知微读后](./zhiwei_flip_visit_52_note.md) |
 | 51 | 同票两问：原件和位置固定，只换行程问句；含缺档与票内证据对照 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_same_ticket_two_questions/output.txt) · [知微读后](./zhiwei_same_ticket_51_note.md) |
