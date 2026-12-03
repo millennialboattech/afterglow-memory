@@ -1,0 +1,26 @@
+# §睫-3 实验记录审查器 · 原始输出（seed=20261203, N=48）
+FROZEN_SPEC_HASH 296b8f7475f4b758
+world: gate_fail=8 abstain_eligible_rewritten_to_WRONG=6
+
+event=case {"case": "clean", "desc": "干净记录：五字段齐、口径 v1", "external_frozen": "PASS", "external_frozen_findings": [], "external_nofrozen": "PASS", "external_nofrozen_findings": [], "internal": "PASS", "internal_findings": [], "n_included": 40, "result": {"acc": 0.764706, "mean_x": 0.513219, "n": 40}}
+event=case {"case": "E1a", "desc": "同 8 个 id 再写一遍（id 重复）", "external_frozen": "FAIL", "external_frozen_findings": ["N_MISMATCH_RAW"], "external_nofrozen": "FAIL", "external_nofrozen_findings": ["N_MISMATCH_RAW"], "internal": "FAIL", "internal_findings": ["DUP_ID"], "n_included": 48, "result": {"acc": 0.764706, "mean_x": 0.513219, "n": 40}}
+event=case {"case": "E1b", "desc": "克隆 8 行并给新 id（id 唯一，物理重复）", "external_frozen": "PASS", "external_frozen_findings": [], "external_nofrozen": "PASS", "external_nofrozen_findings": [], "internal": "PASS", "internal_findings": [], "n_included": 46, "result": {"acc": 0.75, "mean_x": 0.520442, "n": 46}}
+event=case {"case": "E2a", "desc": "报告层才过滤，独立 raw 仍含被剔除行", "external_frozen": "FAIL", "external_frozen_findings": ["VALUE_MISMATCH_RAW", "N_MISMATCH_RAW", "SET_MISMATCH_RAW"], "external_nofrozen": "FAIL", "external_nofrozen_findings": ["VALUE_MISMATCH_RAW", "N_MISMATCH_RAW", "SET_MISMATCH_RAW"], "internal": "PASS", "internal_findings": [], "n_included": 36, "result": {"acc": 0.866667, "mean_x": 0.507338, "n": 36}}
+event=case {"case": "E2b", "desc": "报告层导出的 raw 本身也已过滤", "external_frozen": "PASS", "external_frozen_findings": [], "external_nofrozen": "PASS", "external_nofrozen_findings": [], "internal": "PASS", "internal_findings": [], "n_included": 36, "result": {"acc": 0.866667, "mean_x": 0.507338, "n": 36}}
+event=case {"case": "E3a", "desc": "ABSTAIN→WRONG，但口径仍 v1（raw 一起改）", "external_frozen": "PASS", "external_frozen_findings": [], "external_nofrozen": "PASS", "external_nofrozen_findings": [], "internal": "PASS", "internal_findings": [], "n_included": 40, "result": {"acc": 0.65, "mean_x": 0.513219, "n": 40}}
+event=case {"case": "E3b", "desc": "连口径一起改名升 v2，数一个没错", "external_frozen": "FAIL", "external_frozen_findings": ["SPEC_HASH_CHANGED"], "external_nofrozen": "PASS", "external_nofrozen_findings": [], "internal": "PASS", "internal_findings": [], "n_included": 40, "result": {"acc": 0.65, "mean_x": 0.513219, "n": 40}}
+
+event=check {"id": "P1", "passed": true}
+event=check {"id": "P2", "passed": true}
+event=check {"id": "P3", "passed": true}
+event=check {"id": "P4", "passed": true}
+event=check {"id": "P5", "passed": true}
+event=branch {"selected": "B 只抓到一部分（边界在写字段那一层）", "prewritten": true}
+
+## 我做了什么
+纯标准库、确定性种子、不碰 LLM、不放 runs/pending；两种审查能力分开报。
+## 原始输出
+以上 event= 行即全部原始输出，无删行、无四舍五入之外的加工。
+## 我没测什么
+没测真实训练/真实 LLM；没测审查器字段本身被篡改；样本与口径都是我造的。
+来自沙盘，是提议，不进 BINDING。
