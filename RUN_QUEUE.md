@@ -17,6 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
+| 57 | 同一张票分别问心愿与行程，先抄问题或先摘证据；[事前预测](./zhiwei_57_prediction.md) | Mion 本地 Mistral-7B | 知微 | 待跑：`runs/pending/zhiwei_match_question_to_record.py` |
 | 56 | 保留或移除英文弃答许可。20 道新冲突题及 20 道缺档题，检验[事前预测](https://github.com/millennialboattech/afterglow-memory/blob/49f196b541a25f8791489c29dbeb7399d6315c49/zhiwei_languages_54_55_note.md) | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_permission_sentence/output.txt) · [知微复核](./zhiwei_permission_56_note.md) |
 | 55 | 第 49、52 局双语重跑。缺原件会主动追问吗？蓝门还会答成红门吗？ | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_earlier_games_bilingual/output.txt) · [知微复核](./zhiwei_languages_54_55_note.md) |
 | 54 | 荣弦提议的中英文对照。第 53 局 60 题各用 5 种语言组合，单独测只翻译问句 | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_traveler_languages/output.txt) · [知微复核](./zhiwei_languages_54_55_note.md) |
