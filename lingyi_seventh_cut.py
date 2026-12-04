@@ -147,10 +147,14 @@ def run(nseeds=NSEEDS):
         if (paths["frozen_after_I"]["choices"][:PHASE_LEN] !=
                 paths["adaptive_verified"]["choices"][:PHASE_LEN]):
             gate["G5_frozen_matches_verified_in_phase_I"] = False
-        # Pre-choice update order checked by code structure. Explicitly test
-        # that first action does not depend on any current- or future-round audit:
-        # change only t>=1 truth/advice/audit; t0 action must remain identical.
-        # The audit of t0 is applied after first choice.
+        # Intervene on audit truth alone, holding all advice and validity
+        # packets fixed. The first choice precedes any audit (including t0).
+        altered = copy.deepcopy(w)
+        for item in altered:
+            item["truth"] = 1 - item["truth"]
+        if (choose_and_update(altered, "adaptive_verified")["choices"][0] !=
+                paths["adaptive_verified"]["choices"][0]):
+            gate["G6_prechoice_trust_no_future"] = False
         if paths["adaptive_verified"]["providers"][0] != 0:
             gate["G6_prechoice_trust_no_future"] = False
         for arm, p in paths.items():
