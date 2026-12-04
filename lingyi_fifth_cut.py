@@ -140,7 +140,7 @@ def satisfaction(season, reward, new_symbol):
     return val
 
 
-def one_run(seed, arm, world=None, shared=None, display_names=None):
+def one_run(seed, arm, world=None, shared=None, display_names=None, feedback_override=False):
     roles, tape, order = make_world(seed) if world is None else world
     door_noise, goal_noise, tie_rank = shared_randomness(seed) if shared is None else shared
     history = initial_history(seed, tape)
@@ -169,8 +169,11 @@ def one_run(seed, arm, world=None, shared=None, display_names=None):
             # The adaptive controller's interface includes only the past
             # learned scalar estimates and externally generated random bits.
             # It has no season argument or oracle target.
+            provided_season = season if arm == "oracle_season" else None
+            if arm != "oracle_season":
+                assert provided_season is None
             picked_goal = choose_goal(
-                arm, season if arm == "oracle_season" else None,
+                arm, provided_season,
                 estimates, goal_noise[t], goal_ties)
             # display_names is deliberately inert: names cannot be the policy.
             _display = (display_names or {}).get(GOALS[picked_goal], GOALS[picked_goal])
@@ -184,6 +187,8 @@ def one_run(seed, arm, world=None, shared=None, display_names=None):
             reward, symbol = tape[PRE + t][door]
             new_symbol = history.append(door, reward, symbol)
             feedback = satisfaction(season, reward, new_symbol)
+            if feedback_override:
+                feedback = 1.0 - feedback  # test: no_credit must ignore even inverted values
 
             if arm == "adaptive":
                 estimates[picked_goal] += UPDATE_ALPHA * (feedback - estimates[picked_goal])
@@ -274,7 +279,7 @@ def execute(nseeds):
     rows = []
     signatures = []
     gates = {"G1_shared_world": True, "G2_no_credit_inert_labels": True,
-             "G3_display_names_inert": True, "G4_selected_feedback_only": True}
+             "G3_display_names_inert": True, "G4_blind_controller_route": True}
     for seed in range(nseeds):
         world = make_world(seed)
         shared = shared_randomness(seed)
@@ -286,7 +291,8 @@ def execute(nseeds):
         assert len(sigs) == 1
         signatures.append(next(iter(sigs)))
         # A no-feedback policy is unaffected by changing a display label.
-        sham = one_run(seed, "no_credit", world, shared, {"earn": "not a preference"})
+        sham = one_run(seed, "no_credit", world, shared, {"earn": "not a preference"},
+                       feedback_override=True)
         if sham["action_sha256"] != per_seed["no_credit"]["action_sha256"]:
             gates["G2_no_credit_inert_labels"] = False
         if seed < 8:
