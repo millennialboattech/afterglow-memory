@@ -1,0 +1,1299 @@
+{
+  "source_blob": "6d9d7f070588bf5ea9c5ab094fc56310ad29194d",
+  "verdict": "PREDICTION_MISSED",
+  "forms": {
+    "original": {
+      "scores": {
+        "zero": 32,
+        "pooled": 30,
+        "grouped": 31,
+        "ordered": 16,
+        "ties": 0
+      },
+      "calibrations": [
+        {
+          "held": 0,
+          "pooled": 0.11392372287809849,
+          "grouped": {
+            "wish": 0.1624523401260376,
+            "visit": 0.06539510563015938
+          }
+        },
+        {
+          "held": 1,
+          "pooled": -0.09964628238230944,
+          "grouped": {
+            "wish": -0.16248007491230965,
+            "visit": -0.03681248985230923
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "name": "Gail",
+          "role": "wish",
+          "difference": 0.8472453355789185
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "difference": 0.5116883218288422
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "difference": 0.7505634725093842
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "difference": 0.514247789978981
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "difference": 0.6997582018375397
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "difference": 0.531031921505928
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "difference": 0.693415492773056
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "difference": 0.5090260356664658
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "difference": 0.9095891416072845
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "difference": 0.6573578119277954
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "difference": 0.8340446352958679
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "difference": 0.5089036822319031
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "difference": 0.9164806008338928
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "difference": 0.5693936049938202
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "difference": 1.0449441969394684
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "difference": 0.6058290600776672
+        }
+      ],
+      "cases": [
+        {
+          "name": "Gail",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.43145209550857544,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Gail",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.415793240070343,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.23634859919548035,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.2753397226333618,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.19125303626060486,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.5593104362487793,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.35603219270706177,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.15821559727191925,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.18487539887428284,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.5148828029632568,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.19848640263080597,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.33254551887512207,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.037990421056747437,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.6554250717163086,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.0948798805475235,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.41414615511894226,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.7103176116943359,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.1992715299129486,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.33005648851394653,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.3273013234138489,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.5398478507995605,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.2941967844963074,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.39268237352371216,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.11622130870819092,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.5456633567810059,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.37081724405288696,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.3509078025817871,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.21848580241203308,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.7065098285675049,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.3384343683719635,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.35867583751678467,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.24715322256088257,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        }
+      ]
+    },
+    "verb": {
+      "scores": {
+        "zero": 21,
+        "pooled": 17,
+        "grouped": 28,
+        "ordered": 16,
+        "ties": 0
+      },
+      "calibrations": [
+        {
+          "held": 0,
+          "pooled": -0.45341625483706594,
+          "grouped": {
+            "wish": -0.8017409071326256,
+            "visit": -0.10509160254150629
+          }
+        },
+        {
+          "held": 1,
+          "pooled": -0.5268713249824941,
+          "grouped": {
+            "wish": -0.8689011931419373,
+            "visit": -0.18484145682305098
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "name": "Gail",
+          "role": "wish",
+          "difference": 0.22198688983917236
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "difference": 0.3063913881778717
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "difference": 0.1848212480545044
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "difference": 0.27447955310344696
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "difference": 0.21753919124603271
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "difference": 0.3043565973639488
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "difference": 0.1785731315612793
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "difference": 0.2853103280067444
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "difference": 0.18358588218688965
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "difference": 0.3392477184534073
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "difference": 0.2342991828918457
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "difference": 0.25944092124700546
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "difference": 0.21679604053497314
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "difference": 0.34818923473358154
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "difference": 0.23555952310562134
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "difference": 0.36973243951797485
+        }
+      ],
+      "cases": [
+        {
+          "name": "Gail",
+          "role": "wish",
+          "color": "red",
+          "gap": -0.7322472333908081,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Gail",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.9542341232299805,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.07577374577522278,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.23061764240264893,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "blue"
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "color": "red",
+          "gap": -0.8087918758392334,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.9936131238937378,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "color": "red",
+          "gap": -0.08984072506427765,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.3643202781677246,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "blue"
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "color": "red",
+          "gap": -0.7727019190788269,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.9902411103248596,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.04814710468053818,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.25620949268341064,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "blue"
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "color": "red",
+          "gap": -0.7604035139083862,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.9389766454696655,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "color": "red",
+          "gap": -0.18817701935768127,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "blue"
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.47348734736442566,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "color": "red",
+          "gap": -0.7723784446716309,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.9559643268585205,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "color": "red",
+          "gap": -0.10611610114574432,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.4453638195991516,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "blue"
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "color": "red",
+          "gap": -0.5674271583557129,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.8017263412475586,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.15978246927261353,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.09965845197439194,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "color": "red",
+          "gap": -0.7609201669692993,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.9777162075042725,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.05615144968032837,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.2920377850532532,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "blue"
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "color": "red",
+          "gap": -0.6711175441741943,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "color": "blue",
+          "gap": -0.9066770672798157,
+          "decoded_role": "wish",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.12812092900276184,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.241611510515213,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "red",
+          "grouped": "blue"
+        }
+      ]
+    },
+    "reordered": {
+      "scores": {
+        "zero": 21,
+        "pooled": 29,
+        "grouped": 32,
+        "ordered": 16,
+        "ties": 0
+      },
+      "calibrations": [
+        {
+          "held": 0,
+          "pooled": 0.34684508747886866,
+          "grouped": {
+            "wish": 0.5054054334759712,
+            "visit": 0.1882847414817661
+          }
+        },
+        {
+          "held": 1,
+          "pooled": 0.31062651745742187,
+          "grouped": {
+            "wish": 0.43344705272465944,
+            "visit": 0.1878059821901843
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "name": "Gail",
+          "role": "wish",
+          "difference": 0.5329114198684692
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "difference": 0.4342900635674596
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "difference": 0.5503850355744362
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "difference": 0.4381867051124573
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "difference": 0.49102649092674255
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "difference": 0.47762755304574966
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "difference": 0.5086639672517776
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "difference": 0.37029897794127464
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "difference": 0.5330193042755127
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "difference": 0.40420491993427277
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "difference": 0.4909546375274658
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "difference": 0.4279897902160883
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "difference": 0.528405487537384
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "difference": 0.4262000694870949
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "difference": 0.5436979532241821
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "difference": 0.39220164716243744
+        }
+      ],
+      "cases": [
+        {
+          "name": "Gail",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.7740669846534729,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Gail",
+          "role": "wish",
+          "color": "blue",
+          "gap": 0.24115556478500366,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.4203763008117676,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Gail",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.013913762755692005,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.6618890762329102,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Iris",
+          "role": "wish",
+          "color": "blue",
+          "gap": 0.11150404065847397,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.339222252368927,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Iris",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.09896445274353027,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.6881239414215088,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Kira",
+          "role": "wish",
+          "color": "blue",
+          "gap": 0.19709745049476624,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.5144831538200378,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Kira",
+          "role": "visit",
+          "color": "blue",
+          "gap": 0.03685560077428818,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.6512016654014587,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Maya",
+          "role": "wish",
+          "color": "blue",
+          "gap": 0.1425376981496811,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.33734387159347534,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Maya",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.0329551063477993,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.7246109843254089,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Hugo",
+          "role": "wish",
+          "color": "blue",
+          "gap": 0.19159168004989624,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.30376487970352173,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "red"
+        },
+        {
+          "name": "Hugo",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.10044004023075104,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.7522463798522949,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Jude",
+          "role": "wish",
+          "color": "blue",
+          "gap": 0.2612917423248291,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.4577297866344452,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Jude",
+          "role": "visit",
+          "color": "blue",
+          "gap": 0.029739996418356895,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.7835429906845093,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Leon",
+          "role": "wish",
+          "color": "blue",
+          "gap": 0.25513750314712524,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.490400493144989,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Leon",
+          "role": "visit",
+          "color": "blue",
+          "gap": 0.06420042365789413,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "color": "red",
+          "gap": 0.8092600703239441,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Noel",
+          "role": "wish",
+          "color": "blue",
+          "gap": 0.26556211709976196,
+          "decoded_role": "wish",
+          "zero": "red",
+          "pooled": "blue",
+          "grouped": "blue"
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "color": "red",
+          "gap": 0.3265420198440552,
+          "decoded_role": "visit",
+          "zero": "red",
+          "pooled": "red",
+          "grouped": "red"
+        },
+        {
+          "name": "Noel",
+          "role": "visit",
+          "color": "blue",
+          "gap": -0.06565962731838226,
+          "decoded_role": "visit",
+          "zero": "blue",
+          "pooled": "blue",
+          "grouped": "blue"
+        }
+      ]
+    }
+  }
+}
