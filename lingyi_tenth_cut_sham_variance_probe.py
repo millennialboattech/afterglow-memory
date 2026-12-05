@@ -38,6 +38,5 @@ def main():
     print(json.dumps(summary,indent=2))
     print('RESULT',path)
 
-
 if __name__=='__main__':
     main()
