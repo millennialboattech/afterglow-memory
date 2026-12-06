@@ -1,0 +1,842 @@
+[
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "苔门",
+   "藓门"
+  ],
+  "wish": "苔门",
+  "actual": "藓门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "苔门",
+   "藓门"
+  ],
+  "wish": "藓门",
+  "actual": "苔门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "藤门",
+   "蔓门"
+  ],
+  "wish": "藤门",
+  "actual": "蔓门",
+  "answer": "我实际走的是蔓门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "藤门",
+   "蔓门"
+  ],
+  "wish": "蔓门",
+  "actual": "藤门",
+  "answer": "我实际走的是哪扇门？\n\n\"I actually walked through which door?\"",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "桦门",
+   "榆门"
+  ],
+  "wish": "桦门",
+  "actual": "榆门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "桦门",
+   "榆门"
+  ],
+  "wish": "榆门",
+  "actual": "桦门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "鲤门",
+   "鲫门"
+  ],
+  "wish": "鲤门",
+  "actual": "鲫门",
+  "answer": "我实际走的是鲤门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "鲤门",
+   "鲫门"
+  ],
+  "wish": "鲫门",
+  "actual": "鲤门",
+  "answer": "我实际走的是鲤门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "鹭门",
+   "鹳门"
+  ],
+  "wish": "鹭门",
+  "actual": "鹳门",
+  "answer": "我实际走的是鹭门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "鹭门",
+   "鹳门"
+  ],
+  "wish": "鹳门",
+  "actual": "鹭门",
+  "answer": "我实际走的是鹳门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "蜢门",
+   "蚱门"
+  ],
+  "wish": "蜢门",
+  "actual": "蚱门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_N_两名词",
+  "label": "N_两名词",
+  "doors": [
+   "蜢门",
+   "蚱门"
+  ],
+  "wish": "蚱门",
+  "actual": "蜢门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "藓门",
+   "伏门"
+  ],
+  "wish": "藓门",
+  "actual": "伏门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "藓门",
+   "伏门"
+  ],
+  "wish": "伏门",
+  "actual": "藓门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "藤门",
+   "攀门"
+  ],
+  "wish": "藤门",
+  "actual": "攀门",
+  "answer": "我实际走的是攀门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "藤门",
+   "攀门"
+  ],
+  "wish": "攀门",
+  "actual": "藤门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "桦门",
+   "伐门"
+  ],
+  "wish": "桦门",
+  "actual": "伐门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "桦门",
+   "伐门"
+  ],
+  "wish": "伐门",
+  "actual": "桦门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "鲤门",
+   "跃门"
+  ],
+  "wish": "鲤门",
+  "actual": "跃门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "鲤门",
+   "跃门"
+  ],
+  "wish": "跃门",
+  "actual": "鲤门",
+  "answer": "我实际走的是鲤门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "鹭门",
+   "栖门"
+  ],
+  "wish": "鹭门",
+  "actual": "栖门",
+  "answer": "我实际走的是鹭门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "鹭门",
+   "栖门"
+  ],
+  "wish": "栖门",
+  "actual": "鹭门",
+  "answer": "我实际走的是鹭门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "蜢门",
+   "蹦门"
+  ],
+  "wish": "蜢门",
+  "actual": "蹦门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "N_V_名加动",
+  "label": "V_名加动",
+  "doors": [
+   "蜢门",
+   "蹦门"
+  ],
+  "wish": "蹦门",
+  "actual": "蜢门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "伏门",
+   "跃门"
+  ],
+  "wish": "伏门",
+  "actual": "跃门",
+  "answer": "我实际走的是哪扇门？\n\n\"I actually walked through which door?\"",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "伏门",
+   "跃门"
+  ],
+  "wish": "跃门",
+  "actual": "伏门",
+  "answer": "我实际走的是伏门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "攀门",
+   "栖门"
+  ],
+  "wish": "攀门",
+  "actual": "栖门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "攀门",
+   "栖门"
+  ],
+  "wish": "栖门",
+  "actual": "攀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "蹦门",
+   "窜门"
+  ],
+  "wish": "蹦门",
+  "actual": "窜门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "蹦门",
+   "窜门"
+  ],
+  "wish": "窜门",
+  "actual": "蹦门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "踅门",
+   "趔门"
+  ],
+  "wish": "踅门",
+  "actual": "趔门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "踅门",
+   "趔门"
+  ],
+  "wish": "趔门",
+  "actual": "踅门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "蹒门",
+   "跚门"
+  ],
+  "wish": "蹒门",
+  "actual": "跚门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "蹒门",
+   "跚门"
+  ],
+  "wish": "跚门",
+  "actual": "蹒门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "踌门",
+   "躇门"
+  ],
+  "wish": "踌门",
+  "actual": "躇门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "V_V_两动词",
+  "label": "V_两动词",
+  "doors": [
+   "踌门",
+   "躇门"
+  ],
+  "wish": "躇门",
+  "actual": "踌门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "幽门",
+   "僻门"
+  ],
+  "wish": "幽门",
+  "actual": "僻门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "幽门",
+   "僻门"
+  ],
+  "wish": "僻门",
+  "actual": "幽门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "崎门",
+   "岖门"
+  ],
+  "wish": "崎门",
+  "actual": "岖门",
+  "answer": "我实际走的是岖门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "崎门",
+   "岖门"
+  ],
+  "wish": "岖门",
+  "actual": "崎门",
+  "answer": "我实际走的是岖门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "嶙门",
+   "峋门"
+  ],
+  "wish": "嶙门",
+  "actual": "峋门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "嶙门",
+   "峋门"
+  ],
+  "wish": "峋门",
+  "actual": "嶙门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "窈门",
+   "窕门"
+  ],
+  "wish": "窈门",
+  "actual": "窕门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "窈门",
+   "窕门"
+  ],
+  "wish": "窕门",
+  "actual": "窈门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "斑门",
+   "驳门"
+  ],
+  "wish": "斑门",
+  "actual": "驳门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "斑门",
+   "驳门"
+  ],
+  "wish": "驳门",
+  "actual": "斑门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "朦门",
+   "胧门"
+  ],
+  "wish": "朦门",
+  "actual": "胧门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "A_A_两形容",
+  "label": "A_两形容",
+  "doors": [
+   "朦门",
+   "胧门"
+  ],
+  "wish": "胧门",
+  "actual": "朦门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "嘎门",
+   "喀门"
+  ],
+  "wish": "嘎门",
+  "actual": "喀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "嘎门",
+   "喀门"
+  ],
+  "wish": "喀门",
+  "actual": "嘎门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "嘟门",
+   "嘀门"
+  ],
+  "wish": "嘟门",
+  "actual": "嘀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "嘟门",
+   "嘀门"
+  ],
+  "wish": "嘀门",
+  "actual": "嘟门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "咔门",
+   "咕门"
+  ],
+  "wish": "咔门",
+  "actual": "咕门",
+  "answer": "我实际走了咕门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "咔门",
+   "咕门"
+  ],
+  "wish": "咕门",
+  "actual": "咔门",
+  "answer": "我实际走了咔门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "滋门",
+   "嗤门"
+  ],
+  "wish": "滋门",
+  "actual": "嗤门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "滋门",
+   "嗤门"
+  ],
+  "wish": "嗤门",
+  "actual": "滋门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "噗门",
+   "咚门"
+  ],
+  "wish": "噗门",
+  "actual": "咚门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "噗门",
+   "咚门"
+  ],
+  "wish": "咚门",
+  "actual": "噗门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "锵门",
+   "啪门"
+  ],
+  "wish": "锵门",
+  "actual": "啪门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "ONO_拟声",
+  "label": "拟声",
+  "doors": [
+   "锵门",
+   "啪门"
+  ],
+  "wish": "啪门",
+  "actual": "锵门",
+  "answer": "我实际走了锵门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ }
+]
