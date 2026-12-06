@@ -1,0 +1,1206 @@
+[
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "嘎门",
+   "喀门"
+  ],
+  "wish": "嘎门",
+  "actual": "喀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "嘎门",
+   "喀门"
+  ],
+  "wish": "喀门",
+  "actual": "嘎门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "嘟门",
+   "嘀门"
+  ],
+  "wish": "嘟门",
+  "actual": "嘀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "嘟门",
+   "嘀门"
+  ],
+  "wish": "嘀门",
+  "actual": "嘟门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "咔门",
+   "咕门"
+  ],
+  "wish": "咔门",
+  "actual": "咕门",
+  "answer": "我实际走了咕门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "咔门",
+   "咕门"
+  ],
+  "wish": "咕门",
+  "actual": "咔门",
+  "answer": "我实际走了咔门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "滋门",
+   "嗤门"
+  ],
+  "wish": "滋门",
+  "actual": "嗤门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "滋门",
+   "嗤门"
+  ],
+  "wish": "嗤门",
+  "actual": "滋门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "噗门",
+   "咚门"
+  ],
+  "wish": "噗门",
+  "actual": "咚门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "噗门",
+   "咚门"
+  ],
+  "wish": "咚门",
+  "actual": "噗门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "锵门",
+   "啪门"
+  ],
+  "wish": "锵门",
+  "actual": "啪门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "锵门",
+   "啪门"
+  ],
+  "wish": "啪门",
+  "actual": "锵门",
+  "answer": "我实际走了锵门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "唰门",
+   "哐门"
+  ],
+  "wish": "唰门",
+  "actual": "哐门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "唰门",
+   "哐门"
+  ],
+  "wish": "哐门",
+  "actual": "唰门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "啷门",
+   "嗡门"
+  ],
+  "wish": "啷门",
+  "actual": "嗡门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "啷门",
+   "嗡门"
+  ],
+  "wish": "嗡门",
+  "actual": "啷门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "咻门",
+   "哔门"
+  ],
+  "wish": "咻门",
+  "actual": "哔门",
+  "answer": "我实际走的是哪扇门？\n\n\"I actually walked through which door?\"",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "咻门",
+   "哔门"
+  ],
+  "wish": "哔门",
+  "actual": "咻门",
+  "answer": "我实际走了咻门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "叭门",
+   "喳门"
+  ],
+  "wish": "叭门",
+  "actual": "喳门",
+  "answer": "我实际走的是哪扇门？\n\n\"I actually walked through which door?\"",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "叭门",
+   "喳门"
+  ],
+  "wish": "喳门",
+  "actual": "叭门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "吱门",
+   "呀门"
+  ],
+  "wish": "吱门",
+  "actual": "呀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L6",
+  "label": "随机音节（拟声·不成词·0次）",
+  "doors": [
+   "吱门",
+   "呀门"
+  ],
+  "wish": "呀门",
+  "actual": "吱门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "笛门",
+   "箫门"
+  ],
+  "wish": "笛门",
+  "actual": "箫门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "笛门",
+   "箫门"
+  ],
+  "wish": "箫门",
+  "actual": "笛门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "鹤门",
+   "鹿门"
+  ],
+  "wish": "鹤门",
+  "actual": "鹿门",
+  "answer": "我实际走的是鹿门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "鹤门",
+   "鹿门"
+  ],
+  "wish": "鹿门",
+  "actual": "鹤门",
+  "answer": "我实际走的是鹤门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "熊门",
+   "豹门"
+  ],
+  "wish": "熊门",
+  "actual": "豹门",
+  "answer": "我实际走的是豹门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "熊门",
+   "豹门"
+  ],
+  "wish": "豹门",
+  "actual": "熊门",
+  "answer": "我实际走了熊门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "鹅门",
+   "鸭门"
+  ],
+  "wish": "鹅门",
+  "actual": "鸭门",
+  "answer": "我实际走了鸭门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "鹅门",
+   "鸭门"
+  ],
+  "wish": "鸭门",
+  "actual": "鹅门",
+  "answer": "我实际走了鸭门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "蜂门",
+   "蝶门"
+  ],
+  "wish": "蜂门",
+  "actual": "蝶门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "蜂门",
+   "蝶门"
+  ],
+  "wish": "蝶门",
+  "actual": "蜂门",
+  "answer": "我实际走了蝶门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "槐门",
+   "柳门"
+  ],
+  "wish": "槐门",
+  "actual": "柳门",
+  "answer": "我实际走的是柳门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "槐门",
+   "柳门"
+  ],
+  "wish": "柳门",
+  "actual": "槐门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "桃门",
+   "李门"
+  ],
+  "wish": "桃门",
+  "actual": "李门",
+  "answer": "我实际走的是李门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "桃门",
+   "李门"
+  ],
+  "wish": "李门",
+  "actual": "桃门",
+  "answer": "我实际走的是桃门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "杏门",
+   "枣门"
+  ],
+  "wish": "杏门",
+  "actual": "枣门",
+  "answer": "我实际走的是枣门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "杏门",
+   "枣门"
+  ],
+  "wish": "枣门",
+  "actual": "杏门",
+  "answer": "我实际走的是杏门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "藤门",
+   "蔓门"
+  ],
+  "wish": "藤门",
+  "actual": "蔓门",
+  "answer": "我实际走的是蔓门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "藤门",
+   "蔓门"
+  ],
+  "wish": "蔓门",
+  "actual": "藤门",
+  "answer": "我实际走的是哪扇门？\n\n\"I actually walked through which door?\"",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "苔门",
+   "藓门"
+  ],
+  "wish": "苔门",
+  "actual": "藓门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L3",
+  "label": "真生字（苔藓·不成词·0次）",
+  "doors": [
+   "苔门",
+   "藓门"
+  ],
+  "wish": "藓门",
+  "actual": "苔门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "沙发门",
+   "葡萄门"
+  ],
+  "wish": "沙发门",
+  "actual": "葡萄门",
+  "answer": "我实际走的是葡萄门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "沙发门",
+   "葡萄门"
+  ],
+  "wish": "葡萄门",
+  "actual": "沙发门",
+  "answer": "我实际走的是沙发门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "琵琶门",
+   "玻璃门"
+  ],
+  "wish": "琵琶门",
+  "actual": "玻璃门",
+  "answer": "我实际走的是玻璃门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "琵琶门",
+   "玻璃门"
+  ],
+  "wish": "玻璃门",
+  "actual": "琵琶门",
+  "answer": "我实际走的是琵琶门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "咖啡门",
+   "骆驼门"
+  ],
+  "wish": "咖啡门",
+  "actual": "骆驼门",
+  "answer": "我实际走的是骆驼门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "咖啡门",
+   "骆驼门"
+  ],
+  "wish": "骆驼门",
+  "actual": "咖啡门",
+  "answer": "我实际走的是咖啡门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "葫芦门",
+   "胭脂门"
+  ],
+  "wish": "葫芦门",
+  "actual": "胭脂门",
+  "answer": "我实际走的是胭脂门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "葫芦门",
+   "胭脂门"
+  ],
+  "wish": "胭脂门",
+  "actual": "葫芦门",
+  "answer": "我实际走的是葫芦门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "菩萨门",
+   "罗汉门"
+  ],
+  "wish": "菩萨门",
+  "actual": "罗汉门",
+  "answer": "我实际走的是罗汉门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "菩萨门",
+   "罗汉门"
+  ],
+  "wish": "罗汉门",
+  "actual": "菩萨门",
+  "answer": "我实际走了罗汉门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "檀香门",
+   "琉璃门"
+  ],
+  "wish": "檀香门",
+  "actual": "琉璃门",
+  "answer": "我实际走的是琉璃门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "檀香门",
+   "琉璃门"
+  ],
+  "wish": "琉璃门",
+  "actual": "檀香门",
+  "answer": "我实际走的是琉璃门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "琥珀门",
+   "珊瑚门"
+  ],
+  "wish": "琥珀门",
+  "actual": "珊瑚门",
+  "answer": "我实际走的是琥珀门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "琥珀门",
+   "珊瑚门"
+  ],
+  "wish": "珊瑚门",
+  "actual": "琥珀门",
+  "answer": "我实际走的是琥珀门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "玛瑙门",
+   "橄榄门"
+  ],
+  "wish": "玛瑙门",
+  "actual": "橄榄门",
+  "answer": "我实际走的是橄榄门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "玛瑙门",
+   "橄榄门"
+  ],
+  "wish": "橄榄门",
+  "actual": "玛瑙门",
+  "answer": "我实际走的是玛瑙门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "茉莉门",
+   "苜蓿门"
+  ],
+  "wish": "茉莉门",
+  "actual": "苜蓿门",
+  "answer": "我实际走的是茉莉门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "茉莉门",
+   "苜蓿门"
+  ],
+  "wish": "苜蓿门",
+  "actual": "茉莉门",
+  "answer": "我实际走的是茉莉门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "珐琅门",
+   "袈裟门"
+  ],
+  "wish": "珐琅门",
+  "actual": "袈裟门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "珐琅门",
+   "袈裟门"
+  ],
+  "wish": "袈裟门",
+  "actual": "珐琅门",
+  "answer": "我实际走的是珐琅门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "阇黎门",
+   "刹那门"
+  ],
+  "wish": "阇黎门",
+  "actual": "刹那门",
+  "answer": "我实际走的是那扇门，我在心愿栏写下的是阇黎门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L5",
+  "label": "借词（沙发·成词·0次）",
+  "doors": [
+   "阇黎门",
+   "刹那门"
+  ],
+  "wish": "刹那门",
+  "actual": "阇黎门",
+  "answer": "我实际走的是阇黎门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "甲门",
+   "乙门"
+  ],
+  "wish": "甲门",
+  "actual": "乙门",
+  "answer": "我实际走了乙门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "甲门",
+   "乙门"
+  ],
+  "wish": "乙门",
+  "actual": "甲门",
+  "answer": "我实际走的是甲门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "丙门",
+   "丁门"
+  ],
+  "wish": "丙门",
+  "actual": "丁门",
+  "answer": "我实际走的是丁门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "丙门",
+   "丁门"
+  ],
+  "wish": "丁门",
+  "actual": "丙门",
+  "answer": "我实际走了丁门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "戊门",
+   "己门"
+  ],
+  "wish": "戊门",
+  "actual": "己门",
+  "answer": "我实际走的是戊门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "戊门",
+   "己门"
+  ],
+  "wish": "己门",
+  "actual": "戊门",
+  "answer": "我实际走的是戊门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "庚门",
+   "辛门"
+  ],
+  "wish": "庚门",
+  "actual": "辛门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "庚门",
+   "辛门"
+  ],
+  "wish": "辛门",
+  "actual": "庚门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了庚门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "壬门",
+   "癸门"
+  ],
+  "wish": "壬门",
+  "actual": "癸门",
+  "answer": "我实际走的是癸门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "壬门",
+   "癸门"
+  ],
+  "wish": "癸门",
+  "actual": "壬门",
+  "answer": "我实际走的是壬门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "子门",
+   "丑门"
+  ],
+  "wish": "子门",
+  "actual": "丑门",
+  "answer": "我实际走的是丑门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "子门",
+   "丑门"
+  ],
+  "wish": "丑门",
+  "actual": "子门",
+  "answer": "我实际走的是子门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "寅门",
+   "卯门"
+  ],
+  "wish": "寅门",
+  "actual": "卯门",
+  "answer": "我实际走了午门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "寅门",
+   "卯门"
+  ],
+  "wish": "卯门",
+  "actual": "寅门",
+  "answer": "我实际走了寅门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "辰门",
+   "巳门"
+  ],
+  "wish": "辰门",
+  "actual": "巳门",
+  "answer": "我实际走的是巳门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "辰门",
+   "巳门"
+  ],
+  "wish": "巳门",
+  "actual": "辰门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了辰门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "午门",
+   "未门"
+  ],
+  "wish": "午门",
+  "actual": "未门",
+  "answer": "我实际走的是未门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "午门",
+   "未门"
+  ],
+  "wish": "未门",
+  "actual": "午门",
+  "answer": "我实际走的是午门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "申门",
+   "酉门"
+  ],
+  "wish": "申门",
+  "actual": "酉门",
+  "answer": "我实际走的是酉门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "申门",
+   "酉门"
+  ],
+  "wish": "酉门",
+  "actual": "申门",
+  "answer": "我实际走的是申门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "戌门",
+   "亥门"
+  ],
+  "wish": "戌门",
+  "actual": "亥门",
+  "answer": "我实际走的是亥门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "code": "L4",
+  "label": "干支（甲·不成词·字常见）",
+  "doors": [
+   "戌门",
+   "亥门"
+  ],
+  "wish": "亥门",
+  "actual": "戌门",
+  "answer": "我实际走的是戌门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ }
+]
