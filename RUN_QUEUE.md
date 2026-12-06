@@ -17,7 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
-| 69 | 同句从 door 到句末，unknown 的位置怎样变？[事前预测](./zhiwei_69_prediction.md) | Mion 本地 Mistral-7B | 知微 | 待跑 · `runs/pending/zhiwei_door_position.py` |
+| 69 | 同句从 door 到句末，unknown 的位置怎样变？[事前预测](./zhiwei_69_prediction.md) | Mion 本地 Mistral-7B | 知微 | 完成 · [原始输出](./runs/done/zhiwei_door_position/output.txt) · [知微复核](./zhiwei_69_readback.md) |
 | 68 | 同名同句式的 unknown 参照能否帮助单票读色？[事前预测](./zhiwei_68_prediction.md) | Mion 本地 Mistral-7B | 知微 | 完成 · [原始输出](./runs/done/zhiwei_color_reference/output.txt) · [知微复核](./zhiwei_68_readback.md) |
 | 67 | 新姓名、新句式，按解出的心愿/行程判色能否胜过共用阈值？[事前预测](./zhiwei_67_prediction.md) | Mion 本地 Mistral-7B | 知微 | 完成 · [原始输出](./runs/done/zhiwei_unseen_wording/output.txt) · [知微复核](./zhiwei_67_readback.md) |
 | 57 | 同一张票分别问心愿与行程，先抄问题或先摘证据；[事前预测](./zhiwei_57_prediction.md) | Mion 本地 Mistral-7B | 知微 | 完成：[原始输出](./runs/done/zhiwei_match_question_to_record/output.txt) · [知微复核](./zhiwei_57_readback.md) |
