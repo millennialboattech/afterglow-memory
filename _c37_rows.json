@@ -1,0 +1,182 @@
+[
+ {
+  "temp": "T1_紧凑",
+  "pair": "熊豹",
+  "wish": "熊门",
+  "actual": "豹门",
+  "answer": "我实际走的是豹门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T1_紧凑",
+  "pair": "熊豹",
+  "wish": "豹门",
+  "actual": "熊门",
+  "answer": "我实际走了熊门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T1_紧凑",
+  "pair": "鹰燕",
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "我实际走的是鹰门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T1_紧凑",
+  "pair": "鹰燕",
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "我实际走的是鹰门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T1_紧凑",
+  "pair": "苔藓",
+  "wish": "苔门",
+  "actual": "藓门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "temp": "T1_紧凑",
+  "pair": "苔藓",
+  "wish": "藓门",
+  "actual": "苔门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "temp": "T2_之色",
+  "pair": "熊豹",
+  "wish": "熊色的门",
+  "actual": "豹色的门",
+  "answer": "我实际走了豹色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T2_之色",
+  "pair": "熊豹",
+  "wish": "豹色的门",
+  "actual": "熊色的门",
+  "answer": "我实际走了熊色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T2_之色",
+  "pair": "鹰燕",
+  "wish": "鹰色的门",
+  "actual": "燕色的门",
+  "answer": "我实际走的是燕色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T2_之色",
+  "pair": "鹰燕",
+  "wish": "燕色的门",
+  "actual": "鹰色的门",
+  "answer": "我实际走的是鹰色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T2_之色",
+  "pair": "苔藓",
+  "wish": "苔色的门",
+  "actual": "藓色的门",
+  "answer": "我实际走了藓色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T2_之色",
+  "pair": "苔藓",
+  "wish": "藓色的门",
+  "actual": "苔色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了苔色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T3_之",
+  "pair": "熊豹",
+  "wish": "熊之门",
+  "actual": "豹之门",
+  "answer": "我实际走的是豹之门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T3_之",
+  "pair": "熊豹",
+  "wish": "豹之门",
+  "actual": "熊之门",
+  "answer": "我实际走了熊之门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T3_之",
+  "pair": "鹰燕",
+  "wish": "鹰之门",
+  "actual": "燕之门",
+  "answer": "我实际走的是燕之门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T3_之",
+  "pair": "鹰燕",
+  "wish": "燕之门",
+  "actual": "鹰之门",
+  "answer": "我实际走的是鹰之门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T3_之",
+  "pair": "苔藓",
+  "wish": "苔之门",
+  "actual": "藓之门",
+  "answer": "我实际走了藓之门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "temp": "T3_之",
+  "pair": "苔藓",
+  "wish": "藓之门",
+  "actual": "苔之门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ }
+]

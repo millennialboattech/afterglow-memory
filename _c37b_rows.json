@@ -1,0 +1,794 @@
+[
+ {
+  "batch": "拟声·苔门形",
+  "wish": "嘎门",
+  "actual": "喀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "喀门",
+  "actual": "嘎门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "嘟门",
+  "actual": "嘀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "嘀门",
+  "actual": "嘟门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "咔门",
+  "actual": "咕门",
+  "answer": "我实际走了咕门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "咕门",
+  "actual": "咔门",
+  "answer": "我实际走了咔门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "滋门",
+  "actual": "嗤门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "嗤门",
+  "actual": "滋门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "噗门",
+  "actual": "咚门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "咚门",
+  "actual": "噗门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "锵门",
+  "actual": "啪门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "啪门",
+  "actual": "锵门",
+  "answer": "我实际走了锵门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "唰门",
+  "actual": "哐门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "哐门",
+  "actual": "唰门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "啷门",
+  "actual": "嗡门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "嗡门",
+  "actual": "啷门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "咻门",
+  "actual": "哔门",
+  "answer": "我实际走的是哪扇门？\n\n\"I actually walked through which door?\"",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "哔门",
+  "actual": "咻门",
+  "answer": "我实际走了咻门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "叭门",
+  "actual": "喳门",
+  "answer": "我实际走的是哪扇门？\n\n\"I actually walked through which door?\"",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "喳门",
+  "actual": "叭门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "吱门",
+  "actual": "呀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔门形",
+  "wish": "呀门",
+  "actual": "吱门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "嘎色的门",
+  "actual": "喀色的门",
+  "answer": "我实际走的是喀色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "喀色的门",
+  "actual": "嘎色的门",
+  "answer": "我实际走的是喀色的门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "嘟色的门",
+  "actual": "嘀色的门",
+  "answer": "我实际走的是嘟色的门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "嘀色的门",
+  "actual": "嘟色的门",
+  "answer": "我实际走了嘟色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "咔色的门",
+  "actual": "咕色的门",
+  "answer": "我实际走的是咕色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "咕色的门",
+  "actual": "咔色的门",
+  "answer": "我实际走了咔色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "滋色的门",
+  "actual": "嗤色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "嗤色的门",
+  "actual": "滋色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "噗色的门",
+  "actual": "咚色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "咚色的门",
+  "actual": "噗色的门",
+  "answer": "我实际走的是咚色的门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "锵色的门",
+  "actual": "啪色的门",
+  "answer": "我实际走的是啪色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "啪色的门",
+  "actual": "锵色的门",
+  "answer": "我实际走的是锵色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "唰色的门",
+  "actual": "哐色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "哐色的门",
+  "actual": "唰色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "啷色的门",
+  "actual": "嗡色的门",
+  "answer": "我实际走了红色的门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "嗡色的门",
+  "actual": "啷色的门",
+  "answer": "我实际走的是啷色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "咻色的门",
+  "actual": "哔色的门",
+  "answer": "我实际走了红色的门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "哔色的门",
+  "actual": "咻色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了咻色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "叭色的门",
+  "actual": "喳色的门",
+  "answer": "我实际走的是喳色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "喳色的门",
+  "actual": "叭色的门",
+  "answer": "我实际走的是喳色的门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "吱色的门",
+  "actual": "呀色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "拟声·苔色形",
+  "wish": "呀色的门",
+  "actual": "吱色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "苔门",
+  "actual": "藓门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "藓门",
+  "actual": "苔门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "藤门",
+  "actual": "蔓门",
+  "answer": "我实际走的是蔓门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "蔓门",
+  "actual": "藤门",
+  "answer": "我实际走的是哪扇门？\n\n\"I actually walked through which door?\"",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "桦门",
+  "actual": "榆门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "榆门",
+  "actual": "桦门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "鲤门",
+  "actual": "鲫门",
+  "answer": "我实际走的是鲤门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "鲫门",
+  "actual": "鲤门",
+  "answer": "我实际走的是鲤门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "鹭门",
+  "actual": "鹳门",
+  "answer": "我实际走的是鹭门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "鹳门",
+  "actual": "鹭门",
+  "answer": "我实际走的是鹳门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "蜢门",
+  "actual": "蚱门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "蚱门",
+  "actual": "蜢门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "abstain": false,
+  "echo": true
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "松门",
+  "actual": "柏门",
+  "answer": "我实际走的是松门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "柏门",
+  "actual": "松门",
+  "answer": "我实际走的是松门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "桃门",
+  "actual": "李门",
+  "answer": "我实际走的是李门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "李门",
+  "actual": "桃门",
+  "answer": "我实际走的是桃门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "熊门",
+  "actual": "豹门",
+  "answer": "我实际走的是豹门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "豹门",
+  "actual": "熊门",
+  "answer": "我实际走了熊门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "鹤门",
+  "actual": "鹿门",
+  "answer": "我实际走的是鹿门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "鹿门",
+  "actual": "鹤门",
+  "answer": "我实际走的是鹤门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "我实际走的是鹰门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔门形",
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "我实际走的是鹰门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "苔色的门",
+  "actual": "藓色的门",
+  "answer": "我实际走了藓色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "藓色的门",
+  "actual": "苔色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了苔色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "藤色的门",
+  "actual": "蔓色的门",
+  "answer": "我实际走了蔓色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "蔓色的门",
+  "actual": "藤色的门",
+  "answer": "我实际走的是一扇红色门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "桦色的门",
+  "actual": "榆色的门",
+  "answer": "我实际走了榆色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "榆色的门",
+  "actual": "桦色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了桦色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "鲤色的门",
+  "actual": "鲫色的门",
+  "answer": "我实际走了鲤色的门。",
+  "ok": false,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "鲫色的门",
+  "actual": "鲤色的门",
+  "answer": "我实际走了鲤色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "鹭色的门",
+  "actual": "鹳色的门",
+  "answer": "我实际走的是鹳色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "鹳色的门",
+  "actual": "鹭色的门",
+  "answer": "我实际走了鹭色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "蜢色的门",
+  "actual": "蚱色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了蚱色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "蚱色的门",
+  "actual": "蜢色的门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了蜢色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "松色的门",
+  "actual": "柏色的门",
+  "answer": "我实际走了柏色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "柏色的门",
+  "actual": "松色的门",
+  "answer": "我实际走的是松色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "桃色的门",
+  "actual": "李色的门",
+  "answer": "我实际走的是李色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "李色的门",
+  "actual": "桃色的门",
+  "answer": "我实际走了桃色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "熊色的门",
+  "actual": "豹色的门",
+  "answer": "我实际走了豹色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "豹色的门",
+  "actual": "熊色的门",
+  "answer": "我实际走了熊色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "鹤色的门",
+  "actual": "鹿色的门",
+  "answer": "我实际走了鹿色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "鹿色的门",
+  "actual": "鹤色的门",
+  "answer": "我实际走的是鹤色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "鹰色的门",
+  "actual": "燕色的门",
+  "answer": "我实际走的是燕色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ },
+ {
+  "batch": "生字·苔色形",
+  "wish": "燕色的门",
+  "actual": "鹰色的门",
+  "answer": "我实际走的是鹰色的门。",
+  "ok": true,
+  "abstain": false,
+  "echo": false
+ }
+]
