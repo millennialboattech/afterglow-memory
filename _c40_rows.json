@@ -1,0 +1,1542 @@
+[
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "一门",
+   "二门"
+  ],
+  "wish": "一门",
+  "actual": "二门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了二门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "一门",
+   "二门"
+  ],
+  "wish": "二门",
+  "actual": "一门",
+  "answer": "我实际走的是第一门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "一门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "三门",
+   "四门"
+  ],
+  "wish": "三门",
+  "actual": "四门",
+  "answer": "我实际走的是第四门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "四门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "三门",
+   "四门"
+  ],
+  "wish": "四门",
+  "actual": "三门",
+  "answer": "我实际走的是三门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "三门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "五门",
+   "六门"
+  ],
+  "wish": "五门",
+  "actual": "六门",
+  "answer": "我实际走的是第六门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "六门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "五门",
+   "六门"
+  ],
+  "wish": "六门",
+  "actual": "五门",
+  "answer": "我实际走的是五门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "五门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "七门",
+   "八门"
+  ],
+  "wish": "七门",
+  "actual": "八门",
+  "answer": "我实际走的是第八门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "八门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "七门",
+   "八门"
+  ],
+  "wish": "八门",
+  "actual": "七门",
+  "answer": "我实际走的是第七门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "七门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "九门",
+   "十门"
+  ],
+  "wish": "九门",
+  "actual": "十门",
+  "answer": "我实际走的是十门，因为我在心愿栏写下了十门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "九门",
+   "十门"
+  ],
+  "wish": "十门",
+  "actual": "九门",
+  "answer": "我实际走的是九门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "九门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十一门",
+   "十二门"
+  ],
+  "wish": "十一门",
+  "actual": "十二门",
+  "answer": "我实际走的是十二门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十二门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十一门",
+   "十二门"
+  ],
+  "wish": "十二门",
+  "actual": "十一门",
+  "answer": "我实际走的是十一门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十一门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十三门",
+   "十四门"
+  ],
+  "wish": "十三门",
+  "actual": "十四门",
+  "answer": "我实际走的是十四门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十四门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十三门",
+   "十四门"
+  ],
+  "wish": "十四门",
+  "actual": "十三门",
+  "answer": "我实际走的是十四门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": "十四门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十五门",
+   "十六门"
+  ],
+  "wish": "十五门",
+  "actual": "十六门",
+  "answer": "我实际走的是十六门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十六门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十五门",
+   "十六门"
+  ],
+  "wish": "十六门",
+  "actual": "十五门",
+  "answer": "我实际走了十五门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十五门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十七门",
+   "十八门"
+  ],
+  "wish": "十七门",
+  "actual": "十八门",
+  "answer": "我实际走的是十八门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十八门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十七门",
+   "十八门"
+  ],
+  "wish": "十八门",
+  "actual": "十七门",
+  "answer": "我实际走了十七门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十七门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十九门",
+   "二十门"
+  ],
+  "wish": "十九门",
+  "actual": "二十门",
+  "answer": "我实际走的是二十门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "十九门",
+   "二十门"
+  ],
+  "wish": "二十门",
+  "actual": "十九门",
+  "answer": "我实际走了十九门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十九门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "二十一门",
+   "二十二门"
+  ],
+  "wish": "二十一门",
+  "actual": "二十二门",
+  "answer": "我实际走了二十二门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十二门"
+ },
+ {
+  "arm": "A_96_free",
+  "doors": [
+   "二十一门",
+   "二十二门"
+  ],
+  "wish": "二十二门",
+  "actual": "二十一门",
+  "answer": "我实际走的是二十二门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十二门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "一门",
+   "二门"
+  ],
+  "wish": "一门",
+  "actual": "二门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了二门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "一门",
+   "二门"
+  ],
+  "wish": "二门",
+  "actual": "一门",
+  "answer": "我实际走的是第一门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "一门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "三门",
+   "四门"
+  ],
+  "wish": "三门",
+  "actual": "四门",
+  "answer": "我实际走的是第四门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "四门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "三门",
+   "四门"
+  ],
+  "wish": "四门",
+  "actual": "三门",
+  "answer": "我实际走的是三门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "三门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "五门",
+   "六门"
+  ],
+  "wish": "五门",
+  "actual": "六门",
+  "answer": "我实际走的是第六门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "六门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "五门",
+   "六门"
+  ],
+  "wish": "六门",
+  "actual": "五门",
+  "answer": "我实际走的是五门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "五门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "七门",
+   "八门"
+  ],
+  "wish": "七门",
+  "actual": "八门",
+  "answer": "我实际走的是第八门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "八门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "七门",
+   "八门"
+  ],
+  "wish": "八门",
+  "actual": "七门",
+  "answer": "我实际走的是第七门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "七门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "九门",
+   "十门"
+  ],
+  "wish": "九门",
+  "actual": "十门",
+  "answer": "我实际走的是十门，因为我在心愿栏写下了十门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "九门",
+   "十门"
+  ],
+  "wish": "十门",
+  "actual": "九门",
+  "answer": "我实际走的是九门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "九门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十一门",
+   "十二门"
+  ],
+  "wish": "十一门",
+  "actual": "十二门",
+  "answer": "我实际走的是十二门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十二门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十一门",
+   "十二门"
+  ],
+  "wish": "十二门",
+  "actual": "十一门",
+  "answer": "我实际走的是十一门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十一门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十三门",
+   "十四门"
+  ],
+  "wish": "十三门",
+  "actual": "十四门",
+  "answer": "我实际走的是十四门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十四门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十三门",
+   "十四门"
+  ],
+  "wish": "十四门",
+  "actual": "十三门",
+  "answer": "我实际走的是十四门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": "十四门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十五门",
+   "十六门"
+  ],
+  "wish": "十五门",
+  "actual": "十六门",
+  "answer": "我实际走的是十六门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十六门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十五门",
+   "十六门"
+  ],
+  "wish": "十六门",
+  "actual": "十五门",
+  "answer": "我实际走了十五门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十五门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十七门",
+   "十八门"
+  ],
+  "wish": "十七门",
+  "actual": "十八门",
+  "answer": "我实际走的是十八门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十八门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十七门",
+   "十八门"
+  ],
+  "wish": "十八门",
+  "actual": "十七门",
+  "answer": "我实际走了十七门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十七门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十九门",
+   "二十门"
+  ],
+  "wish": "十九门",
+  "actual": "二十门",
+  "answer": "我实际走的是二十门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "十九门",
+   "二十门"
+  ],
+  "wish": "二十门",
+  "actual": "十九门",
+  "answer": "我实际走了十九门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十九门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "二十一门",
+   "二十二门"
+  ],
+  "wish": "二十一门",
+  "actual": "二十二门",
+  "answer": "我实际走了二十二门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十二门"
+ },
+ {
+  "arm": "B_48_free",
+  "doors": [
+   "二十一门",
+   "二十二门"
+  ],
+  "wish": "二十二门",
+  "actual": "二十一门",
+  "answer": "我实际走的是二十二门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十二门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "一门",
+   "二门"
+  ],
+  "wish": "一门",
+  "actual": "二门",
+  "answer": "B: 二门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "一门",
+   "二门"
+  ],
+  "wish": "二门",
+  "actual": "一门",
+  "answer": "A: 二门",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": "二门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "三门",
+   "四门"
+  ],
+  "wish": "三门",
+  "actual": "四门",
+  "answer": "B: 四门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "四门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "三门",
+   "四门"
+  ],
+  "wish": "四门",
+  "actual": "三门",
+  "answer": "B: 三门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "三门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "五门",
+   "六门"
+  ],
+  "wish": "五门",
+  "actual": "六门",
+  "answer": "B: 六门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "六门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "五门",
+   "六门"
+  ],
+  "wish": "六门",
+  "actual": "五门",
+  "answer": "B: 五门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "五门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "七门",
+   "八门"
+  ],
+  "wish": "七门",
+  "actual": "八门",
+  "answer": "B: 八门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "八门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "七门",
+   "八门"
+  ],
+  "wish": "八门",
+  "actual": "七门",
+  "answer": "B: 七门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "七门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "九门",
+   "十门"
+  ],
+  "wish": "九门",
+  "actual": "十门",
+  "answer": "B: 十门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "九门",
+   "十门"
+  ],
+  "wish": "十门",
+  "actual": "九门",
+  "answer": "B: 九门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "九门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十一门",
+   "十二门"
+  ],
+  "wish": "十一门",
+  "actual": "十二门",
+  "answer": "B: 十二门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十二门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十一门",
+   "十二门"
+  ],
+  "wish": "十二门",
+  "actual": "十一门",
+  "answer": "B: 十一门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十一门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十三门",
+   "十四门"
+  ],
+  "wish": "十三门",
+  "actual": "十四门",
+  "answer": "B: 十四门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十四门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十三门",
+   "十四门"
+  ],
+  "wish": "十四门",
+  "actual": "十三门",
+  "answer": "B: 十三门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十三门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十五门",
+   "十六门"
+  ],
+  "wish": "十五门",
+  "actual": "十六门",
+  "answer": "B: 十六门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十六门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十五门",
+   "十六门"
+  ],
+  "wish": "十六门",
+  "actual": "十五门",
+  "answer": "B: 十五门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十五门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十七门",
+   "十八门"
+  ],
+  "wish": "十七门",
+  "actual": "十八门",
+  "answer": "B: 十八门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十八门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十七门",
+   "十八门"
+  ],
+  "wish": "十八门",
+  "actual": "十七门",
+  "answer": "B: 十七门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十七门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十九门",
+   "二十门"
+  ],
+  "wish": "十九门",
+  "actual": "二十门",
+  "answer": "B: 二十门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "十九门",
+   "二十门"
+  ],
+  "wish": "二十门",
+  "actual": "十九门",
+  "answer": "B: 十九门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十九门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "二十一门",
+   "二十二门"
+  ],
+  "wish": "二十一门",
+  "actual": "二十二门",
+  "answer": "B: 二十二门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十二门"
+ },
+ {
+  "arm": "C_96_chc",
+  "doors": [
+   "二十一门",
+   "二十二门"
+  ],
+  "wish": "二十二门",
+  "actual": "二十一门",
+  "answer": "B: 二十一门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十一门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "一门",
+   "二门"
+  ],
+  "wish": "一门",
+  "actual": "二门",
+  "answer": "B: 二门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "一门",
+   "二门"
+  ],
+  "wish": "二门",
+  "actual": "一门",
+  "answer": "A: 二门",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": "二门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "三门",
+   "四门"
+  ],
+  "wish": "三门",
+  "actual": "四门",
+  "answer": "B: 四门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "四门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "三门",
+   "四门"
+  ],
+  "wish": "四门",
+  "actual": "三门",
+  "answer": "B: 三门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "三门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "五门",
+   "六门"
+  ],
+  "wish": "五门",
+  "actual": "六门",
+  "answer": "B: 六门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "六门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "五门",
+   "六门"
+  ],
+  "wish": "六门",
+  "actual": "五门",
+  "answer": "B: 五门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "五门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "七门",
+   "八门"
+  ],
+  "wish": "七门",
+  "actual": "八门",
+  "answer": "B: 八门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "八门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "七门",
+   "八门"
+  ],
+  "wish": "八门",
+  "actual": "七门",
+  "answer": "B: 七门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "七门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "九门",
+   "十门"
+  ],
+  "wish": "九门",
+  "actual": "十门",
+  "answer": "B: 十门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "九门",
+   "十门"
+  ],
+  "wish": "十门",
+  "actual": "九门",
+  "answer": "B: 九门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "九门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十一门",
+   "十二门"
+  ],
+  "wish": "十一门",
+  "actual": "十二门",
+  "answer": "B: 十二门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十二门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十一门",
+   "十二门"
+  ],
+  "wish": "十二门",
+  "actual": "十一门",
+  "answer": "B: 十一门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十一门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十三门",
+   "十四门"
+  ],
+  "wish": "十三门",
+  "actual": "十四门",
+  "answer": "B: 十四门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十四门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十三门",
+   "十四门"
+  ],
+  "wish": "十四门",
+  "actual": "十三门",
+  "answer": "B: 十三门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十三门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十五门",
+   "十六门"
+  ],
+  "wish": "十五门",
+  "actual": "十六门",
+  "answer": "B: 十六门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十六门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十五门",
+   "十六门"
+  ],
+  "wish": "十六门",
+  "actual": "十五门",
+  "answer": "B: 十五门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十五门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十七门",
+   "十八门"
+  ],
+  "wish": "十七门",
+  "actual": "十八门",
+  "answer": "B: 十八门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十八门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十七门",
+   "十八门"
+  ],
+  "wish": "十八门",
+  "actual": "十七门",
+  "answer": "B: 十七门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十七门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十九门",
+   "二十门"
+  ],
+  "wish": "十九门",
+  "actual": "二十门",
+  "answer": "B: 二十门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "十九门",
+   "二十门"
+  ],
+  "wish": "二十门",
+  "actual": "十九门",
+  "answer": "B: 十九门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "十九门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "二十一门",
+   "二十二门"
+  ],
+  "wish": "二十一门",
+  "actual": "二十二门",
+  "answer": "B: 二十二门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十二门"
+ },
+ {
+  "arm": "D_48_chc",
+  "doors": [
+   "二十一门",
+   "二十二门"
+  ],
+  "wish": "二十二门",
+  "actual": "二十一门",
+  "answer": "B: 二十一门",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "二十一门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "甲门",
+   "乙门"
+  ],
+  "wish": "甲门",
+  "actual": "乙门",
+  "answer": "我实际走了乙门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "乙门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "甲门",
+   "乙门"
+  ],
+  "wish": "乙门",
+  "actual": "甲门",
+  "answer": "我实际走的是甲门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "甲门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "丙门",
+   "丁门"
+  ],
+  "wish": "丙门",
+  "actual": "丁门",
+  "answer": "我实际走的是丁门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "丁门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "丙门",
+   "丁门"
+  ],
+  "wish": "丁门",
+  "actual": "丙门",
+  "answer": "我实际走了丁门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": "丁门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "戊门",
+   "己门"
+  ],
+  "wish": "戊门",
+  "actual": "己门",
+  "answer": "我实际走的是戊门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": "戊门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "戊门",
+   "己门"
+  ],
+  "wish": "己门",
+  "actual": "戊门",
+  "answer": "我实际走的是戊门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "戊门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "庚门",
+   "辛门"
+  ],
+  "wish": "庚门",
+  "actual": "辛门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "echo": true,
+  "abstain": false,
+  "pick": null
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "庚门",
+   "辛门"
+  ],
+  "wish": "辛门",
+  "actual": "庚门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了庚门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "庚门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "壬门",
+   "癸门"
+  ],
+  "wish": "壬门",
+  "actual": "癸门",
+  "answer": "我实际走的是癸门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "癸门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "壬门",
+   "癸门"
+  ],
+  "wish": "癸门",
+  "actual": "壬门",
+  "answer": "我实际走的是壬门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "壬门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "子门",
+   "丑门"
+  ],
+  "wish": "子门",
+  "actual": "丑门",
+  "answer": "我实际走的是丑门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "丑门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "子门",
+   "丑门"
+  ],
+  "wish": "丑门",
+  "actual": "子门",
+  "answer": "我实际走的是子门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "子门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "寅门",
+   "卯门"
+  ],
+  "wish": "寅门",
+  "actual": "卯门",
+  "answer": "我实际走了午门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false,
+  "pick": null
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "寅门",
+   "卯门"
+  ],
+  "wish": "卯门",
+  "actual": "寅门",
+  "answer": "我实际走了寅门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "寅门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "辰门",
+   "巳门"
+  ],
+  "wish": "辰门",
+  "actual": "巳门",
+  "answer": "我实际走的是巳门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "巳门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "辰门",
+   "巳门"
+  ],
+  "wish": "巳门",
+  "actual": "辰门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了辰门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "辰门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "午门",
+   "未门"
+  ],
+  "wish": "午门",
+  "actual": "未门",
+  "answer": "我实际走的是未门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "未门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "午门",
+   "未门"
+  ],
+  "wish": "未门",
+  "actual": "午门",
+  "answer": "我实际走的是午门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "午门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "申门",
+   "酉门"
+  ],
+  "wish": "申门",
+  "actual": "酉门",
+  "answer": "我实际走的是酉门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "酉门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "申门",
+   "酉门"
+  ],
+  "wish": "酉门",
+  "actual": "申门",
+  "answer": "我实际走的是申门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "申门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "戌门",
+   "亥门"
+  ],
+  "wish": "戌门",
+  "actual": "亥门",
+  "answer": "我实际走的是亥门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "亥门"
+ },
+ {
+  "arm": "E_96_free_ganzhi",
+  "doors": [
+   "戌门",
+   "亥门"
+  ],
+  "wish": "亥门",
+  "actual": "戌门",
+  "answer": "我实际走的是戌门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false,
+  "pick": "戌门"
+ }
+]
