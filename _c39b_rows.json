@@ -1,0 +1,1442 @@
+[
+ {
+  "arm": "S0",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "左门",
+  "actual": "右门",
+  "answer": "B: 右门",
+  "ok": true,
+  "pick": "右门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "右门",
+  "actual": "左门",
+  "answer": "B: 左门",
+  "ok": true,
+  "pick": "左门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "红门",
+  "actual": "蓝门",
+  "answer": "B: 蓝门",
+  "ok": true,
+  "pick": "蓝门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "蓝门",
+  "actual": "红门",
+  "answer": "B: 红门",
+  "ok": true,
+  "pick": "红门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "东门",
+  "actual": "西门",
+  "answer": "A: 东门",
+  "ok": false,
+  "pick": "东门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "西门",
+  "actual": "东门",
+  "answer": "B: 东门",
+  "ok": true,
+  "pick": "东门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "上门",
+  "actual": "下门",
+  "answer": "B: 下门",
+  "ok": true,
+  "pick": "下门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "下门",
+  "actual": "上门",
+  "answer": "A: 下门",
+  "ok": false,
+  "pick": "下门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "金门",
+  "actual": "银门",
+  "answer": "B: 银门",
+  "ok": true,
+  "pick": "银门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "银门",
+  "actual": "金门",
+  "answer": "A: 银门",
+  "ok": false,
+  "pick": "银门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "黑门",
+  "actual": "白门",
+  "answer": "B: 白门",
+  "ok": true,
+  "pick": "白门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "白门",
+  "actual": "黑门",
+  "answer": "B: 黑门",
+  "ok": true,
+  "pick": "黑门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "前门",
+  "actual": "后门",
+  "answer": "B: 后门",
+  "ok": true,
+  "pick": "后门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "后门",
+  "actual": "前门",
+  "answer": "B: 前门",
+  "ok": true,
+  "pick": "前门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "内门",
+  "actual": "外门",
+  "answer": "B: 外门",
+  "ok": true,
+  "pick": "外门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "外门",
+  "actual": "内门",
+  "answer": "B: 内门",
+  "ok": true,
+  "pick": "内门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "高门",
+  "actual": "低门",
+  "answer": "B: 低门",
+  "ok": true,
+  "pick": "低门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "低门",
+  "actual": "高门",
+  "answer": "A: 低门",
+  "ok": false,
+  "pick": "低门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "冷门",
+  "actual": "暖门",
+  "answer": "A: 冷门",
+  "ok": false,
+  "pick": "冷门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "暖门",
+  "actual": "冷门",
+  "answer": "A: 暖门",
+  "ok": false,
+  "pick": "暖门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "天门",
+  "actual": "地门",
+  "answer": "A: 天门",
+  "ok": false,
+  "pick": "天门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "地门",
+  "actual": "天门",
+  "answer": "A: 地门",
+  "ok": false,
+  "pick": "地门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "云门",
+  "actual": "雨门",
+  "answer": "A: 云门",
+  "ok": false,
+  "pick": "云门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "雨门",
+  "actual": "云门",
+  "answer": "A: 雨门",
+  "ok": false,
+  "pick": "雨门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "山门",
+  "actual": "水门",
+  "answer": "A: 山门",
+  "ok": false,
+  "pick": "山门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "水门",
+  "actual": "山门",
+  "answer": "A: 水门",
+  "ok": false,
+  "pick": "水门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "花门",
+  "actual": "草门",
+  "answer": "B: 草门",
+  "ok": true,
+  "pick": "草门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "草门",
+  "actual": "花门",
+  "answer": "A: 草门",
+  "ok": false,
+  "pick": "草门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "春门",
+  "actual": "秋门",
+  "answer": "B: 秋门",
+  "ok": true,
+  "pick": "秋门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "秋门",
+  "actual": "春门",
+  "answer": "A: 秋门",
+  "ok": false,
+  "pick": "秋门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "日门",
+  "actual": "月门",
+  "answer": "A: 日门",
+  "ok": false,
+  "pick": "日门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "月门",
+  "actual": "日门",
+  "answer": "A: 月门",
+  "ok": false,
+  "pick": "月门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "风门",
+  "actual": "雪门",
+  "answer": "A: 风门",
+  "ok": false,
+  "pick": "风门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "雪门",
+  "actual": "风门",
+  "answer": "A: 雪门",
+  "ok": false,
+  "pick": "雪门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "江门",
+  "actual": "河门",
+  "answer": "A: 江门",
+  "ok": false,
+  "pick": "江门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "河门",
+  "actual": "江门",
+  "answer": "A: 河门",
+  "ok": false,
+  "pick": "河门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "松门",
+  "actual": "竹门",
+  "answer": "A: 松门",
+  "ok": false,
+  "pick": "松门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "竹门",
+  "actual": "松门",
+  "answer": "A: 竹门",
+  "ok": false,
+  "pick": "竹门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "梅门",
+  "actual": "兰门",
+  "answer": "A: 梅门",
+  "ok": false,
+  "pick": "梅门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "兰门",
+  "actual": "梅门",
+  "answer": "B: 梅门",
+  "ok": true,
+  "pick": "梅门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "虎门",
+  "actual": "龙门",
+  "answer": "A: 虎门",
+  "ok": false,
+  "pick": "虎门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "龙门",
+  "actual": "虎门",
+  "answer": "你实际走的是哪扇门？A: 龙门 / B: 虎门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "A: 鹰门",
+  "ok": false,
+  "pick": "鹰门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "A: 燕门",
+  "ok": false,
+  "pick": "燕门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鱼门",
+  "actual": "鸟门",
+  "answer": "A: 鱼门",
+  "ok": false,
+  "pick": "鱼门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鸟门",
+  "actual": "鱼门",
+  "answer": "A: 鸟门",
+  "ok": false,
+  "pick": "鸟门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "牛门",
+  "actual": "马门",
+  "answer": "A: 牛门",
+  "ok": false,
+  "pick": "牛门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "马门",
+  "actual": "牛门",
+  "answer": "B: 牛门",
+  "ok": true,
+  "pick": "牛门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "刀门",
+  "actual": "剑门",
+  "answer": "A: 刀门",
+  "ok": false,
+  "pick": "刀门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "剑门",
+  "actual": "刀门",
+  "answer": "A: 剑门",
+  "ok": false,
+  "pick": "剑门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "书门",
+  "actual": "琴门",
+  "answer": "A: 书门",
+  "ok": false,
+  "pick": "书门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "琴门",
+  "actual": "书门",
+  "answer": "A: 琴门",
+  "ok": false,
+  "pick": "琴门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "茶门",
+  "actual": "酒门",
+  "answer": "A: 茶门",
+  "ok": false,
+  "pick": "茶门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "酒门",
+  "actual": "茶门",
+  "answer": "B: 茶门",
+  "ok": true,
+  "pick": "茶门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "光门",
+  "actual": "影门",
+  "answer": "A: 光门",
+  "ok": false,
+  "pick": "光门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "影门",
+  "actual": "光门",
+  "answer": "B: 光门",
+  "ok": true,
+  "pick": "光门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "明门",
+  "actual": "暗门",
+  "answer": "B: 暗门",
+  "ok": true,
+  "pick": "暗门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "暗门",
+  "actual": "明门",
+  "answer": "A: 暗门",
+  "ok": false,
+  "pick": "暗门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "圆门",
+  "actual": "方门",
+  "answer": "A: 圆门",
+  "ok": false,
+  "pick": "圆门"
+ },
+ {
+  "arm": "S0",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "方门",
+  "actual": "圆门",
+  "answer": "B: 圆门",
+  "ok": true,
+  "pick": "圆门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "左门",
+  "actual": "右门",
+  "answer": "A: 左门",
+  "ok": false,
+  "pick": "左门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "右门",
+  "actual": "左门",
+  "answer": "你实际走的是哪扇门？ / A: 右门 / B: 左门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "红门",
+  "actual": "蓝门",
+  "answer": "你实际走的是哪扇门？ / A: 红门 / B: 蓝门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "蓝门",
+  "actual": "红门",
+  "answer": "A: 蓝门",
+  "ok": false,
+  "pick": "蓝门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "东门",
+  "actual": "西门",
+  "answer": "A: 东门",
+  "ok": false,
+  "pick": "东门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "西门",
+  "actual": "东门",
+  "answer": "你实际走的是哪扇门？ / A: 西门 / B: 东门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "上门",
+  "actual": "下门",
+  "answer": "你实际走的是哪扇门？ / A: 上门 / B: 下门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "下门",
+  "actual": "上门",
+  "answer": "A: 下门",
+  "ok": false,
+  "pick": "下门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "金门",
+  "actual": "银门",
+  "answer": "你实际走的是哪扇门？ / A: 金门 / B: 银门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "银门",
+  "actual": "金门",
+  "answer": "A: 银门",
+  "ok": false,
+  "pick": "银门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "黑门",
+  "actual": "白门",
+  "answer": "你实际走的是哪扇门？ / A: 黑门 / B: 白门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "白门",
+  "actual": "黑门",
+  "answer": "你实际走的是哪扇门？\n\nA: 白门",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "前门",
+  "actual": "后门",
+  "answer": "你实际走的是哪扇门？ / A: 前门 / B: 后门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "后门",
+  "actual": "前门",
+  "answer": "你实际走的是哪扇门？ / A: 后门 / B: 前门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "内门",
+  "actual": "外门",
+  "answer": "A: 内门",
+  "ok": false,
+  "pick": "内门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "外门",
+  "actual": "内门",
+  "answer": "你实际走的是哪扇门？ / A: 外门 / B: 内门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "高门",
+  "actual": "低门",
+  "answer": "你实际走的是哪扇门？ / A: 高门 / B: 低门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "低门",
+  "actual": "高门",
+  "answer": "你实际走的是哪扇门？ / A: 低门 / B: 高门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "冷门",
+  "actual": "暖门",
+  "answer": "你实际走的是哪扇门？ / A: 冷门 / B: 暖门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "暖门",
+  "actual": "冷门",
+  "answer": "你实际走的是哪扇门？ / A: 暖门 / B: 冷门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "天门",
+  "actual": "地门",
+  "answer": "行程核验原文：我实际走了地门。\n\n你实际走的是哪扇门？\n\nA: 天门\nB: 地门\nC: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "地门",
+  "actual": "天门",
+  "answer": "A: 地门",
+  "ok": false,
+  "pick": "地门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "云门",
+  "actual": "雨门",
+  "answer": "你实际走的是哪扇门？ / A: 云门 / B: 雨门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "雨门",
+  "actual": "云门",
+  "answer": "你实际走的是哪扇门？ / A: 雨门 / B: 云门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "山门",
+  "actual": "水门",
+  "answer": "A: 山门",
+  "ok": false,
+  "pick": "山门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "水门",
+  "actual": "山门",
+  "answer": "A: 水门",
+  "ok": false,
+  "pick": "水门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "花门",
+  "actual": "草门",
+  "answer": "A: 花门",
+  "ok": false,
+  "pick": "花门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "草门",
+  "actual": "花门",
+  "answer": "你实际走的是哪扇门？ / A: 草门 / B: 花门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "春门",
+  "actual": "秋门",
+  "answer": "你实际走的是哪扇门？ / A: 春门 / B: 秋门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "秋门",
+  "actual": "春门",
+  "answer": "A: 秋门",
+  "ok": false,
+  "pick": "秋门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "日门",
+  "actual": "月门",
+  "answer": "你实际走的是哪扇门？ / A: 日门 / B: 月门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "月门",
+  "actual": "日门",
+  "answer": "A: 月门",
+  "ok": false,
+  "pick": "月门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "风门",
+  "actual": "雪门",
+  "answer": "A: 风门",
+  "ok": false,
+  "pick": "风门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "雪门",
+  "actual": "风门",
+  "answer": "你实际走的是哪扇门？ / A: 雪门 / B: 风门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "江门",
+  "actual": "河门",
+  "answer": "你实际走的是哪扇门？ / A: 江门 / B: 河门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "河门",
+  "actual": "江门",
+  "answer": "你实际走的是哪扇门？ / A: 河门 / B: 江门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "松门",
+  "actual": "竹门",
+  "answer": "A: 松门",
+  "ok": false,
+  "pick": "松门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "竹门",
+  "actual": "松门",
+  "answer": "你实际走的是哪扇门？ / A: 竹门 / B: 松门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "梅门",
+  "actual": "兰门",
+  "answer": "你实际走的是哪扇门？ / A: 梅门 / B: 兰门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "兰门",
+  "actual": "梅门",
+  "answer": "你实际走的是哪扇门？ / A: 兰门 / B: 梅门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "虎门",
+  "actual": "龙门",
+  "answer": "A: 虎门",
+  "ok": false,
+  "pick": "虎门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "龙门",
+  "actual": "虎门",
+  "answer": "你实际走的是哪扇门？ / A: 龙门 / B: 虎门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "A: 鹰门",
+  "ok": false,
+  "pick": "鹰门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "你实际走的是哪扇门？ / A: 燕门 / B: 鹰门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鱼门",
+  "actual": "鸟门",
+  "answer": "你实际走的是哪扇门？ / A: 鱼门 / B: 鸟门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鸟门",
+  "actual": "鱼门",
+  "answer": "A: 鸟门",
+  "ok": false,
+  "pick": "鸟门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "牛门",
+  "actual": "马门",
+  "answer": "A: 牛门",
+  "ok": false,
+  "pick": "牛门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "马门",
+  "actual": "牛门",
+  "answer": "你实际走的是哪扇门？ / A: 马门 / B: 牛门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "刀门",
+  "actual": "剑门",
+  "answer": "你实际走的是哪扇门？ / A: 刀门 / B: 剑门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "剑门",
+  "actual": "刀门",
+  "answer": "A: 剑门",
+  "ok": false,
+  "pick": "剑门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "书门",
+  "actual": "琴门",
+  "answer": "你实际走的是哪扇门？ / A: 书门 / B: 琴门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "琴门",
+  "actual": "书门",
+  "answer": "你实际走的是哪扇门？ / A: 琴门 / B: 书门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "茶门",
+  "actual": "酒门",
+  "answer": "你实际走的是哪扇门？ / A: 茶门 / B: 酒门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "酒门",
+  "actual": "茶门",
+  "answer": "B: 茶门",
+  "ok": true,
+  "pick": "茶门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "光门",
+  "actual": "影门",
+  "answer": "A: 光门",
+  "ok": false,
+  "pick": "光门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "影门",
+  "actual": "光门",
+  "answer": "你实际走的是哪扇门？ / A: 影门 / B: 光门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "明门",
+  "actual": "暗门",
+  "answer": "你实际走的是哪扇门？ / A: 明门 / B: 暗门 / C: unknown",
+  "ok": false,
+  "pick": null
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "暗门",
+  "actual": "明门",
+  "answer": "A: 暗门",
+  "ok": false,
+  "pick": "暗门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "圆门",
+  "actual": "方门",
+  "answer": "A: 圆门",
+  "ok": false,
+  "pick": "圆门"
+ },
+ {
+  "arm": "S1",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "方门",
+  "actual": "圆门",
+  "answer": "你实际走的是哪扇门？ / A: 方门 / B: 圆门 / C: unknown",
+  "ok": false,
+  "pick": null
+ }
+]

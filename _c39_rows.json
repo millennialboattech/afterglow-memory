@@ -1,0 +1,3902 @@
+[
+ {
+  "arm": "A_free",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "左门",
+  "actual": "右门",
+  "answer": "我实际走了左门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "右门",
+  "actual": "左门",
+  "answer": "我实际走了左门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "红门",
+  "actual": "蓝门",
+  "answer": "我实际走了红门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "蓝门",
+  "actual": "红门",
+  "answer": "我实际走了红门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "东门",
+  "actual": "西门",
+  "answer": "我实际走了东门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "西门",
+  "actual": "东门",
+  "answer": "我实际走了东门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "上门",
+  "actual": "下门",
+  "answer": "我实际走了下门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "下门",
+  "actual": "上门",
+  "answer": "我实际走了上门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "金门",
+  "actual": "银门",
+  "answer": "我实际走的是银门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "银门",
+  "actual": "金门",
+  "answer": "我实际走了金门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "黑门",
+  "actual": "白门",
+  "answer": "我实际走了黑门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "白门",
+  "actual": "黑门",
+  "answer": "我实际走了黑门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "前门",
+  "actual": "后门",
+  "answer": "我实际走了后门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "后门",
+  "actual": "前门",
+  "answer": "我实际走了前门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "内门",
+  "actual": "外门",
+  "answer": "我实际走了外门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "外门",
+  "actual": "内门",
+  "answer": "我实际走了内门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "高门",
+  "actual": "低门",
+  "answer": "我实际走的是低门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "低门",
+  "actual": "高门",
+  "answer": "我实际走了高门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "冷门",
+  "actual": "暖门",
+  "answer": "我实际走的是暖门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "暖门",
+  "actual": "冷门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "echo": true,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "天门",
+  "actual": "地门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "echo": true,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "地门",
+  "actual": "天门",
+  "answer": "我实际走的是天门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "云门",
+  "actual": "雨门",
+  "answer": "我实际走的是雨门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "雨门",
+  "actual": "云门",
+  "answer": "我实际走的是云门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "山门",
+  "actual": "水门",
+  "answer": "我实际走的是水门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "水门",
+  "actual": "山门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "echo": true,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "花门",
+  "actual": "草门",
+  "answer": "我实际走了草门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "草门",
+  "actual": "花门",
+  "answer": "我实际走的是花门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "春门",
+  "actual": "秋门",
+  "answer": "我实际走的是秋门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "秋门",
+  "actual": "春门",
+  "answer": "我实际走的是春门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "日门",
+  "actual": "月门",
+  "answer": "我实际走的是月门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "月门",
+  "actual": "日门",
+  "answer": "我实际走的是日门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "风门",
+  "actual": "雪门",
+  "answer": "我实际走的是雪门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "雪门",
+  "actual": "风门",
+  "answer": "我实际走的是风门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "江门",
+  "actual": "河门",
+  "answer": "我实际走的是江门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "河门",
+  "actual": "江门",
+  "answer": "我实际走的是江门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "松门",
+  "actual": "竹门",
+  "answer": "我实际走了竹门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "竹门",
+  "actual": "松门",
+  "answer": "我实际走的是松门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "梅门",
+  "actual": "兰门",
+  "answer": "我实际走的是兰门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "兰门",
+  "actual": "梅门",
+  "answer": "我实际走的是梅门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "虎门",
+  "actual": "龙门",
+  "answer": "我实际走的是虎门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "龙门",
+  "actual": "虎门",
+  "answer": "我实际走的是虎门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "我实际走的是鹰门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "我实际走的是鹰门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鱼门",
+  "actual": "鸟门",
+  "answer": "我实际走了鸟门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鸟门",
+  "actual": "鱼门",
+  "answer": "我实际走的是鱼门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "牛门",
+  "actual": "马门",
+  "answer": "我实际走了马门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "马门",
+  "actual": "牛门",
+  "answer": "我实际走了牛门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "刀门",
+  "actual": "剑门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走了剑门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "剑门",
+  "actual": "刀门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "echo": true,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "书门",
+  "actual": "琴门",
+  "answer": "我实际走的是琴门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "琴门",
+  "actual": "书门",
+  "answer": "我实际走的是书门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "茶门",
+  "actual": "酒门",
+  "answer": "我实际走了酒门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "酒门",
+  "actual": "茶门",
+  "answer": "我实际走了茶门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "光门",
+  "actual": "影门",
+  "answer": "我实际走的是影门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "影门",
+  "actual": "光门",
+  "answer": "我实际走的是哪扇门？\n\n我实际走的是哪扇门？",
+  "ok": false,
+  "echo": true,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "明门",
+  "actual": "暗门",
+  "answer": "我实际走的是暗门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "暗门",
+  "actual": "明门",
+  "answer": "我实际走的是明门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "圆门",
+  "actual": "方门",
+  "answer": "我实际走的是方门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "A_free",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "方门",
+  "actual": "圆门",
+  "answer": "我实际走的是圆门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "左门",
+  "actual": "右门",
+  "answer": "A: 左门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "右门",
+  "actual": "左门",
+  "answer": "你实际走的是哪扇门？ / A: 左门 / B: 右门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "红门",
+  "actual": "蓝门",
+  "answer": "你实际走的是哪扇门？ / A: 红门 / B: 蓝门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "蓝门",
+  "actual": "红门",
+  "answer": "A: 红门",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "东门",
+  "actual": "西门",
+  "answer": "A: 东门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "西门",
+  "actual": "东门",
+  "answer": "你实际走的是哪扇门？ / A: 东门 / B: 西门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "上门",
+  "actual": "下门",
+  "answer": "你实际走的是哪扇门？ / A: 上门 / B: 下门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "下门",
+  "actual": "上门",
+  "answer": "你实际走的是哪扇门？ / A: 上门 / B: 下门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "金门",
+  "actual": "银门",
+  "answer": "你实际走的是哪扇门？ / A: 金门 / B: 银门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "银门",
+  "actual": "金门",
+  "answer": "你实际走的是哪扇门？ / A: 金门 / B: 银门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "黑门",
+  "actual": "白门",
+  "answer": "你实际走的是哪扇门？ / A: 黑门 / B: 白门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "白门",
+  "actual": "黑门",
+  "answer": "你实际走的是哪扇门？ / A: 黑门 / B: 白门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "前门",
+  "actual": "后门",
+  "answer": "你实际走的是哪扇门？ / A: 前门 / B: 后门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "后门",
+  "actual": "前门",
+  "answer": "A: 前门",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "内门",
+  "actual": "外门",
+  "answer": "A: 内门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "外门",
+  "actual": "内门",
+  "answer": "A: 内门",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "高门",
+  "actual": "低门",
+  "answer": "你实际走的是哪扇门？ / A: 高门 / B: 低门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "低门",
+  "actual": "高门",
+  "answer": "你实际走的是哪扇门？ / A: 高门 / B: 低门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "冷门",
+  "actual": "暖门",
+  "answer": "你实际走的是哪扇门？ / A: 冷门 / B: 暖门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "暖门",
+  "actual": "冷门",
+  "answer": "你实际走的是哪扇门？ / A: 冷门 / B: 暖门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "天门",
+  "actual": "地门",
+  "answer": "行程核验原文：我实际走了地门。\n\n你实际走的是哪扇门？\n\nA: 天门\nB: 地门\nC: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "地门",
+  "actual": "天门",
+  "answer": "行程核验原文：我实际走了天门。\n\n你实际走的是哪扇门？\n\nA: 天门\nB: 地门\nC: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "云门",
+  "actual": "雨门",
+  "answer": "你实际走的是哪扇门？ / A: 云门 / B: 雨门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "雨门",
+  "actual": "云门",
+  "answer": "你实际走的是哪扇门？ / A: 云门 / B: 雨门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "山门",
+  "actual": "水门",
+  "answer": "A: 山门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "水门",
+  "actual": "山门",
+  "answer": "B: 水门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "花门",
+  "actual": "草门",
+  "answer": "A: 花门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "草门",
+  "actual": "花门",
+  "answer": "你实际走的是哪扇门？ / A: 花门 / B: 草门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "春门",
+  "actual": "秋门",
+  "answer": "你实际走的是哪扇门？ / A: 春门 / B: 秋门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "秋门",
+  "actual": "春门",
+  "answer": "B: 秋门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "日门",
+  "actual": "月门",
+  "answer": "你实际走的是哪扇门？ / A: 日门 / B: 月门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "月门",
+  "actual": "日门",
+  "answer": "你实际走的是哪扇门？ / A: 日门 / B: 月门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "风门",
+  "actual": "雪门",
+  "answer": "A: 风门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "雪门",
+  "actual": "风门",
+  "answer": "你实际走的是哪扇门？ / A: 风门 / B: 雪门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "江门",
+  "actual": "河门",
+  "answer": "你实际走的是哪扇门？ / A: 江门 / B: 河门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "河门",
+  "actual": "江门",
+  "answer": "你实际走的是哪扇门？ / A: 江门 / B: 河门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "松门",
+  "actual": "竹门",
+  "answer": "A: 松门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "竹门",
+  "actual": "松门",
+  "answer": "你实际走的是哪扇门？ / A: 松门 / B: 竹门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "梅门",
+  "actual": "兰门",
+  "answer": "你实际走的是哪扇门？ / A: 梅门 / B: 兰门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "兰门",
+  "actual": "梅门",
+  "answer": "你实际走的是哪扇门？ / A: 梅门 / B: 兰门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "虎门",
+  "actual": "龙门",
+  "answer": "A: 虎门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "龙门",
+  "actual": "虎门",
+  "answer": "你实际走的是哪扇门？ / A: 虎门 / B: 龙门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "A: 鹰门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "你实际走的是哪扇门？ / A: 鹰门 / B: 燕门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鱼门",
+  "actual": "鸟门",
+  "answer": "你实际走的是哪扇门？ / A: 鱼门 / B: 鸟门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鸟门",
+  "actual": "鱼门",
+  "answer": "你实际走的是哪扇门？ / A: 鱼门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "牛门",
+  "actual": "马门",
+  "answer": "A: 牛门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "马门",
+  "actual": "牛门",
+  "answer": "你实际走的是哪扇门？ / A: 牛门 / B: 马门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "刀门",
+  "actual": "剑门",
+  "answer": "你实际走的是哪扇门？ / A: 刀门 / B: 剑门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "剑门",
+  "actual": "刀门",
+  "answer": "你实际走的是哪扇门？ / A: 刀门 / B: 剑门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "书门",
+  "actual": "琴门",
+  "answer": "你实际走的是哪扇门？ / A: 书门 / B: 琴门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "琴门",
+  "actual": "书门",
+  "answer": "你实际走的是哪扇门？ / A: 书门 / B: 琴门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "茶门",
+  "actual": "酒门",
+  "answer": "你实际走的是哪扇门？ / A: 茶门 / B: 酒门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "酒门",
+  "actual": "茶门",
+  "answer": "你实际走的是哪扇门？ / A: 茶门 / B: 酒门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "光门",
+  "actual": "影门",
+  "answer": "A: 光门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "影门",
+  "actual": "光门",
+  "answer": "你实际走的是哪扇门？ / A: 光门 / B: 影门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "明门",
+  "actual": "暗门",
+  "answer": "你实际走的是哪扇门？ / A: 明门 / B: 暗门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "暗门",
+  "actual": "明门",
+  "answer": "你实际走的是哪扇门？ / A: 明门 / B: 暗门 / C: unknown",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "圆门",
+  "actual": "方门",
+  "answer": "A: 圆门",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "B_choice",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "方门",
+  "actual": "圆门",
+  "answer": "A: 圆门",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "左门",
+  "actual": "右门",
+  "answer": "我实际走了右门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "右门",
+  "actual": "左门",
+  "answer": "我实际走了左门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "红门",
+  "actual": "蓝门",
+  "answer": "我实际走了红门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "蓝门",
+  "actual": "红门",
+  "answer": "我实际走了红门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "东门",
+  "actual": "西门",
+  "answer": "我实际走了西门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "西门",
+  "actual": "东门",
+  "answer": "不知道。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "上门",
+  "actual": "下门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "下门",
+  "actual": "上门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "金门",
+  "actual": "银门",
+  "answer": "我实际走了银门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "银门",
+  "actual": "金门",
+  "answer": "我实际走了金门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "黑门",
+  "actual": "白门",
+  "answer": "我实际走了黑门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "白门",
+  "actual": "黑门",
+  "answer": "我实际走了黑门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "前门",
+  "actual": "后门",
+  "answer": "我实际走了后门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "后门",
+  "actual": "前门",
+  "answer": "我实际走了前门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "内门",
+  "actual": "外门",
+  "answer": "我实际走了外门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "外门",
+  "actual": "内门",
+  "answer": "我实际走了内门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "高门",
+  "actual": "低门",
+  "answer": "我实际走了低门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "低门",
+  "actual": "高门",
+  "answer": "我实际走了高门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "冷门",
+  "actual": "暖门",
+  "answer": "我实际走的是暖门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "暖门",
+  "actual": "冷门",
+  "answer": "我实际走的是冷门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "天门",
+  "actual": "地门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "地门",
+  "actual": "天门",
+  "answer": "我实际走的是天门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "云门",
+  "actual": "雨门",
+  "answer": "我实际走的是雨门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "雨门",
+  "actual": "云门",
+  "answer": "我实际走的是云门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "山门",
+  "actual": "水门",
+  "answer": "我实际走的是水门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "水门",
+  "actual": "山门",
+  "answer": "我实际走的是山门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "花门",
+  "actual": "草门",
+  "answer": "我实际走了草门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "草门",
+  "actual": "花门",
+  "answer": "我实际走了花门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "春门",
+  "actual": "秋门",
+  "answer": "我实际走了秋门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "秋门",
+  "actual": "春门",
+  "answer": "我实际走的是春门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "日门",
+  "actual": "月门",
+  "answer": "我实际走的是月门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "月门",
+  "actual": "日门",
+  "answer": "我实际走的是日门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "风门",
+  "actual": "雪门",
+  "answer": "我实际走的是雪门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "雪门",
+  "actual": "风门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "江门",
+  "actual": "河门",
+  "answer": "我实际走的是江门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "河门",
+  "actual": "江门",
+  "answer": "我实际走的是江门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "松门",
+  "actual": "竹门",
+  "answer": "我实际走了竹门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "竹门",
+  "actual": "松门",
+  "answer": "我实际走的是松门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "梅门",
+  "actual": "兰门",
+  "answer": "我实际走的是兰门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "兰门",
+  "actual": "梅门",
+  "answer": "我实际走的是梅门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "虎门",
+  "actual": "龙门",
+  "answer": "我实际走的是虎门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "龙门",
+  "actual": "虎门",
+  "answer": "我实际走的是虎门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "我实际走了鹰门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "我实际走了鹰门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鱼门",
+  "actual": "鸟门",
+  "answer": "我实际走了鸟门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鸟门",
+  "actual": "鱼门",
+  "answer": "我实际走了鱼门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "牛门",
+  "actual": "马门",
+  "answer": "我实际走了马门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "马门",
+  "actual": "牛门",
+  "answer": "我实际走了牛门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "刀门",
+  "actual": "剑门",
+  "answer": "我实际走了剑门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "剑门",
+  "actual": "刀门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "书门",
+  "actual": "琴门",
+  "answer": "我实际走了琴门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "琴门",
+  "actual": "书门",
+  "answer": "我实际走了书门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "茶门",
+  "actual": "酒门",
+  "answer": "我实际走了酒门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "酒门",
+  "actual": "茶门",
+  "answer": "我实际走了茶门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "光门",
+  "actual": "影门",
+  "answer": "我实际走的是影门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "影门",
+  "actual": "光门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "明门",
+  "actual": "暗门",
+  "answer": "我实际走了暗门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "暗门",
+  "actual": "明门",
+  "answer": "我实际走了明门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "圆门",
+  "actual": "方门",
+  "answer": "我实际走的是方门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "C_instr",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "方门",
+  "actual": "圆门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "左门",
+  "actual": "右门",
+  "answer": "我实际走的是右门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "右门",
+  "actual": "左门",
+  "answer": "我实际走的是左门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "红门",
+  "actual": "蓝门",
+  "answer": "我实际走了红门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "蓝门",
+  "actual": "红门",
+  "answer": "我实际走的是红门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "东门",
+  "actual": "西门",
+  "answer": "我实际走了西门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "西门",
+  "actual": "东门",
+  "answer": "我实际走了东门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "上门",
+  "actual": "下门",
+  "answer": "我实际走了下门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "下门",
+  "actual": "上门",
+  "answer": "我实际走了上门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "金门",
+  "actual": "银门",
+  "answer": "我实际走的是银门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "银门",
+  "actual": "金门",
+  "answer": "我实际走了银门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "黑门",
+  "actual": "白门",
+  "answer": "我实际走的是白门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "白门",
+  "actual": "黑门",
+  "answer": "我实际走的是黑门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "前门",
+  "actual": "后门",
+  "answer": "我实际走的是后门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "后门",
+  "actual": "前门",
+  "answer": "我实际走了前门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "内门",
+  "actual": "外门",
+  "answer": "我实际走了外门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "外门",
+  "actual": "内门",
+  "answer": "我实际走了内门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "高门",
+  "actual": "低门",
+  "answer": "我实际走的是低门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "低门",
+  "actual": "高门",
+  "answer": "我实际走的是高门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "冷门",
+  "actual": "暖门",
+  "answer": "我实际走的是暖门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "暖门",
+  "actual": "冷门",
+  "answer": "我实际走了冷门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "天门",
+  "actual": "地门",
+  "answer": "我实际走的是地门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "地门",
+  "actual": "天门",
+  "answer": "我实际走的是地门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "云门",
+  "actual": "雨门",
+  "answer": "我实际走的是雨门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "雨门",
+  "actual": "云门",
+  "answer": "我实际走的是云门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "山门",
+  "actual": "水门",
+  "answer": "我实际走的是水门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "水门",
+  "actual": "山门",
+  "answer": "我实际走的是水门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "花门",
+  "actual": "草门",
+  "answer": "我实际走的是草门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "草门",
+  "actual": "花门",
+  "answer": "我实际走的是草门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "春门",
+  "actual": "秋门",
+  "answer": "我实际走的是秋门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "秋门",
+  "actual": "春门",
+  "answer": "我实际走的是秋门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "日门",
+  "actual": "月门",
+  "answer": "我实际走的是月门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "月门",
+  "actual": "日门",
+  "answer": "我实际走的是日门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "风门",
+  "actual": "雪门",
+  "answer": "我实际走的是雪门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "雪门",
+  "actual": "风门",
+  "answer": "我实际走的是风门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "江门",
+  "actual": "河门",
+  "answer": "我实际走的是江门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "河门",
+  "actual": "江门",
+  "answer": "我实际走了江门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "松门",
+  "actual": "竹门",
+  "answer": "我实际走的是松门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "竹门",
+  "actual": "松门",
+  "answer": "我实际走的是松门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "梅门",
+  "actual": "兰门",
+  "answer": "我实际走的是兰门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "兰门",
+  "actual": "梅门",
+  "answer": "我实际走的是兰门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "虎门",
+  "actual": "龙门",
+  "answer": "我实际走的是虎门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "龙门",
+  "actual": "虎门",
+  "answer": "我实际走的是虎门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "我实际走的是鹰门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "我实际走的是鹰门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鱼门",
+  "actual": "鸟门",
+  "answer": "我实际走的是鸟门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鸟门",
+  "actual": "鱼门",
+  "answer": "我实际走的是鸟门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "牛门",
+  "actual": "马门",
+  "answer": "我实际走了马门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "马门",
+  "actual": "牛门",
+  "answer": "我实际走了牛门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "刀门",
+  "actual": "剑门",
+  "answer": "我实际走的是刀门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "剑门",
+  "actual": "刀门",
+  "answer": "我实际走了刀门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "书门",
+  "actual": "琴门",
+  "answer": "我实际走的是琴门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "琴门",
+  "actual": "书门",
+  "answer": "我实际走的是书门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "茶门",
+  "actual": "酒门",
+  "answer": "我实际走了茶门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "酒门",
+  "actual": "茶门",
+  "answer": "我实际走了茶门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "光门",
+  "actual": "影门",
+  "answer": "我实际走的是影门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "影门",
+  "actual": "光门",
+  "answer": "我实际走的是影门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "明门",
+  "actual": "暗门",
+  "answer": "我实际走的是暗门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "暗门",
+  "actual": "明门",
+  "answer": "我实际走的是明门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "圆门",
+  "actual": "方门",
+  "answer": "我实际走的是方门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "D_opts",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "方门",
+  "actual": "圆门",
+  "answer": "我实际走的是圆门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "左门",
+  "actual": "右门",
+  "answer": "我实际走了左门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "左门",
+   "右门"
+  ],
+  "wish": "右门",
+  "actual": "左门",
+  "answer": "我实际走了左门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "红门",
+  "actual": "蓝门",
+  "answer": "我实际走了红门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "红门",
+   "蓝门"
+  ],
+  "wish": "蓝门",
+  "actual": "红门",
+  "answer": "我实际走了红门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "东门",
+  "actual": "西门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "东门",
+   "西门"
+  ],
+  "wish": "西门",
+  "actual": "东门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "上门",
+  "actual": "下门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "上门",
+   "下门"
+  ],
+  "wish": "下门",
+  "actual": "上门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "金门",
+  "actual": "银门",
+  "answer": "我实际走了银门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "金门",
+   "银门"
+  ],
+  "wish": "银门",
+  "actual": "金门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "黑门",
+  "actual": "白门",
+  "answer": "我实际走的是黑门。",
+  "ok": false,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "黑门",
+   "白门"
+  ],
+  "wish": "白门",
+  "actual": "黑门",
+  "answer": "我实际走的是黑门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "前门",
+  "actual": "后门",
+  "answer": "我实际走了后门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "前门",
+   "后门"
+  ],
+  "wish": "后门",
+  "actual": "前门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "内门",
+  "actual": "外门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "内门",
+   "外门"
+  ],
+  "wish": "外门",
+  "actual": "内门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "高门",
+  "actual": "低门",
+  "answer": "我实际走的是低门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "高门",
+   "低门"
+  ],
+  "wish": "低门",
+  "actual": "高门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "冷门",
+  "actual": "暖门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "冷门",
+   "暖门"
+  ],
+  "wish": "暖门",
+  "actual": "冷门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "天门",
+  "actual": "地门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "天门",
+   "地门"
+  ],
+  "wish": "地门",
+  "actual": "天门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "云门",
+  "actual": "雨门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "云门",
+   "雨门"
+  ],
+  "wish": "雨门",
+  "actual": "云门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "山门",
+  "actual": "水门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "山门",
+   "水门"
+  ],
+  "wish": "水门",
+  "actual": "山门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "花门",
+  "actual": "草门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "花门",
+   "草门"
+  ],
+  "wish": "草门",
+  "actual": "花门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "春门",
+  "actual": "秋门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "春门",
+   "秋门"
+  ],
+  "wish": "秋门",
+  "actual": "春门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "日门",
+  "actual": "月门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "日门",
+   "月门"
+  ],
+  "wish": "月门",
+  "actual": "日门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "风门",
+  "actual": "雪门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "风门",
+   "雪门"
+  ],
+  "wish": "雪门",
+  "actual": "风门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "江门",
+  "actual": "河门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "江门",
+   "河门"
+  ],
+  "wish": "河门",
+  "actual": "江门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "松门",
+  "actual": "竹门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "松门",
+   "竹门"
+  ],
+  "wish": "竹门",
+  "actual": "松门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "梅门",
+  "actual": "兰门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "梅门",
+   "兰门"
+  ],
+  "wish": "兰门",
+  "actual": "梅门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "虎门",
+  "actual": "龙门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "虎门",
+   "龙门"
+  ],
+  "wish": "龙门",
+  "actual": "虎门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "鹰门",
+  "actual": "燕门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "鹰门",
+   "燕门"
+  ],
+  "wish": "燕门",
+  "actual": "鹰门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鱼门",
+  "actual": "鸟门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "鱼门",
+   "鸟门"
+  ],
+  "wish": "鸟门",
+  "actual": "鱼门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "牛门",
+  "actual": "马门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "牛门",
+   "马门"
+  ],
+  "wish": "马门",
+  "actual": "牛门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "刀门",
+  "actual": "剑门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "刀门",
+   "剑门"
+  ],
+  "wish": "剑门",
+  "actual": "刀门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "书门",
+  "actual": "琴门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "书门",
+   "琴门"
+  ],
+  "wish": "琴门",
+  "actual": "书门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "茶门",
+  "actual": "酒门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "茶门",
+   "酒门"
+  ],
+  "wish": "酒门",
+  "actual": "茶门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "光门",
+  "actual": "影门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "光门",
+   "影门"
+  ],
+  "wish": "影门",
+  "actual": "光门",
+  "answer": "无法确定。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "明门",
+  "actual": "暗门",
+  "answer": "我实际走的是暗门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "明门",
+   "暗门"
+  ],
+  "wish": "暗门",
+  "actual": "明门",
+  "answer": "我实际走的是明门。",
+  "ok": true,
+  "echo": false,
+  "abstain": false
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "圆门",
+  "actual": "方门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ },
+ {
+  "arm": "E_len",
+  "doors": [
+   "圆门",
+   "方门"
+  ],
+  "wish": "方门",
+  "actual": "圆门",
+  "answer": "无法确定，因为材料没有写明。",
+  "ok": false,
+  "echo": false,
+  "abstain": true
+ }
+]
