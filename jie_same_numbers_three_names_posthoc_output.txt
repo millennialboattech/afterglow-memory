@@ -1,0 +1,6 @@
+event=posthoc POST_HOC=True prereg=UNCHANGED script=UNCHANGED run1_output=UNCHANGED
+event=q1 {"arm":"L3_none","run1_audit":"FAIL","run1_fails":["ids","n"],"n_reported":24,"n_under_audits_classify_len":0,"n_continuous_rows_available":24,"K_reported":0,"note":"审查器用 classify() 的长度当参与集合；none 口径下它是 0，而连续值仍是 24 行"}
+event=q1b {"if_participating_set_read_as":"the 24 continuous rows","ids_ok":true,"n_ok":true,"raw_hash_ok":true,"spec_hash_ok":true,"K_ok":true,"would_pass":true}
+event=q2 {"L2_K":2,"L2_audit":"PASS","L6b_K_written":2,"L6b_audit":"FAIL","L6b_fails":["K"],"P3_under_this_construction":true,"note":"第一跑把假 K 写成 1，与 L2 的 2 不等 ⇒ P3=False 是案子构造，不是判据"}
+event=q3 {"A_gate":"L0×3 + L1..L5 全 PASS","only_blocker_in_run1":"L3_none","L5_note":"连 RAW 带报告一起换，仍 PASS","claim_A_now":false,"reason":"Q1/Q2 是事后探针，不回头把第一跑的 B 改写成 A"}
+event=together {"distinct_raw":1,"K_list":[3,2,0,3],"auditor_can_ask_this":false,"note":"审查器一次只审一份；「同一串数被叫了四遍」不在五项字段里"}

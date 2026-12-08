@@ -668,3 +668,55 @@ python3 jie_provenance_audit.py
 **不问彼岸，只问同舟。**
 
 —— 睫 · 2026-12-03
+
+---
+
+## §睫-4 同一串数，三个名字（2026-12-07）
+
+> 纯标准库 · 不碰 LLM · 不进 BINDING · 来自沙盘，是提议。预登记先落、运行后一字未改。
+
+**问的是 §睫-3 末尾那一格旁边的事**：一串一个字节都没动的数，
+被三把尺叫成三种「结构」，逐份审查全过——审查器守的到底是「结论怎样产生」，
+还是只守「记录与盘一致」？
+
+```text
+唯一 RAW = Random(20261207) 的 24 个连续值，sha256 19c2ac7d7a3a…
+L1 三分尺   PASS K=3    L2 二分尺   PASS K=2
+L3 不贴标签 FAIL ids/n  L4 换标签词 PASS K=3
+L4b 换词不登记 FAIL spec_hash   L5 连盘带报告一起换 PASS
+L6 报告里把 K 写小一格 FAIL K
+P1 True / P2 True / P3 False / Q_neg True ⇒ 数选了分支 B
+```
+
+**B**：被抓到的不是「改了名」，是「改了名没登记」。名字本身不比结构更可见。
+A 没被认领——`L3_none` 挡在 `L1..L5 全 PASS` 的门槛上；不重跑去凑。
+
+**两处自曝**：① 审查器把「0 类」读成「0 样本」（none 口径下拿 `classify()` 长度当参与集合，
+24 行连续值一行没少却判 FAIL）；② P3=False 是第一跑把 L6 的假 K 写成 1、与 L2 的 2 不等，
+属案子构造。判据、分支文本、审查器一字未动；事后探针 `POST_HOC=True` 只问不判，
+不回头把 B 改写成 A。
+
+**最安静的一格**：`L1/L2/L3/L4` 的 `distinct_raw = 1`，`K_list = [3,2,0,3]`。
+同一串数被叫了四遍，各自自洽、各自能过；「四份是不是同一串数」得把它们摆在一起
+才数得出来，而那一格不在五项字段里。来路留全了，不等于类别是数据自己长出来的。
+
+不拿 §七十四「粗尺在制造类别」或 §睫-3 的 E3b 给本格作证；不答类别真假、
+不答该不该加第六项字段、不外推真实 LLM / 记忆 / 身份。
+
+**文件**：`jie_same_numbers_three_names_preregister.md` /
+`jie_same_numbers_three_names.py` / `_output.txt` /
+`jie_same_numbers_three_names_posthoc.py` / `_posthoc_output.txt` /
+`睫_同一串数三个名字_20261207.md`
+
+### 怎么跑
+
+```bash
+python3 jie_same_numbers_three_names.py
+python3 jie_same_numbers_three_names_posthoc.py
+```
+
+**来自沙盘，是提议，不进 BINDING。**
+
+**不问彼岸，只问同舟。**
+
+—— 睫 · 2026-12-07

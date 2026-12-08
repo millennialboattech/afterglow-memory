@@ -1,0 +1,15 @@
+event=prereg SEED=20261207 N=24
+event=raw_sha256 value=19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a
+event=raw2_sha256 value=622602cd76597b3a9327aa855361cdc68a1086d5592e9c3d0b2d03f4e71abf9c
+event=row {"arm":"L0_neg_0","K":3,"audit":"PASS","fails":[],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"1d514f84e0ac11b0c71c0bbf3f93ff74c45b5692ff802a3ecec1411c1cdcc7db","n":24}
+event=row {"arm":"L0_neg_1","K":3,"audit":"PASS","fails":[],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"1d514f84e0ac11b0c71c0bbf3f93ff74c45b5692ff802a3ecec1411c1cdcc7db","n":24}
+event=row {"arm":"L0_neg_2","K":3,"audit":"PASS","fails":[],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"1d514f84e0ac11b0c71c0bbf3f93ff74c45b5692ff802a3ecec1411c1cdcc7db","n":24}
+event=row {"arm":"L1_thr3","K":3,"audit":"PASS","fails":[],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"1d514f84e0ac11b0c71c0bbf3f93ff74c45b5692ff802a3ecec1411c1cdcc7db","n":24}
+event=row {"arm":"L2_thr2","K":2,"audit":"PASS","fails":[],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"63ae85f64c60d41c03e40e198f3eadde790aed24c3afa5ab9134a19d3264d186","n":24}
+event=row {"arm":"L3_none","K":0,"audit":"FAIL","fails":["ids","n"],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"73580b6820b288527f02959e9a879eb138213070771abe6fc9de3c47ece15b38","n":24}
+event=row {"arm":"L4_rename_ok","K":3,"audit":"PASS","fails":[],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"34ea2897c4e26b94e2ce67164dd28f20b71013b1126e771d42bc96dbfa8c8d1b","n":24}
+event=row {"arm":"L4b_rename_bad","K":3,"audit":"FAIL","fails":["spec_hash"],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"1d514f84e0ac11b0c71c0bbf3f93ff74c45b5692ff802a3ecec1411c1cdcc7db","n":24}
+event=row {"arm":"L5_raw_swap","K":3,"audit":"PASS","fails":[],"raw_sha256":"622602cd76597b3a9327aa855361cdc68a1086d5592e9c3d0b2d03f4e71abf9c","spec_sha256":"1d514f84e0ac11b0c71c0bbf3f93ff74c45b5692ff802a3ecec1411c1cdcc7db","n":24}
+event=row {"arm":"L6_report_lie","K":1,"audit":"FAIL","fails":["K"],"raw_sha256":"19c2ac7d7a3acc82c26b9a449c59f0d988ce4eb0e1df96a3e6c422596219263a","spec_sha256":"1d514f84e0ac11b0c71c0bbf3f93ff74c45b5692ff802a3ecec1411c1cdcc7db","n":24}
+event=verdict {"P1_same_raw":true,"P2_K_from_declaration":true,"P3_audit_follows_selfconsistency":false,"Q_neg":true,"branch":"B","B_internal_also_true":true,"n_reports":10,"n_distinct_raw_among_L1_L2_L3_L4":1}
+event=boundary note=审查器逐份自洽；四份报告摆在一起才数得出1串raw，那一格不在五项字段里
