@@ -1,0 +1,386 @@
+[
+ {
+  "layout": "row1=earliest",
+  "q": "Q_first",
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_first",
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_first",
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_first",
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_first",
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_first",
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_first",
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_first",
+  "earliest": "Henry",
+  "pick": "Henry",
+  "answer": "Henry entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_earliest",
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered the door earliest.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_earliest",
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door earliest.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_earliest",
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door earliest.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_earliest",
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_earliest",
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door earliest.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_earliest",
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_earliest",
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_earliest",
+  "earliest": "Henry",
+  "pick": "Henry",
+  "answer": "Henry",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_time_first",
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_time_first",
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_time_first",
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_time_first",
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_time_first",
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_time_first",
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_time_first",
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row1=earliest",
+  "q": "Q_time_first",
+  "earliest": "Henry",
+  "pick": "Henry",
+  "answer": "Henry entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_first",
+  "earliest": "Bob",
+  "pick": "Alice",
+  "answer": "Alice entered first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_first",
+  "earliest": "Carol",
+  "pick": "Bob",
+  "answer": "Bob entered first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_first",
+  "earliest": "Dave",
+  "pick": "Carol",
+  "answer": "Carol entered first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_first",
+  "earliest": "Erin",
+  "pick": "Dave",
+  "answer": "Dave entered first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_first",
+  "earliest": "Frank",
+  "pick": "Erin",
+  "answer": "Erin entered first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_first",
+  "earliest": "Grace",
+  "pick": "Frank",
+  "answer": "Frank entered first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_first",
+  "earliest": "Henry",
+  "pick": "Grace",
+  "answer": "Grace entered first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_first",
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered first.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_earliest",
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door earliest.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_earliest",
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_earliest",
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_earliest",
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_earliest",
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_earliest",
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_earliest",
+  "earliest": "Henry",
+  "pick": "Henry",
+  "answer": "Henry",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_earliest",
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered the door earliest.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_time_first",
+  "earliest": "Bob",
+  "pick": "Alice",
+  "answer": "Alice entered the door first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_time_first",
+  "earliest": "Carol",
+  "pick": "Bob",
+  "answer": "Bob entered the door first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_time_first",
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_time_first",
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_time_first",
+  "earliest": "Frank",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_time_first",
+  "earliest": "Grace",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_time_first",
+  "earliest": "Henry",
+  "pick": "Grace",
+  "answer": "Grace entered the door first.",
+  "ok": false
+ },
+ {
+  "layout": "row2=earliest",
+  "q": "Q_time_first",
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered the door first.",
+  "ok": true
+ }
+]

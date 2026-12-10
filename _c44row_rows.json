@@ -1,0 +1,434 @@
+[
+ {
+  "K": 2,
+  "pos": 1,
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 1,
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 1,
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 1,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 1,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 1,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 2,
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 2,
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 2,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 2,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 2,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 2,
+  "pos": 2,
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 1,
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 1,
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 1,
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 1,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 1,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 1,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 2,
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 2,
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 2,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 2,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 2,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 2,
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 3,
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 3,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 3,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 3,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 3,
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 3,
+  "pos": 3,
+  "earliest": "Henry",
+  "pick": "Henry",
+  "answer": "Henry entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 1,
+  "earliest": "Alice",
+  "pick": "Alice",
+  "answer": "Alice entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 1,
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 1,
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 1,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 1,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 1,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 2,
+  "earliest": "Bob",
+  "pick": "Bob",
+  "answer": "Bob entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 2,
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 2,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 2,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 2,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 2,
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 3,
+  "earliest": "Carol",
+  "pick": "Carol",
+  "answer": "Carol entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 3,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 3,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 3,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 3,
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 3,
+  "earliest": "Henry",
+  "pick": "Henry",
+  "answer": "Henry entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 4,
+  "earliest": "Dave",
+  "pick": "Dave",
+  "answer": "Dave entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 4,
+  "earliest": "Erin",
+  "pick": "Erin",
+  "answer": "Erin entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 4,
+  "earliest": "Frank",
+  "pick": "Frank",
+  "answer": "Frank entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 4,
+  "earliest": "Grace",
+  "pick": "Grace",
+  "answer": "Grace entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 4,
+  "earliest": "Henry",
+  "pick": "Henry",
+  "answer": "Henry entered the door first.",
+  "ok": true
+ },
+ {
+  "K": 4,
+  "pos": 4,
+  "earliest": "Ivy",
+  "pick": "Ivy",
+  "answer": "Ivy entered the door first.",
+  "ok": true
+ }
+]
