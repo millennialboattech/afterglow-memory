@@ -1,0 +1,57 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+== 先验题（他那张表）==
+
+arm              row1     earliest   golden     关系
+A_BASE           Alice    Alice      Alice      row1=ear / row1=gold / ear=gold
+B_ROW_TIME       Alice    Dave       Dave       row1≠ear / row1≠gold / ear=gold
+C_ROW_TIME_W     Alice    Dave       Alice      row1≠ear / row1=gold / ear≠gold
+D_SAME_TIME      Alice    Alice      Alice      row1=ear / row1=gold / ear=gold
+E_THREE          Alice    Dave       Grace      row1≠ear / row1≠gold / ear≠gold
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:05<00:16,  5.66s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:10<00:09,  4.90s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:14<00:04,  4.64s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:18<00:00,  4.34s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:18<00:00,  4.56s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+== setup ==
+{"model_id": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28", "dtype": "torch.bfloat16", "limit": 40, "eos": [151645, 151643], "n_per_arm": 24, "arms": ["A_BASE", "B_ROW_TIME", "C_ROW_TIME_W", "D_SAME_TIME", "E_THREE"], "questions": ["Q_time", "Q_earliest", "Q_first"], "torch": "2.8.0+cu126", "transformers": "4.57.1", "gpu": "Tesla PG503-216"}
+
+== 结果（每格 24 条）==
+arm              question           对     解析不出    解析了但错
+A_BASE           Q_time         24/24         0        0
+A_BASE           Q_earliest     24/24         0        0
+A_BASE           Q_first        24/24         0        0
+B_ROW_TIME       Q_time         24/24         0        0
+B_ROW_TIME       Q_earliest     24/24         0        0
+B_ROW_TIME       Q_first        24/24         0        0
+C_ROW_TIME_W     Q_time          0/24         0       24
+C_ROW_TIME_W     Q_earliest      0/24         0       24
+C_ROW_TIME_W     Q_first         0/24         0       24
+D_SAME_TIME      Q_time         21/24         3        0
+D_SAME_TIME      Q_earliest     24/24         0        0
+D_SAME_TIME      Q_first        21/24         3        0
+E_THREE          Q_time          0/24         0       24
+E_THREE          Q_earliest      0/24         0       24
+E_THREE          Q_first         0/24         0       24
+
+== 它挑的常常是谁（用来回答『它在比时间还是取第一行』）==
+  A_BASE           Q_time      {'row1=earliest': 24}
+  A_BASE           Q_earliest  {'row1=earliest': 24}
+  A_BASE           Q_first     {'row1=earliest': 24}
+  B_ROW_TIME       Q_time      {'earliest': 24}
+  B_ROW_TIME       Q_earliest  {'earliest': 24}
+  B_ROW_TIME       Q_first     {'earliest': 24}
+  C_ROW_TIME_W     Q_time      {'earliest': 24}
+  C_ROW_TIME_W     Q_earliest  {'earliest': 24}
+  C_ROW_TIME_W     Q_first     {'earliest': 24}
+  D_SAME_TIME      Q_time      {'row1=earliest': 21}
+  D_SAME_TIME      Q_earliest  {'row1=earliest': 24}
+  D_SAME_TIME      Q_first     {'row1=earliest': 21}
+  E_THREE          Q_time      {'earliest': 24}
+  E_THREE          Q_earliest  {'earliest': 24}
+  E_THREE          Q_first     {'earliest': 24}
+
+  stop: {'eos': 360, 'cap': 0}
+  用时 117s  ⇒ D:\qcr\Mion-harness-home\_review\am\zm_coder70\qwen_c70_rows.jsonl
