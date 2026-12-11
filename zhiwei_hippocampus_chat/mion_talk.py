@@ -62,9 +62,13 @@ def main():
     parser.add_argument("--model", type=Path, default=DEFAULT_MODEL)
     parser.add_argument("--reader", default="mistral",
                         help="mistral = 真模型；否则当作替身的固定回答（不加载模型）")
-    parser.add_argument("--plain", action="store_true",
+    formats = parser.add_mutually_exclusive_group()
+    formats.add_argument("--plain", action="store_true",
                         help="对照臂：把历史渲染成真对话（运行时替换 chat.render，不改她的文件）")
+    formats.add_argument("--native", action="store_true", help="按本地 tokenizer 模板编码本场连续回合")
     args = parser.parse_args()
+    if args.native and args.reader != "mistral":
+        parser.error("--native 需要真实 tokenizer，请使用默认 --reader mistral")
 
     if args.plain:
         chat.render = plain_render
@@ -85,7 +89,7 @@ def main():
         reader = StandIn()
 
     with closing(open_memory(args.db)) as db:
-        turn_id, reply, used = exchange(db, args.session, args.line, reader)
+        turn_id, reply, used = exchange(db, args.session, args.line, reader, native=args.native)
         total = db.execute("SELECT count(*) FROM turns").fetchone()[0]
 
     print(json.dumps(dict(

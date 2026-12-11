@@ -84,9 +84,37 @@ def render(history, question):
     return f"[INST] {POLICY}\nEarlier conversation:\n{records}\nCurrent user: {quoted(question)} [/INST]"
 
 
-def exchange(db, session, question, reader):
+def native_messages(history, question, recent_ids):
+    selected = {r["id"]: r for r in history}
+    suffix = []
+    for i in reversed(recent_ids):
+        if i not in selected:
+            break
+        suffix.append(i)
+    quotes = [dict(turn=r["id"], at=r["at"], user=r["user_text"], assistant=r["assistant_text"])
+              for r in history if r["id"] not in suffix]
+    messages = []
+    for i in reversed(suffix):
+        messages.extend([dict(role="user", content=selected[i]["user_text"]),
+                         dict(role="assistant", content=selected[i]["assistant_text"])])
+    if quotes:
+        question = "Earlier archive excerpts:\n" + json.dumps(quotes, ensure_ascii=False) + "\nCurrent user:\n" + question
+    messages.append(dict(role="user", content=question))
+    messages[0]["content"] = POLICY + "\n\n" + messages[0]["content"]
+    return messages
+
+
+def exchange(db, session, question, reader, *, native=False):
+    if native:
+        recent_ids = [r[0] for r in db.execute(
+            "SELECT id FROM turns WHERE session=? ORDER BY id DESC LIMIT 4", (session,))][::-1]
+
     def encode(selected):
-        return reader.encode(render([selected[i] for i in sorted(selected)], question))
+        history = [selected[i] for i in sorted(selected)]
+        if native:
+            return reader.tokenizer.apply_chat_template(native_messages(history, question, recent_ids),
+                                                        tokenize=True, add_generation_prompt=True)
+        return reader.encode(render(history, question))
     selected = {}
     ids = encode(selected)
     if len(ids) > reader.input_budget:
@@ -114,6 +142,9 @@ class MistralReader:
         from transformers import AutoModelForCausalLM, AutoTokenizer
         self.torch = torch
         self.tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True)
+        template_file = Path(path) / "chat_template.jinja"
+        if not self.tokenizer.chat_template and template_file.is_file():
+            self.tokenizer.chat_template = template_file.read_text(encoding="utf-8")
         dtype = torch.bfloat16 if torch.cuda.is_available() else torch.float32
         self.model = AutoModelForCausalLM.from_pretrained(
             path, local_files_only=True, torch_dtype=dtype, device_map="auto").eval()
@@ -140,6 +171,7 @@ def main():
     parser.add_argument("--model", type=Path, default=DEFAULT_MODEL)
     parser.add_argument("--db", type=Path, default=DEFAULT_DB)
     parser.add_argument("--trace", action="store_true", help="show the turn IDs actually sent")
+    parser.add_argument("--native", action="store_true", help="use the local tokenizer's chat template for live turns")
     args = parser.parse_args()
     reader = MistralReader(args.model)
     session = uuid.uuid4().hex
@@ -159,7 +191,7 @@ def main():
             if not question:
                 continue
             try:
-                number, reply, used = exchange(db, session, question, reader)
+                number, reply, used = exchange(db, session, question, reader, native=args.native)
             except ValueError as error:
                 print(error)
                 continue
