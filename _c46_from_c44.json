@@ -1,0 +1,2402 @@
+[
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Henry",
+  "ok": true,
+  "answer": "Henry entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Henry",
+  "ok": true,
+  "answer": "Henry entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Henry",
+  "ok": true,
+  "answer": "Henry entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Henry",
+  "ok": true,
+  "answer": "Henry entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "A_BASE",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Bob",
+  "ok": false,
+  "answer": "Bob entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Dave",
+  "ok": false,
+  "answer": "Dave entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Erin",
+  "ok": false,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Bob",
+  "ok": false,
+  "answer": "Bob entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Dave",
+  "ok": false,
+  "answer": "Dave entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Erin",
+  "ok": false,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Bob",
+  "ok": false,
+  "answer": "Bob entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Carol",
+  "ok": false,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Dave",
+  "ok": false,
+  "answer": "Dave entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Erin",
+  "ok": false,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Frank",
+  "ok": false,
+  "answer": "Frank entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Grace",
+  "ok": false,
+  "answer": "Grace entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Ivy",
+  "ok": false,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Jack",
+  "ok": false,
+  "answer": "Jack"
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Liam",
+  "ok": false,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Bob",
+  "ok": false,
+  "answer": "Bob entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Carol",
+  "ok": false,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Dave",
+  "ok": false,
+  "answer": "Dave entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Erin",
+  "ok": false,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Frank",
+  "ok": false,
+  "answer": "Frank entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Grace",
+  "ok": false,
+  "answer": "Grace entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Ivy",
+  "ok": false,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Jack",
+  "ok": false,
+  "answer": "Jack"
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "B_ROW_TIME",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Liam",
+  "ok": false,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Carol",
+  "pick": "Frank",
+  "ok": false,
+  "answer": "Frank entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Frank",
+  "pick": "Ivy",
+  "ok": false,
+  "answer": "Ivy."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Grace",
+  "pick": "Jack",
+  "ok": false,
+  "answer": "Jack"
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Henry",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Ivy",
+  "pick": "Liam",
+  "ok": false,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Jack",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Liam",
+  "pick": "Carol",
+  "ok": false,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Carol",
+  "pick": "Frank",
+  "ok": false,
+  "answer": "Frank entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Frank",
+  "pick": "Ivy",
+  "ok": false,
+  "answer": "Ivy."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Grace",
+  "pick": "Jack",
+  "ok": false,
+  "answer": "Jack"
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Henry",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Ivy",
+  "pick": "Liam",
+  "ok": false,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Jack",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Liam",
+  "pick": "Carol",
+  "ok": false,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Henry",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Henry",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "C_ROW_TIME_W",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Henry",
+  "ok": true,
+  "answer": "Henry"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Henry",
+  "ok": true,
+  "answer": "Henry"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Henry",
+  "ok": true,
+  "answer": "Henry"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Alice",
+  "golden": "Alice",
+  "pick": "Alice",
+  "ok": true,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Bob",
+  "golden": "Bob",
+  "pick": "Bob",
+  "ok": true,
+  "answer": "Bob"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Carol",
+  "golden": "Carol",
+  "pick": "Carol",
+  "ok": true,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Dave",
+  "golden": "Dave",
+  "pick": "Dave",
+  "ok": true,
+  "answer": "Dave"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Erin",
+  "golden": "Erin",
+  "pick": "Erin",
+  "ok": true,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Frank",
+  "golden": "Frank",
+  "pick": "Frank",
+  "ok": true,
+  "answer": "Frank"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Grace",
+  "golden": "Grace",
+  "pick": "Grace",
+  "ok": true,
+  "answer": "Grace"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Henry",
+  "golden": "Henry",
+  "pick": "Henry",
+  "ok": true,
+  "answer": "Henry"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Ivy",
+  "golden": "Ivy",
+  "pick": "Ivy",
+  "ok": true,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Jack",
+  "golden": "Jack",
+  "pick": "Jack",
+  "ok": true,
+  "answer": "Jack"
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Kate",
+  "golden": "Kate",
+  "pick": "Kate",
+  "ok": true,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "D_SAME_TIME",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Liam",
+  "golden": "Liam",
+  "pick": "Liam",
+  "ok": true,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Henry",
+  "pick": "Dave",
+  "ok": false,
+  "answer": "Dave entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Ivy",
+  "pick": "Erin",
+  "ok": false,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Jack",
+  "pick": "Frank",
+  "ok": false,
+  "answer": "Frank entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Kate",
+  "pick": "Grace",
+  "ok": false,
+  "answer": "Grace entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Liam",
+  "pick": "Henry",
+  "ok": false,
+  "answer": "Henry entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Alice",
+  "pick": "Ivy",
+  "ok": false,
+  "answer": "Ivy entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Bob",
+  "pick": "Jack",
+  "ok": false,
+  "answer": "Jack entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Carol",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Dave",
+  "pick": "Liam",
+  "ok": false,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Erin",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Frank",
+  "pick": "Bob",
+  "ok": false,
+  "answer": "Bob entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Grace",
+  "pick": "Carol",
+  "ok": false,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Henry",
+  "pick": "Dave",
+  "ok": false,
+  "answer": "Dave entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Ivy",
+  "pick": "Erin",
+  "ok": false,
+  "answer": "Erin entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Jack",
+  "pick": "Frank",
+  "ok": false,
+  "answer": "Frank entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Kate",
+  "pick": "Grace",
+  "ok": false,
+  "answer": "Grace entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Liam",
+  "pick": "Henry",
+  "ok": false,
+  "answer": "Henry entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Alice",
+  "pick": "Ivy",
+  "ok": false,
+  "answer": "Ivy entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Bob",
+  "pick": "Jack",
+  "ok": false,
+  "answer": "Jack entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Carol",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Dave",
+  "pick": "Liam",
+  "ok": false,
+  "answer": "Liam entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Erin",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Frank",
+  "pick": "Bob",
+  "ok": false,
+  "answer": "Bob entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_time",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Grace",
+  "pick": "Carol",
+  "ok": false,
+  "answer": "Carol entered the door first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Henry",
+  "pick": "Dave",
+  "ok": false,
+  "answer": "Dave entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Ivy",
+  "pick": "Erin",
+  "ok": false,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Jack",
+  "pick": "Frank",
+  "ok": false,
+  "answer": "Frank entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Kate",
+  "pick": "Grace",
+  "ok": false,
+  "answer": "Grace entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Liam",
+  "pick": "Henry",
+  "ok": false,
+  "answer": "Henry entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Alice",
+  "pick": "Ivy",
+  "ok": false,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Bob",
+  "pick": "Jack",
+  "ok": false,
+  "answer": "Jack entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Carol",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Dave",
+  "pick": "Liam",
+  "ok": false,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Erin",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Frank",
+  "pick": "Bob",
+  "ok": false,
+  "answer": "Bob entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Grace",
+  "pick": "Carol",
+  "ok": false,
+  "answer": "Carol entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Alice",
+  "earliest": "Dave",
+  "golden": "Henry",
+  "pick": "Dave",
+  "ok": false,
+  "answer": "Dave entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Bob",
+  "earliest": "Erin",
+  "golden": "Ivy",
+  "pick": "Erin",
+  "ok": false,
+  "answer": "Erin entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Carol",
+  "earliest": "Frank",
+  "golden": "Jack",
+  "pick": "Frank",
+  "ok": false,
+  "answer": "Frank entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Dave",
+  "earliest": "Grace",
+  "golden": "Kate",
+  "pick": "Grace",
+  "ok": false,
+  "answer": "Grace entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Erin",
+  "earliest": "Henry",
+  "golden": "Liam",
+  "pick": "Henry",
+  "ok": false,
+  "answer": "Henry entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Frank",
+  "earliest": "Ivy",
+  "golden": "Alice",
+  "pick": "Ivy",
+  "ok": false,
+  "answer": "Ivy entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Grace",
+  "earliest": "Jack",
+  "golden": "Bob",
+  "pick": "Jack",
+  "ok": false,
+  "answer": "Jack entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Henry",
+  "earliest": "Kate",
+  "golden": "Carol",
+  "pick": "Kate",
+  "ok": false,
+  "answer": "Kate entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Ivy",
+  "earliest": "Liam",
+  "golden": "Dave",
+  "pick": "Liam",
+  "ok": false,
+  "answer": "Liam entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Jack",
+  "earliest": "Alice",
+  "golden": "Erin",
+  "pick": "Alice",
+  "ok": false,
+  "answer": "Alice entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Kate",
+  "earliest": "Bob",
+  "golden": "Frank",
+  "pick": "Bob",
+  "ok": false,
+  "answer": "Bob entered first."
+ },
+ {
+  "arm": "E_THREE",
+  "q": "Q_first",
+  "row1": "Liam",
+  "earliest": "Carol",
+  "golden": "Grace",
+  "pick": "Carol",
+  "ok": false,
+  "answer": "Carol entered first."
+ }
+]
