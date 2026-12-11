@@ -37,7 +37,8 @@ from coder_70_题面_与模型无关 import (  # noqa: E402
 )
 
 DEFAULT_MODEL = Path(r"D:\qcr\EntropyDrivenAI\models_qwen25_7b")
-MODEL_ID = "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28"
+MODEL_IDS = {"qwen": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+            "mistral": "Mistral-7B-Instruct (local, config cf25cdf4…)"}
 
 
 def wrap_prompt_qwen(body):
@@ -45,13 +46,29 @@ def wrap_prompt_qwen(body):
     return f"<|im_start|>user\n{body}<|im_end|>\n<|im_start|>assistant\n"
 
 
+def wrap_prompt_mistral(body):
+    """她自己那份原样 —— 用于在 Mistral 上跑同一批题（豆包 ① 那一刀）。"""
+    return "[INST] " + body + " [/INST]"
+
+
+WRAPS = {"qwen": wrap_prompt_qwen, "mistral": wrap_prompt_mistral}
+PATHS = {"qwen": Path(r"D:\qcr\EntropyDrivenAI\models_qwen25_7b"),
+         "mistral": Path(r"D:\qcr\EntropyDrivenAI\models")}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--model", type=Path, default=DEFAULT_MODEL)
+    parser.add_argument("--model", type=Path, default=None)
+    parser.add_argument("--wrap", choices=sorted(WRAPS), default="qwen",
+                        help="qwen = ChatML；mistral = 她那份原样 [INST]")
     parser.add_argument("--n", type=int, default=24, help="每臂条数（coder 默认 24）")
     parser.add_argument("--limit", type=int, default=40)
     parser.add_argument("--out", type=Path, default=HERE / "qwen_c70_rows.jsonl")
     args = parser.parse_args()
+
+    if args.model is None:
+        args.model = PATHS[args.wrap]
+    wrap = WRAPS[args.wrap]
 
     print("== 先验题（他那张表）==")
     collinearity_report()
@@ -69,7 +86,7 @@ def main():
     eos_ids = model.generation_config.eos_token_id
     eos_ids = [eos_ids] if isinstance(eos_ids, int) else list(eos_ids)
 
-    setup = dict(model_id=MODEL_ID, dtype=str(model.dtype), limit=args.limit,
+    setup = dict(model_id=MODEL_IDS[args.wrap], wrap=args.wrap, dtype=str(model.dtype), limit=args.limit,
                  eos=eos_ids, n_per_arm=args.n, arms=list(ARMS),
                  questions=[q[0] for q in QUESTIONS],
                  torch=torch.__version__, transformers=transformers.__version__,
@@ -84,7 +101,7 @@ def main():
             for qtag, question in QUESTIONS:
                 for case in make_cases(arm, args.n):
                     body = case.prompt_body(question)
-                    prompt = wrap_prompt_qwen(body)
+                    prompt = wrap(body)
                     ids = tok.encode(prompt, add_special_tokens=False)
                     x = torch.tensor([ids], device=device)
                     out = model.generate(input_ids=x, attention_mask=torch.ones_like(x),
