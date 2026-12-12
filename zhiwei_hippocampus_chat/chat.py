@@ -112,8 +112,10 @@ def exchange(db, session, question, reader, *, native=False):
     def encode(selected):
         history = [selected[i] for i in sorted(selected)]
         if native:
-            return reader.tokenizer.apply_chat_template(native_messages(history, question, recent_ids),
-                                                        tokenize=True, add_generation_prompt=True)
+            messages = native_messages(history, question, recent_ids)
+            if hasattr(reader, "encode_messages"):
+                return reader.encode_messages(messages)
+            return reader.tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True)
         return reader.encode(render(history, question))
     selected = {}
     ids = encode(selected)
@@ -133,6 +135,10 @@ def exchange(db, session, question, reader, *, native=False):
         cur = db.execute(
             "INSERT INTO turns(session,at,user_text,assistant_text,used_ids) VALUES (?,?,?,?,?)",
             (session, datetime.now(timezone.utc).isoformat(), question, reply, json.dumps(used)))
+        trace = getattr(reader, "last_trace", None)
+        if trace is not None:
+            db.execute("CREATE TABLE IF NOT EXISTS inference_traces (turn_id INTEGER PRIMARY KEY, trace TEXT NOT NULL)")
+            db.execute("INSERT INTO inference_traces VALUES (?,?)", (cur.lastrowid, json.dumps(trace)))
     return cur.lastrowid, reply, used
 
 
@@ -154,16 +160,20 @@ class MistralReader:
     def encode(self, text):
         return [self.tokenizer.bos_token_id] + self.tokenizer.encode(text, add_special_tokens=False)
 
-    def answer(self, ids):
+    def generate_tokens(self, ids, max_new_tokens):
         torch = self.torch
         device = self.model.get_input_embeddings().weight.device
         x = torch.tensor([ids], device=device)
         with torch.inference_mode():
             out = self.model.generate(input_ids=x, attention_mask=torch.ones_like(x),
-                                      do_sample=False, num_beams=1, max_new_tokens=self.reply_budget,
+                                      do_sample=False, num_beams=1, max_new_tokens=max_new_tokens,
                                       eos_token_id=self.tokenizer.eos_token_id,
                                       pad_token_id=self.tokenizer.eos_token_id)
-        return self.tokenizer.decode(out[0, len(ids):], skip_special_tokens=True).strip()
+        return out[0, len(ids):].tolist()
+
+    def answer(self, ids):
+        tokens = self.generate_tokens(ids, self.reply_budget)
+        return self.tokenizer.decode(tokens, skip_special_tokens=True).strip()
 
 
 def main():
@@ -172,8 +182,13 @@ def main():
     parser.add_argument("--db", type=Path, default=DEFAULT_DB)
     parser.add_argument("--trace", action="store_true", help="show the turn IDs actually sent")
     parser.add_argument("--native", action="store_true", help="use the local tokenizer's chat template for live turns")
+    parser.add_argument("--resident", type=int, metavar="PORT", help="use the already-loaded model on localhost")
     args = parser.parse_args()
-    reader = MistralReader(args.model)
+    if args.resident is None:
+        reader = MistralReader(args.model)
+    else:
+        from resident import ResidentReader
+        reader = ResidentReader(args.resident)
     session = uuid.uuid4().hex
     with closing(open_memory(args.db)) as db:
         print(f"本地聊天档案 {args.db.resolve()}。/new 开新对话，/quit 退出。")
