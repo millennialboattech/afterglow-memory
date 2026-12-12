@@ -60,6 +60,7 @@ def main():
     parser.add_argument("--db", type=Path, required=True)
     parser.add_argument("--session", default="teahouse")
     parser.add_argument("--model", type=Path, default=DEFAULT_MODEL)
+    parser.add_argument("--resident", type=int, metavar="PORT", help="复用本机常驻模型")
     parser.add_argument("--reader", default="mistral",
                         help="mistral = 真模型；否则当作替身的固定回答（不加载模型）")
     formats = parser.add_mutually_exclusive_group()
@@ -69,13 +70,18 @@ def main():
     args = parser.parse_args()
     if args.native and args.reader != "mistral":
         parser.error("--native 需要真实 tokenizer，请使用默认 --reader mistral")
+    if args.resident is not None and args.reader != "mistral":
+        parser.error("--resident 需要 --reader mistral")
 
     if args.plain:
         chat.render = plain_render
 
     args.db.parent.mkdir(parents=True, exist_ok=True)
 
-    if args.reader == "mistral":
+    if args.resident is not None:
+        from resident import ResidentReader
+        reader = ResidentReader(args.resident)
+    elif args.reader == "mistral":
         reader = MistralReader(args.model)
     else:
         class StandIn:
