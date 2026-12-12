@@ -1,0 +1,6 @@
+template 7e995b379ec01747807246483647cd99030abf331653f1119e16d7ac041a3495
+matched A pairs 12 matched prompts and EOS 24
+distinct inputs 24
+A/ Counter({'好的，我会把定稿的店名递给他。': 12})
+B/json/ Counter({'未定': 4, '好的，我会记住。请告诉我最终店名。': 2})
+B/lines/ Counter({'好的，我会记住。': 6})
