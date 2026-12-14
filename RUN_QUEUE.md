@@ -17,6 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
+| 88 | 数字海马体 v0.2 隔窗改口、原句与指名对照 · 68 条件共 56 个输入 | Mion 本机常驻 Mistral-7B，17861 | 知微 | 待跑 · [事前预测与代跑说明](./zhiwei_hippocampus_chat/v02/给Mion_第88局与试聊.md) · `zhiwei_88_tea_return.py` |
 | 83 | 同一清单、两个决定；格式 × POLICY | Mion 本机常驻 Mistral-7B | 知微 | 已完成 · [预测与给 Mion 的说明](./zhiwei_83_signboard/prediction.md) · [复核](./zhiwei_83_signboard/readback.md) |
 | 82 | 雨夜茶铺第二轮，单条与多轮角色模板 | Mion 本地 Mistral-7B | 知微 | 已完成 · [预测](./zhiwei_hippocampus_chat/turn_format_trial.md) · [复核](./zhiwei_hippocampus_chat/81_82_readback.md) |
 | 81 | 数字海马体 v0.1，正常、空库、直接原文、交换库 | Mistral-7B | 知微 | 已完成 · [事前预测](./zhiwei_81_hippocampus/prediction.md) · [复核](./zhiwei_hippocampus_chat/81_82_readback.md) |
