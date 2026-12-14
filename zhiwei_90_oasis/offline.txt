@@ -1,0 +1,8 @@
+m Python 3.9.8 Transformers 4.49.0
+132 c432e195eebc578467265f0a53cc1f77bb6cb30cf566f9f8d193d9c14bfbcee3 f79e14c25110306d63da5197ac6a59500eeb9e7ed9eca23b4770f2e93cd50a98 replays 16 swap tokens {'index': {3136}, 'name': {3142}}
+max tokens 3142 cap 96
+Offline checks OK. Tokenizers and mock replies only.
+q Python 3.9.8 Transformers 4.49.0
+132 c432e195eebc578467265f0a53cc1f77bb6cb30cf566f9f8d193d9c14bfbcee3 f21016576ce17386cb8546d430abb499af495e11378650177b6e7930fa4ee06b replays 16 swap tokens {'index': {1900}, 'name': {1904}}
+max tokens 1904 cap 96
+Offline checks OK. Tokenizers and mock replies only.
