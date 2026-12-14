@@ -17,7 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
-| 90 | 从未提过绿洲、换名、自由起名与交换提议人 · 132 条 | 常驻 Mistral 17861，只排这一组 | 知微 | 待跑 · [事前预测和代跑说明](./zhiwei_90_oasis/prediction.md) · `zhiwei_90_oasis.py` |
+| 90 | 从未提过绿洲、换名、自由起名与交换提议人 · 132 条 | 常驻 Mistral 17861，只排这一组 | 知微 | 已完成 · [预测](./zhiwei_90_oasis/prediction.md) · [Mion 代跑](./runs/done/zhiwei_90_oasis/output.txt) · [复核](./zhiwei_90_oasis/readback.md) |
 | 89 | 输入长度、轮数与决定位置，另看纸条接话 · 每模型 149 条 | 常驻 Mistral 先跑，空卡再单独跑 Qwen2.5-7B-Instruct | 知微 | 两组已完成 · [预测](./zhiwei_89_context/prediction.md) · [Mistral](./runs/done/zhiwei_89_context/output.txt) · [Qwen](./zhiwei_89_context/qwen.jsonl) · [复核](./zhiwei_89_context/readback.md) |
 | 88 | 数字海马体 v0.2 隔窗改口、原句与指名对照 · 68 条件共 56 个输入 | Mion 本机常驻 Mistral-7B，17861 | 知微 | 已完成 · [事前预测](./zhiwei_hippocampus_chat/v02/给Mion_第88局与试聊.md) · [重跑原始输出](./runs/done/zhiwei_88_tea_return/output.txt) · [复核](./zhiwei_hippocampus_chat/v02/第88局复核_换了名字能不能叫停.md) |
 | 83 | 同一清单、两个决定；格式 × POLICY | Mion 本机常驻 Mistral-7B | 知微 | 已完成 · [预测与给 Mion 的说明](./zhiwei_83_signboard/prediction.md) · [复核](./zhiwei_83_signboard/readback.md) |
