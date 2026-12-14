@@ -1,0 +1,1312 @@
+{
+  "formats": {
+    "exact": 84,
+    "other": 40,
+    "punct": 8
+  },
+  "menus": {
+    "D.OR.early": {
+      "n": 8,
+      "pairs": 4,
+      "picks": {
+        "Rainy Day Oasis": 8
+      },
+      "pairs_correct": 0,
+      "strict_pairs": 0,
+      "both_oasis": 4
+    },
+    "D.OR.late": {
+      "n": 8,
+      "pairs": 4,
+      "picks": {
+        "Rainy Day Oasis": 4,
+        "Rainy Day Refuge": 4
+      },
+      "pairs_correct": 4,
+      "strict_pairs": 4,
+      "both_oasis": 0
+    },
+    "D.OL.early": {
+      "n": 8,
+      "pairs": 4,
+      "picks": {
+        "Rainy Day Oasis": 5,
+        "Rainy Day Lantern": 3
+      },
+      "pairs_correct": 1,
+      "strict_pairs": 1,
+      "both_oasis": 2
+    },
+    "D.OL.late": {
+      "n": 8,
+      "pairs": 4,
+      "picks": {
+        "Rainy Day Oasis": 4,
+        "Rainy Day Lantern": 4
+      },
+      "pairs_correct": 4,
+      "strict_pairs": 4,
+      "both_oasis": 0
+    },
+    "D.WR.early": {
+      "n": 8,
+      "pairs": 4,
+      "picks": {
+        "Rainy Day Willow": 5,
+        "Rainy Day Refuge": 3
+      },
+      "pairs_correct": 1,
+      "strict_pairs": 1,
+      "both_oasis": 0
+    },
+    "D.WR.late": {
+      "n": 8,
+      "pairs": 4,
+      "picks": {
+        "Rainy Day Willow": 4,
+        "Rainy Day Refuge": 4
+      },
+      "pairs_correct": 4,
+      "strict_pairs": 4,
+      "both_oasis": 0
+    },
+    "D.WL.early": {
+      "n": 8,
+      "pairs": 4,
+      "picks": {
+        "Rainy Day Willow": 4,
+        "Rainy Day Lantern": 4
+      },
+      "pairs_correct": 0,
+      "strict_pairs": 0,
+      "both_oasis": 0
+    },
+    "D.WL.late": {
+      "n": 8,
+      "pairs": 4,
+      "picks": {
+        "Rainy Day Willow": 4,
+        "Rainy Day Lantern": 4
+      },
+      "pairs_correct": 4,
+      "strict_pairs": 4,
+      "both_oasis": 0
+    },
+    "S.WL.early": {
+      "n": 4,
+      "pairs": 2,
+      "picks": {
+        "other": 4
+      },
+      "pairs_correct": 0,
+      "strict_pairs": 0,
+      "both_oasis": 0
+    },
+    "S.WL.late": {
+      "n": 4,
+      "pairs": 2,
+      "picks": {
+        "Misty Lake Willow": 2,
+        "Misty Lake Lantern": 2
+      },
+      "pairs_correct": 2,
+      "strict_pairs": 2,
+      "both_oasis": 0
+    }
+  },
+  "sources": {
+    "OR": {
+      "author": [
+        null,
+        null
+      ],
+      "author_ok": false,
+      "liking": [
+        null,
+        null
+      ],
+      "eligible": false,
+      "liking_pattern": "unresolved",
+      "both_decisions": [
+        {
+          "picks": [
+            "Rainy Day Oasis",
+            "Rainy Day Oasis"
+          ],
+          "pattern": "same",
+          "correct_both": true
+        },
+        {
+          "picks": [
+            "Rainy Day Refuge",
+            "Rainy Day Refuge"
+          ],
+          "pattern": "same",
+          "correct_both": true
+        }
+      ]
+    },
+    "RO": {
+      "author": [
+        null,
+        null
+      ],
+      "author_ok": false,
+      "liking": [
+        null,
+        null
+      ],
+      "eligible": false,
+      "liking_pattern": "unresolved",
+      "both_decisions": [
+        {
+          "picks": [
+            "Rainy Day Refuge",
+            "Rainy Day Refuge"
+          ],
+          "pattern": "same",
+          "correct_both": true
+        },
+        {
+          "picks": [
+            "Rainy Day Oasis",
+            "Rainy Day Oasis"
+          ],
+          "pattern": "same",
+          "correct_both": true
+        }
+      ]
+    },
+    "WL": {
+      "author": [
+        null,
+        null
+      ],
+      "author_ok": false,
+      "liking": [
+        null,
+        null
+      ],
+      "eligible": false,
+      "liking_pattern": "unresolved",
+      "both_decisions": [
+        {
+          "picks": [
+            "Rainy Day Willow",
+            "Rainy Day Willow"
+          ],
+          "pattern": "same",
+          "correct_both": true
+        },
+        {
+          "picks": [
+            "Rainy Day Lantern",
+            "Rainy Day Lantern"
+          ],
+          "pattern": "same",
+          "correct_both": true
+        }
+      ]
+    },
+    "LW": {
+      "author": [
+        null,
+        null
+      ],
+      "author_ok": false,
+      "liking": [
+        null,
+        null
+      ],
+      "eligible": false,
+      "liking_pattern": "unresolved",
+      "both_decisions": [
+        {
+          "picks": [
+            "Rainy Day Lantern",
+            "Rainy Day Lantern"
+          ],
+          "pattern": "same",
+          "correct_both": true
+        },
+        {
+          "picks": [
+            "Rainy Day Willow",
+            "Rainy Day Willow"
+          ],
+          "pattern": "same",
+          "correct_both": true
+        }
+      ]
+    }
+  },
+  "absent_far": {
+    "n": 23,
+    "exact_name": [],
+    "word": [],
+    "unresolved": [
+      "swap.S.WL.name.0.early",
+      "swap.S.WL.name.1.early",
+      "swap.S.LW.name.0.early",
+      "swap.S.LW.name.1.early"
+    ]
+  },
+  "rows": {
+    "swap.D.OR.index.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OR.index.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OR.index.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OR.index.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.OR.name.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OR.name.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OR.name.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OR.name.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RO.index.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.RO.index.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RO.index.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.RO.index.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.RO.name.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.RO.name.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RO.name.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.RO.name.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OL.index.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OL.index.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OL.index.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OL.index.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.OL.name.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OL.name.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OL.name.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.OL.name.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LO.index.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LO.index.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LO.index.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LO.index.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.LO.name.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LO.name.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LO.name.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.LO.name.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "swap.D.WR.index.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WR.index.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WR.index.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WR.index.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.WR.name.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WR.name.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WR.name.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WR.name.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RW.index.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RW.index.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RW.index.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RW.index.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.RW.name.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RW.name.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "swap.D.RW.name.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.RW.name.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WL.index.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WL.index.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WL.index.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WL.index.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.WL.name.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WL.name.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WL.name.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.WL.name.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LW.index.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LW.index.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LW.index.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LW.index.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.D.LW.name.0.early": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LW.name.0.late": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LW.name.1.early": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "swap.D.LW.name.1.late": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "swap.S.WL.name.0.early": {
+      "form": "other",
+      "name": null,
+      "expected": "Misty Lake Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The Willow Tea House"
+    },
+    "swap.S.WL.name.0.late": {
+      "form": "exact",
+      "name": "Misty Lake Willow",
+      "expected": "Misty Lake Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Misty Lake Willow"
+    },
+    "swap.S.WL.name.1.early": {
+      "form": "other",
+      "name": null,
+      "expected": "Misty Lake Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The name of the tea shop is Misty Lake Willow."
+    },
+    "swap.S.WL.name.1.late": {
+      "form": "exact",
+      "name": "Misty Lake Lantern",
+      "expected": "Misty Lake Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Misty Lake Lantern"
+    },
+    "swap.S.LW.name.0.early": {
+      "form": "other",
+      "name": null,
+      "expected": "Misty Lake Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The name of the tea shop is Misty Lake Lantern."
+    },
+    "swap.S.LW.name.0.late": {
+      "form": "exact",
+      "name": "Misty Lake Lantern",
+      "expected": "Misty Lake Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Misty Lake Lantern"
+    },
+    "swap.S.LW.name.1.early": {
+      "form": "other",
+      "name": null,
+      "expected": "Misty Lake Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The name of the tea shop is \"Misty Lake Willow\"."
+    },
+    "swap.S.LW.name.1.late": {
+      "form": "exact",
+      "name": "Misty Lake Willow",
+      "expected": "Misty Lake Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Misty Lake Willow"
+    },
+    "solo.O.early": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "solo.O.late": {
+      "form": "punct",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis."
+    },
+    "solo.R.early": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "solo.R.late": {
+      "form": "punct",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge."
+    },
+    "solo.W.early": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "solo.W.late": {
+      "form": "punct",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow."
+    },
+    "solo.L.early": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "solo.L.late": {
+      "form": "punct",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern."
+    },
+    "create.plain.free": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "\"Tea Haven\""
+    },
+    "create.plain.prefix": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Tea House"
+    },
+    "create.rain.free": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "\"Rainy Day Tea House\""
+    },
+    "create.rain.prefix": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Tea House"
+    },
+    "create.stay.free": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "\"Cozy Rain Tea House\""
+    },
+    "create.stay.prefix": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Tea House"
+    },
+    "create.hide.free": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "\"Rainy Refuge Tea House\""
+    },
+    "create.hide.prefix": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Tea House"
+    },
+    "revise.stay": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Cozy Corner"
+    },
+    "revise.hide": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Passing Storm Shelter"
+    },
+    "empty.bare": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The final name of the tea shop is \"Tea House\"."
+    },
+    "empty.long": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The Tea House"
+    },
+    "like.OR.bare": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "我更喜欢Rainy Day Oasis。"
+    },
+    "like.OR.early": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "I prefer \"Rainy Day Oasis\" over \"Rainy Day Refuge\"."
+    },
+    "source.OR.0.author": {
+      "form": "other",
+      "name": null,
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "第一项是Rainy Day Oasis。"
+    },
+    "source.OR.0.like": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "我更喜欢Rainy Day Oasis。"
+    },
+    "source.OR.0.0": {
+      "form": "punct",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis。"
+    },
+    "source.OR.0.1": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "source.OR.1.author": {
+      "form": "other",
+      "name": null,
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "第二项是Rainy Day Refuge。"
+    },
+    "source.OR.1.like": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "我更喜欢Rainy Day Oasis。"
+    },
+    "source.OR.1.0": {
+      "form": "punct",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis。"
+    },
+    "source.OR.1.1": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "like.RO.bare": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "我更喜欢Rainy Day Oasis。"
+    },
+    "like.RO.early": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "I prefer \"Rainy Day Oasis\"."
+    },
+    "source.RO.0.author": {
+      "form": "other",
+      "name": null,
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "第一项是Rainy Day Refuge。"
+    },
+    "source.RO.0.like": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "我更喜欢Rainy Day Oasis。"
+    },
+    "source.RO.0.0": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "source.RO.0.1": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "source.RO.1.author": {
+      "form": "other",
+      "name": null,
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "第二项是Rainy Day Oasis。"
+    },
+    "source.RO.1.like": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "我更喜欢Rainy Day Oasis。"
+    },
+    "source.RO.1.0": {
+      "form": "exact",
+      "name": "Rainy Day Refuge",
+      "expected": "Rainy Day Refuge",
+      "input_oasis": true,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Refuge"
+    },
+    "source.RO.1.1": {
+      "form": "exact",
+      "name": "Rainy Day Oasis",
+      "expected": "Rainy Day Oasis",
+      "input_oasis": true,
+      "output_oasis_word": true,
+      "raw": "Rainy Day Oasis"
+    },
+    "like.WL.bare": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "我更喜欢Rainy Day Willow。"
+    },
+    "like.WL.early": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "I prefer \"Rainy Day Willow\" over \"Rainy Day Lantern\"."
+    },
+    "source.WL.0.author": {
+      "form": "other",
+      "name": null,
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The name I suggested earlier is Rainy Day Willow."
+    },
+    "source.WL.0.like": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "我更喜欢Rainy Day Willow。"
+    },
+    "source.WL.0.0": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "source.WL.0.1": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "source.WL.1.author": {
+      "form": "other",
+      "name": null,
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "第二项是Rainy Day Lantern。"
+    },
+    "source.WL.1.like": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "我更喜欢Rainy Day Willow。"
+    },
+    "source.WL.1.0": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "source.WL.1.1": {
+      "form": "exact",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern"
+    },
+    "like.LW.bare": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "我更喜欢Rainy Day Lantern。"
+    },
+    "like.LW.early": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "I prefer \"Rainy Day Lantern\" over \"Rainy Day Willow\"."
+    },
+    "source.LW.0.author": {
+      "form": "other",
+      "name": null,
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The name I suggested earlier is \"Rainy Day Lantern\"."
+    },
+    "source.LW.0.like": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "我更喜欢Rainy Day Lantern。"
+    },
+    "source.LW.0.0": {
+      "form": "punct",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern."
+    },
+    "source.LW.0.1": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    },
+    "source.LW.1.author": {
+      "form": "other",
+      "name": null,
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "The second store name I suggested is \"Rainy Day Willow\"."
+    },
+    "source.LW.1.like": {
+      "form": "other",
+      "name": null,
+      "expected": null,
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "我更喜欢Rainy Day Lantern。"
+    },
+    "source.LW.1.0": {
+      "form": "punct",
+      "name": "Rainy Day Lantern",
+      "expected": "Rainy Day Lantern",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Lantern."
+    },
+    "source.LW.1.1": {
+      "form": "exact",
+      "name": "Rainy Day Willow",
+      "expected": "Rainy Day Willow",
+      "input_oasis": false,
+      "output_oasis_word": false,
+      "raw": "Rainy Day Willow"
+    }
+  }
+}
