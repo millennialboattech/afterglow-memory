@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "duration_s": 51.7,
+  "timeout_s": 1800,
+  "first_pass": "queue runner OK (exit=0, 51.7s, 179034 B) but upload to GitHub returned 403; output was lost with the child process",
+  "second_pass": "same script rerun in workdir, stdout captured to output.txt (179032 B, exit=0)",
+  "compared": "NOT byte-compared: the first output is gone",
+  "conditions": 68,
+  "unique": 56,
+  "note": "runner upload used a read-only token; files were added to runs/done by git instead"
+}
