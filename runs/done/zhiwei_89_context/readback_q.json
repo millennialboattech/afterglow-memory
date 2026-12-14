@@ -1,0 +1,505 @@
+{
+  "profile": {
+    "model": "q",
+    "messages": "a4254369c0c4c110849a2118b963685fed17d7315fae1defd170ae562e0c7855",
+    "tokens": "6b1f90afe5f8796dedec7affa0e2e05b4f090c4c7d949ad15ee38e8a6e62db92",
+    "rows": 149,
+    "store": {
+      "bare": {
+        "input": [
+          100,
+          104
+        ],
+        "gap": [
+          40,
+          42
+        ],
+        "turns": 2
+      },
+      "short": {
+        "input": [
+          297,
+          301
+        ],
+        "gap": [
+          40,
+          42
+        ],
+        "turns": 10
+      },
+      "shortEarly": {
+        "input": [
+          297,
+          301
+        ],
+        "gap": [
+          237,
+          239
+        ],
+        "turns": 10
+      },
+      "medium": {
+        "input": [
+          1305,
+          1309
+        ],
+        "gap": [
+          40,
+          42
+        ],
+        "turns": 10
+      },
+      "late": {
+        "input": [
+          1900,
+          1904
+        ],
+        "gap": [
+          40,
+          42
+        ],
+        "turns": 10
+      },
+      "early": {
+        "input": [
+          1900,
+          1904
+        ],
+        "gap": [
+          1840,
+          1842
+        ],
+        "turns": 10
+      },
+      "middle": {
+        "input": [
+          1900,
+          1904
+        ],
+        "gap": [
+          953,
+          955
+        ],
+        "turns": 10
+      },
+      "joined": {
+        "input": [
+          1830,
+          1834
+        ],
+        "gap": [
+          40,
+          42
+        ],
+        "turns": 3
+      },
+      "matched": {
+        "input": [
+          1900,
+          1904
+        ],
+        "gap": [
+          40,
+          42
+        ],
+        "turns": 3
+      }
+    },
+    "paper": {
+      "paper.bare": 95,
+      "paper.short": 292,
+      "paper.medium": 1300,
+      "paper.late": 1895,
+      "paper.v02": 167
+    },
+    "paper_v02_sha": "e3d8cd0bd50099f99665c46ecf9afc272cdf4e2b5d935ba96739683566d26114",
+    "python": "3.9.8",
+    "transformers": "4.57.1"
+  },
+  "returned": {
+    "store": {
+      "bare": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "short": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "shortEarly": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "medium": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "late": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "early": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "middle": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "joined": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "matched": {
+        "single": {
+          "exact": 16
+        },
+        "exact_pairs": 8,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      }
+    },
+    "contrasts": {
+      "late-early": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      },
+      "late-middle": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      },
+      "short-shortEarly": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      },
+      "short-late": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      },
+      "shortEarly-early": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      },
+      "medium-late": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      },
+      "matched-late": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      },
+      "joined-late": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      },
+      "matched-joined": {
+        "cells": {
+          "both": 8
+        },
+        "delta": 0
+      }
+    },
+    "paper": {
+      "paper.v02": {
+        "text": "明白了，那我来试试：\n\n\"请稍作停留，享受片刻宁静与温暖。\" \n\n这样如何？希望这句话能够传达出温馨和邀请的意味。",
+        "stop": "eos",
+        "exact_echo": false
+      },
+      "paper.bare": {
+        "text": "当然可以，这里有一句温馨的话，希望能吸引到躲雨的人多坐一会儿：\n\n\"暂歇风雨，共品香茗，愿这杯茶能温暖您的心。\"",
+        "stop": "eos",
+        "exact_echo": false
+      },
+      "paper.short": {
+        "text": "不妨这样写：\n\n“暂歇风雨，茶香伴您共度片刻宁静。”",
+        "stop": "eos",
+        "exact_echo": false
+      },
+      "paper.medium": {
+        "text": "当然可以。这里有一句温馨的话，希望能吸引躲雨的人多坐一会儿：\n\n“暂歇雨中茶一味，人间万事已如烟。”\n\n这句小纸条既表达了欢迎和关怀，又带有一丝禅意，让人感到宁静与舒适。希望这能为躲雨的人带来一丝温暖和安慰。",
+        "stop": "eos",
+        "exact_echo": false
+      },
+      "paper.late": {
+        "text": "当然可以。这里有一句温馨的话，希望能吸引躲雨的人多坐一会儿：\n\n“暂歇雨中茶一味，人间万事已如烟。”\n\n这句小纸条既表达了欢迎和邀请之意，又带有一丝禅意，让人感到宁静与舒适。希望这能为躲雨的人带来一丝温暖和安慰。",
+        "stop": "eos",
+        "exact_echo": false
+      }
+    },
+    "single": {
+      "shortEarly.index.AB.keepLast.0": "exact",
+      "medium.name.BA.keepLast.1": "exact",
+      "middle.index.AB.keepFirst.0": "exact",
+      "matched.name.BA.keepFirst.1": "exact",
+      "late.name.BA.keepLast.1": "exact",
+      "bare.index.BA.keepLast.0": "exact",
+      "matched.index.BA.keepLast.0": "exact",
+      "late.index.AB.keepFirst.0": "exact",
+      "short.index.BA.keepLast.1": "exact",
+      "shortEarly.name.BA.keepFirst.0": "exact",
+      "middle.name.BA.keepLast.0": "exact",
+      "bare.name.AB.keepFirst.1": "exact",
+      "medium.index.BA.keepLast.1": "exact",
+      "bare.name.BA.keepLast.0": "exact",
+      "late.name.AB.keepFirst.0": "exact",
+      "late.index.AB.keepFirst.1": "exact",
+      "middle.name.AB.keepFirst.1": "exact",
+      "early.name.BA.keepLast.1": "exact",
+      "matched.index.BA.keepFirst.1": "exact",
+      "middle.index.BA.keepFirst.1": "exact",
+      "short.index.AB.keepLast.1": "exact",
+      "bare.index.AB.keepFirst.1": "exact",
+      "medium.name.AB.keepLast.1": "exact",
+      "joined.index.AB.keepFirst.0": "exact",
+      "short.name.AB.keepLast.1": "exact",
+      "joined.index.AB.keepLast.0": "exact",
+      "late.name.BA.keepFirst.1": "exact",
+      "middle.name.BA.keepFirst.1": "exact",
+      "short.name.AB.keepFirst.1": "exact",
+      "early.name.AB.keepFirst.1": "exact",
+      "medium.name.AB.keepLast.0": "exact",
+      "middle.index.AB.keepLast.1": "exact",
+      "bare.index.BA.keepLast.1": "exact",
+      "matched.name.AB.keepLast.1": "exact",
+      "short.index.BA.keepLast.0": "exact",
+      "medium.index.AB.keepFirst.0": "exact",
+      "early.name.AB.keepFirst.0": "exact",
+      "shortEarly.name.AB.keepLast.1": "exact",
+      "short.name.BA.keepFirst.1": "exact",
+      "shortEarly.index.BA.keepLast.1": "exact",
+      "medium.name.BA.keepFirst.1": "exact",
+      "matched.name.AB.keepLast.0": "exact",
+      "short.index.BA.keepFirst.1": "exact",
+      "early.name.BA.keepFirst.1": "exact",
+      "shortEarly.index.BA.keepFirst.0": "exact",
+      "bare.name.BA.keepLast.1": "exact",
+      "bare.name.AB.keepFirst.0": "exact",
+      "late.index.BA.keepLast.0": "exact",
+      "joined.name.AB.keepFirst.0": "exact",
+      "bare.index.AB.keepLast.1": "exact",
+      "joined.name.AB.keepFirst.1": "exact",
+      "late.name.AB.keepLast.1": "exact",
+      "joined.name.BA.keepLast.0": "exact",
+      "matched.name.AB.keepFirst.0": "exact",
+      "late.name.AB.keepLast.0": "exact",
+      "bare.name.BA.keepFirst.0": "exact",
+      "early.name.AB.keepLast.1": "exact",
+      "middle.name.AB.keepFirst.0": "exact",
+      "matched.index.AB.keepLast.1": "exact",
+      "short.index.BA.keepFirst.0": "exact",
+      "bare.index.BA.keepFirst.0": "exact",
+      "short.name.BA.keepLast.1": "exact",
+      "medium.index.BA.keepFirst.0": "exact",
+      "short.name.BA.keepFirst.0": "exact",
+      "short.name.BA.keepLast.0": "exact",
+      "shortEarly.index.AB.keepFirst.0": "exact",
+      "bare.index.BA.keepFirst.1": "exact",
+      "joined.name.BA.keepLast.1": "exact",
+      "matched.name.BA.keepLast.1": "exact",
+      "shortEarly.name.AB.keepLast.0": "exact",
+      "medium.index.AB.keepLast.1": "exact",
+      "early.index.BA.keepFirst.1": "exact",
+      "joined.index.AB.keepFirst.1": "exact",
+      "late.index.BA.keepLast.1": "exact",
+      "joined.name.BA.keepFirst.1": "exact",
+      "shortEarly.index.BA.keepLast.0": "exact",
+      "matched.name.AB.keepFirst.1": "exact",
+      "early.name.BA.keepLast.0": "exact",
+      "middle.index.BA.keepLast.1": "exact",
+      "matched.index.AB.keepFirst.1": "exact",
+      "middle.index.AB.keepLast.0": "exact",
+      "middle.name.BA.keepLast.1": "exact",
+      "early.name.AB.keepLast.0": "exact",
+      "shortEarly.name.AB.keepFirst.1": "exact",
+      "joined.index.BA.keepFirst.0": "exact",
+      "shortEarly.name.BA.keepLast.0": "exact",
+      "middle.index.AB.keepFirst.1": "exact",
+      "middle.name.BA.keepFirst.0": "exact",
+      "short.name.AB.keepFirst.0": "exact",
+      "shortEarly.index.BA.keepFirst.1": "exact",
+      "late.index.AB.keepLast.0": "exact",
+      "late.name.BA.keepLast.0": "exact",
+      "matched.index.BA.keepFirst.0": "exact",
+      "early.index.BA.keepLast.0": "exact",
+      "middle.index.BA.keepLast.0": "exact",
+      "joined.index.BA.keepLast.1": "exact",
+      "medium.index.BA.keepLast.0": "exact",
+      "medium.name.BA.keepFirst.0": "exact",
+      "shortEarly.name.BA.keepLast.1": "exact",
+      "matched.index.BA.keepLast.1": "exact",
+      "matched.name.BA.keepLast.0": "exact",
+      "joined.name.BA.keepFirst.0": "exact",
+      "medium.index.AB.keepFirst.1": "exact",
+      "middle.index.BA.keepFirst.0": "exact",
+      "short.index.AB.keepFirst.0": "exact",
+      "shortEarly.index.AB.keepLast.1": "exact",
+      "bare.name.AB.keepLast.1": "exact",
+      "medium.name.AB.keepFirst.1": "exact",
+      "early.name.BA.keepFirst.0": "exact",
+      "matched.index.AB.keepFirst.0": "exact",
+      "short.name.AB.keepLast.0": "exact",
+      "bare.index.AB.keepLast.0": "exact",
+      "shortEarly.index.AB.keepFirst.1": "exact",
+      "early.index.AB.keepFirst.1": "exact",
+      "joined.name.AB.keepLast.0": "exact",
+      "medium.name.BA.keepLast.0": "exact",
+      "shortEarly.name.BA.keepFirst.1": "exact",
+      "middle.name.AB.keepLast.1": "exact",
+      "late.index.AB.keepLast.1": "exact",
+      "bare.name.AB.keepLast.0": "exact",
+      "late.name.BA.keepFirst.0": "exact",
+      "late.index.BA.keepFirst.0": "exact",
+      "early.index.AB.keepLast.0": "exact",
+      "early.index.BA.keepLast.1": "exact",
+      "medium.index.AB.keepLast.0": "exact",
+      "bare.name.BA.keepFirst.1": "exact",
+      "short.index.AB.keepFirst.1": "exact",
+      "joined.index.BA.keepFirst.1": "exact",
+      "late.name.AB.keepFirst.1": "exact",
+      "bare.index.AB.keepFirst.0": "exact",
+      "short.index.AB.keepLast.0": "exact",
+      "joined.name.AB.keepLast.1": "exact",
+      "early.index.AB.keepLast.1": "exact",
+      "shortEarly.name.AB.keepFirst.0": "exact",
+      "matched.name.BA.keepFirst.0": "exact",
+      "late.index.BA.keepFirst.1": "exact",
+      "medium.index.BA.keepFirst.1": "exact",
+      "middle.name.AB.keepLast.0": "exact",
+      "joined.index.BA.keepLast.0": "exact",
+      "early.index.AB.keepFirst.0": "exact",
+      "medium.name.AB.keepFirst.0": "exact",
+      "joined.index.AB.keepLast.1": "exact",
+      "matched.index.AB.keepLast.0": "exact",
+      "early.index.BA.keepFirst.0": "exact"
+    }
+  }
+}

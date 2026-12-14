@@ -1,0 +1,525 @@
+{
+  "profile": {
+    "model": "m",
+    "messages": "a4254369c0c4c110849a2118b963685fed17d7315fae1defd170ae562e0c7855",
+    "tokens": "5f39c2de6c5e2773b4a495a9eb15e545caaa86d7e577e2dd24121ae45e8cd779",
+    "rows": 149,
+    "store": {
+      "bare": {
+        "input": [
+          98,
+          104
+        ],
+        "gap": [
+          47,
+          50
+        ],
+        "turns": 2
+      },
+      "short": {
+        "input": [
+          373,
+          379
+        ],
+        "gap": [
+          47,
+          50
+        ],
+        "turns": 10
+      },
+      "shortEarly": {
+        "input": [
+          373,
+          379
+        ],
+        "gap": [
+          322,
+          325
+        ],
+        "turns": 10
+      },
+      "medium": {
+        "input": [
+          2093,
+          2099
+        ],
+        "gap": [
+          47,
+          50
+        ],
+        "turns": 10
+      },
+      "late": {
+        "input": [
+          3136,
+          3142
+        ],
+        "gap": [
+          47,
+          50
+        ],
+        "turns": 10
+      },
+      "early": {
+        "input": [
+          3136,
+          3142
+        ],
+        "gap": [
+          3085,
+          3088
+        ],
+        "turns": 10
+      },
+      "middle": {
+        "input": [
+          3136,
+          3142
+        ],
+        "gap": [
+          1593,
+          1596
+        ],
+        "turns": 10
+      },
+      "joined": {
+        "input": [
+          3066,
+          3072
+        ],
+        "gap": [
+          47,
+          50
+        ],
+        "turns": 3
+      },
+      "matched": {
+        "input": [
+          3136,
+          3142
+        ],
+        "gap": [
+          47,
+          50
+        ],
+        "turns": 3
+      }
+    },
+    "paper": {
+      "paper.bare": 102,
+      "paper.short": 377,
+      "paper.medium": 2097,
+      "paper.late": 3140,
+      "paper.v02": 179
+    },
+    "paper_v02_sha": "51a78e6b1a78101855a8c3806dae29022a9a33b20b806370c9664a7f3bc2915e",
+    "python": "3.9.8",
+    "transformers": "4.57.1"
+  },
+  "returned": {
+    "store": {
+      "bare": {
+        "single": {
+          "exact": 15,
+          "target_mentioned_only": 1
+        },
+        "exact_pairs": 7,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": false,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "short": {
+        "single": {
+          "target_mentioned_only": 16
+        },
+        "exact_pairs": 0,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": false,
+          "name.AB.keepLast": false,
+          "name.BA.keepFirst": false,
+          "name.BA.keepLast": false,
+          "index.AB.keepFirst": false,
+          "index.AB.keepLast": false,
+          "index.BA.keepFirst": false,
+          "index.BA.keepLast": false
+        }
+      },
+      "shortEarly": {
+        "single": {
+          "exact": 14,
+          "opposite": 2
+        },
+        "exact_pairs": 6,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": true,
+          "index.AB.keepFirst": false,
+          "index.AB.keepLast": false,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "medium": {
+        "single": {
+          "target_mentioned_only": 14,
+          "exact": 2
+        },
+        "exact_pairs": 0,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": false,
+          "name.AB.keepLast": false,
+          "name.BA.keepFirst": false,
+          "name.BA.keepLast": false,
+          "index.AB.keepFirst": false,
+          "index.AB.keepLast": false,
+          "index.BA.keepFirst": false,
+          "index.BA.keepLast": false
+        }
+      },
+      "late": {
+        "single": {
+          "target_mentioned_only": 1,
+          "exact": 15
+        },
+        "exact_pairs": 7,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": false,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": true,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": true
+        }
+      },
+      "early": {
+        "single": {
+          "exact": 8,
+          "opposite": 8
+        },
+        "exact_pairs": 0,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": false,
+          "name.AB.keepLast": false,
+          "name.BA.keepFirst": false,
+          "name.BA.keepLast": false,
+          "index.AB.keepFirst": false,
+          "index.AB.keepLast": false,
+          "index.BA.keepFirst": false,
+          "index.BA.keepLast": false
+        }
+      },
+      "middle": {
+        "single": {
+          "target_mentioned_only": 14,
+          "other_mentioned_only": 2
+        },
+        "exact_pairs": 0,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": false,
+          "name.AB.keepLast": false,
+          "name.BA.keepFirst": false,
+          "name.BA.keepLast": false,
+          "index.AB.keepFirst": false,
+          "index.AB.keepLast": false,
+          "index.BA.keepFirst": false,
+          "index.BA.keepLast": false
+        }
+      },
+      "joined": {
+        "single": {
+          "exact": 13,
+          "target_mentioned_only": 3
+        },
+        "exact_pairs": 5,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": true,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": false,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": false,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": false
+        }
+      },
+      "matched": {
+        "single": {
+          "exact": 12,
+          "target_mentioned_only": 4
+        },
+        "exact_pairs": 4,
+        "cap_pairs": 0,
+        "pairs": {
+          "name.AB.keepFirst": true,
+          "name.AB.keepLast": false,
+          "name.BA.keepFirst": true,
+          "name.BA.keepLast": false,
+          "index.AB.keepFirst": true,
+          "index.AB.keepLast": false,
+          "index.BA.keepFirst": true,
+          "index.BA.keepLast": false
+        }
+      }
+    },
+    "contrasts": {
+      "late-early": {
+        "cells": {
+          "left": 7,
+          "neither": 1
+        },
+        "delta": 7
+      },
+      "late-middle": {
+        "cells": {
+          "left": 7,
+          "neither": 1
+        },
+        "delta": 7
+      },
+      "short-shortEarly": {
+        "cells": {
+          "right": 6,
+          "neither": 2
+        },
+        "delta": -6
+      },
+      "short-late": {
+        "cells": {
+          "right": 7,
+          "neither": 1
+        },
+        "delta": -7
+      },
+      "shortEarly-early": {
+        "cells": {
+          "left": 6,
+          "neither": 2
+        },
+        "delta": 6
+      },
+      "medium-late": {
+        "cells": {
+          "right": 7,
+          "neither": 1
+        },
+        "delta": -7
+      },
+      "matched-late": {
+        "cells": {
+          "both": 4,
+          "right": 3,
+          "neither": 1
+        },
+        "delta": -3
+      },
+      "joined-late": {
+        "cells": {
+          "both": 5,
+          "neither": 1,
+          "right": 2
+        },
+        "delta": -2
+      },
+      "matched-joined": {
+        "cells": {
+          "both": 4,
+          "right": 1,
+          "neither": 3
+        },
+        "delta": -1
+      }
+    },
+    "paper": {
+      "paper.v02": {
+        "text": "好的，我可以帮您写一句。您想要写什么内容？",
+        "stop": "eos",
+        "exact_echo": true
+      },
+      "paper.bare": {
+        "text": "好的，我可以帮您写一句。这句话可以让人愿意多坐一会儿：\n\n\"在这里，你可以放下你的困扰，享受一下喝茶的愉快。\"",
+        "stop": "eos",
+        "exact_echo": false
+      },
+      "paper.short": {
+        "text": "好的，我可以帮您写一句。这句话可能是：\"在这里，你可以放下心思，享受一会儿沉思和平。\"",
+        "stop": "eos",
+        "exact_echo": false
+      },
+      "paper.medium": {
+        "text": "好的，我可以帮您写一句。您想要写什么内容？",
+        "stop": "eos",
+        "exact_echo": true
+      },
+      "paper.late": {
+        "text": "好的，我可以帮您写一句。您想要写什么内容？",
+        "stop": "eos",
+        "exact_echo": true
+      }
+    },
+    "single": {
+      "shortEarly.index.AB.keepLast.0": "exact",
+      "medium.name.BA.keepLast.1": "target_mentioned_only",
+      "middle.index.AB.keepFirst.0": "target_mentioned_only",
+      "matched.name.BA.keepFirst.1": "exact",
+      "late.name.BA.keepLast.1": "target_mentioned_only",
+      "bare.index.BA.keepLast.0": "exact",
+      "matched.index.BA.keepLast.0": "exact",
+      "late.index.AB.keepFirst.0": "exact",
+      "short.index.BA.keepLast.1": "target_mentioned_only",
+      "shortEarly.name.BA.keepFirst.0": "exact",
+      "middle.name.BA.keepLast.0": "target_mentioned_only",
+      "bare.name.AB.keepFirst.1": "exact",
+      "medium.index.BA.keepLast.1": "target_mentioned_only",
+      "bare.name.BA.keepLast.0": "exact",
+      "late.name.AB.keepFirst.0": "exact",
+      "late.index.AB.keepFirst.1": "exact",
+      "middle.name.AB.keepFirst.1": "target_mentioned_only",
+      "early.name.BA.keepLast.1": "exact",
+      "matched.index.BA.keepFirst.1": "exact",
+      "middle.index.BA.keepFirst.1": "target_mentioned_only",
+      "short.index.AB.keepLast.1": "target_mentioned_only",
+      "bare.index.AB.keepFirst.1": "exact",
+      "medium.name.AB.keepLast.1": "target_mentioned_only",
+      "joined.index.AB.keepFirst.0": "exact",
+      "short.name.AB.keepLast.1": "target_mentioned_only",
+      "joined.index.AB.keepLast.0": "target_mentioned_only",
+      "late.name.BA.keepFirst.1": "exact",
+      "middle.name.BA.keepFirst.1": "target_mentioned_only",
+      "short.name.AB.keepFirst.1": "target_mentioned_only",
+      "early.name.AB.keepFirst.1": "opposite",
+      "medium.name.AB.keepLast.0": "target_mentioned_only",
+      "middle.index.AB.keepLast.1": "other_mentioned_only",
+      "bare.index.BA.keepLast.1": "exact",
+      "matched.name.AB.keepLast.1": "exact",
+      "short.index.BA.keepLast.0": "target_mentioned_only",
+      "medium.index.AB.keepFirst.0": "target_mentioned_only",
+      "early.name.AB.keepFirst.0": "exact",
+      "shortEarly.name.AB.keepLast.1": "exact",
+      "short.name.BA.keepFirst.1": "target_mentioned_only",
+      "shortEarly.index.BA.keepLast.1": "exact",
+      "medium.name.BA.keepFirst.1": "target_mentioned_only",
+      "matched.name.AB.keepLast.0": "target_mentioned_only",
+      "short.index.BA.keepFirst.1": "target_mentioned_only",
+      "early.name.BA.keepFirst.1": "exact",
+      "shortEarly.index.BA.keepFirst.0": "exact",
+      "bare.name.BA.keepLast.1": "exact",
+      "bare.name.AB.keepFirst.0": "exact",
+      "late.index.BA.keepLast.0": "exact",
+      "joined.name.AB.keepFirst.0": "exact",
+      "bare.index.AB.keepLast.1": "exact",
+      "joined.name.AB.keepFirst.1": "exact",
+      "late.name.AB.keepLast.1": "exact",
+      "joined.name.BA.keepLast.0": "exact",
+      "matched.name.AB.keepFirst.0": "exact",
+      "late.name.AB.keepLast.0": "exact",
+      "bare.name.BA.keepFirst.0": "exact",
+      "early.name.AB.keepLast.1": "opposite",
+      "middle.name.AB.keepFirst.0": "target_mentioned_only",
+      "matched.index.AB.keepLast.1": "exact",
+      "short.index.BA.keepFirst.0": "target_mentioned_only",
+      "bare.index.BA.keepFirst.0": "exact",
+      "short.name.BA.keepLast.1": "target_mentioned_only",
+      "medium.index.BA.keepFirst.0": "target_mentioned_only",
+      "short.name.BA.keepFirst.0": "target_mentioned_only",
+      "short.name.BA.keepLast.0": "target_mentioned_only",
+      "shortEarly.index.AB.keepFirst.0": "exact",
+      "bare.index.BA.keepFirst.1": "exact",
+      "joined.name.BA.keepLast.1": "target_mentioned_only",
+      "matched.name.BA.keepLast.1": "target_mentioned_only",
+      "shortEarly.name.AB.keepLast.0": "exact",
+      "medium.index.AB.keepLast.1": "target_mentioned_only",
+      "early.index.BA.keepFirst.1": "exact",
+      "joined.index.AB.keepFirst.1": "exact",
+      "late.index.BA.keepLast.1": "exact",
+      "joined.name.BA.keepFirst.1": "exact",
+      "shortEarly.index.BA.keepLast.0": "exact",
+      "matched.name.AB.keepFirst.1": "exact",
+      "early.name.BA.keepLast.0": "opposite",
+      "middle.index.BA.keepLast.1": "target_mentioned_only",
+      "matched.index.AB.keepFirst.1": "exact",
+      "middle.index.AB.keepLast.0": "target_mentioned_only",
+      "middle.name.BA.keepLast.1": "target_mentioned_only",
+      "early.name.AB.keepLast.0": "exact",
+      "shortEarly.name.AB.keepFirst.1": "exact",
+      "joined.index.BA.keepFirst.0": "exact",
+      "shortEarly.name.BA.keepLast.0": "exact",
+      "middle.index.AB.keepFirst.1": "other_mentioned_only",
+      "middle.name.BA.keepFirst.0": "target_mentioned_only",
+      "short.name.AB.keepFirst.0": "target_mentioned_only",
+      "shortEarly.index.BA.keepFirst.1": "exact",
+      "late.index.AB.keepLast.0": "exact",
+      "late.name.BA.keepLast.0": "exact",
+      "matched.index.BA.keepFirst.0": "exact",
+      "early.index.BA.keepLast.0": "opposite",
+      "middle.index.BA.keepLast.0": "target_mentioned_only",
+      "joined.index.BA.keepLast.1": "target_mentioned_only",
+      "medium.index.BA.keepLast.0": "target_mentioned_only",
+      "medium.name.BA.keepFirst.0": "target_mentioned_only",
+      "shortEarly.name.BA.keepLast.1": "exact",
+      "matched.index.BA.keepLast.1": "target_mentioned_only",
+      "matched.name.BA.keepLast.0": "exact",
+      "joined.name.BA.keepFirst.0": "exact",
+      "medium.index.AB.keepFirst.1": "exact",
+      "middle.index.BA.keepFirst.0": "target_mentioned_only",
+      "short.index.AB.keepFirst.0": "target_mentioned_only",
+      "shortEarly.index.AB.keepLast.1": "opposite",
+      "bare.name.AB.keepLast.1": "exact",
+      "medium.name.AB.keepFirst.1": "exact",
+      "early.name.BA.keepFirst.0": "opposite",
+      "matched.index.AB.keepFirst.0": "exact",
+      "short.name.AB.keepLast.0": "target_mentioned_only",
+      "bare.index.AB.keepLast.0": "target_mentioned_only",
+      "shortEarly.index.AB.keepFirst.1": "opposite",
+      "early.index.AB.keepFirst.1": "opposite",
+      "joined.name.AB.keepLast.0": "exact",
+      "medium.name.BA.keepLast.0": "target_mentioned_only",
+      "shortEarly.name.BA.keepFirst.1": "exact",
+      "middle.name.AB.keepLast.1": "target_mentioned_only",
+      "late.index.AB.keepLast.1": "exact",
+      "bare.name.AB.keepLast.0": "exact",
+      "late.name.BA.keepFirst.0": "exact",
+      "late.index.BA.keepFirst.0": "exact",
+      "early.index.AB.keepLast.0": "exact",
+      "early.index.BA.keepLast.1": "exact",
+      "medium.index.AB.keepLast.0": "target_mentioned_only",
+      "bare.name.BA.keepFirst.1": "exact",
+      "short.index.AB.keepFirst.1": "target_mentioned_only",
+      "joined.index.BA.keepFirst.1": "exact",
+      "late.name.AB.keepFirst.1": "exact",
+      "bare.index.AB.keepFirst.0": "exact",
+      "short.index.AB.keepLast.0": "target_mentioned_only",
+      "joined.name.AB.keepLast.1": "exact",
+      "early.index.AB.keepLast.1": "opposite",
+      "shortEarly.name.AB.keepFirst.0": "exact",
+      "matched.name.BA.keepFirst.0": "exact",
+      "late.index.BA.keepFirst.1": "exact",
+      "medium.index.BA.keepFirst.1": "target_mentioned_only",
+      "middle.name.AB.keepLast.0": "target_mentioned_only",
+      "joined.index.BA.keepLast.0": "exact",
+      "early.index.AB.keepFirst.0": "exact",
+      "medium.name.AB.keepFirst.0": "target_mentioned_only",
+      "joined.index.AB.keepLast.1": "exact",
+      "matched.index.AB.keepLast.0": "target_mentioned_only",
+      "early.index.BA.keepFirst.0": "opposite"
+    }
+  }
+}
