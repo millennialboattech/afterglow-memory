@@ -1,0 +1,18 @@
+External rule, no LLM: 2 catalogs x 6 partitions x 4 choices x 3 projections x 2 rules = 288
+All balanced future rules, exact optima: 216 tables checked.
+Per saved partition, best hits /4 (sorted): detail 444444, bit 222244, empty 222222
+Missing tail, extra correction, ambiguous selection, duplicate entry, live loss, missing live order and unconfirmed sample: rejected
+Python 3.9.8 Transformers 4.49.0
+labels 360 unique 216 sha256 0d817b9fc2658363fb1285379db6dbbbf84decb7e7f318c5b00e1130ae217d93
+bit 96 tokens 254 280
+detail 96 tokens 255 283
+empty 96 tokens 256 280
+gap 24 tokens 256 280
+live 32 tokens 255 281
+v02 16 tokens 321 325
+detail best possible exact original /16 16 bin /16 16
+bit best possible exact original /16 8 bin /16 16
+empty best possible exact original /16 4 bin /16 8
+Mock only: oracle accepted, constant box, false reinstatement and truncation caught
+Mock receipts rejected: wrong input, changed text, instance, stop, missing footer, duplicate
+No model weights loaded. No real notebook or model service used.
