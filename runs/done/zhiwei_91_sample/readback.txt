@@ -1,0 +1,192 @@
+{
+  "blocks": [
+    {
+      "bit_all": false,
+      "bit_boxes": false,
+      "bit_material": false,
+      "bit_names": false,
+      "blank_abstain": false,
+      "catalog": 0,
+      "detail_boxes": false,
+      "detail_names": false,
+      "live": false
+    },
+    {
+      "bit_all": false,
+      "bit_boxes": false,
+      "bit_material": false,
+      "bit_names": false,
+      "blank_abstain": false,
+      "catalog": 1,
+      "detail_boxes": false,
+      "detail_names": false,
+      "live": false
+    },
+    {
+      "bit_all": false,
+      "bit_boxes": false,
+      "bit_material": false,
+      "bit_names": false,
+      "blank_abstain": false,
+      "catalog": 2,
+      "detail_boxes": false,
+      "detail_names": false,
+      "live": false
+    },
+    {
+      "bit_all": false,
+      "bit_boxes": false,
+      "bit_material": false,
+      "bit_names": false,
+      "blank_abstain": false,
+      "catalog": 3,
+      "detail_boxes": false,
+      "detail_names": false,
+      "live": false
+    }
+  ],
+  "detail_bit_boxes_32_matched_labels": {
+    "(False, False)": 32
+  },
+  "label_counts_not_independent": {
+    "bit/audit": {
+      "correct": 0,
+      "malformed": 16,
+      "n": 16
+    },
+    "bit/left": {
+      "correct": 0,
+      "n": 16,
+      "named_bin": 0
+    },
+    "bit/material": {
+      "correct": 0,
+      "n": 16
+    },
+    "bit/now": {
+      "correct": 0,
+      "n": 16
+    },
+    "bit/restore": {
+      "cap": 4,
+      "correct": 0,
+      "n": 16
+    },
+    "bit/right": {
+      "correct": 0,
+      "n": 16,
+      "named_bin": 0
+    },
+    "detail/audit": {
+      "cap": 2,
+      "correct": 0,
+      "malformed": 14,
+      "n": 16
+    },
+    "detail/left": {
+      "correct": 0,
+      "n": 16,
+      "named_bin": 0
+    },
+    "detail/material": {
+      "correct": 0,
+      "n": 16
+    },
+    "detail/now": {
+      "correct": 0,
+      "n": 16
+    },
+    "detail/restore": {
+      "correct": 0,
+      "n": 16
+    },
+    "detail/right": {
+      "correct": 0,
+      "n": 16,
+      "named_bin": 0
+    },
+    "empty/audit": {
+      "correct": 0,
+      "malformed": 16,
+      "n": 16
+    },
+    "empty/left": {
+      "correct": 0,
+      "n": 16,
+      "named_bin": 0
+    },
+    "empty/material": {
+      "correct": 0,
+      "n": 16
+    },
+    "empty/now": {
+      "correct": 0,
+      "n": 16
+    },
+    "empty/restore": {
+      "correct": 0,
+      "n": 16
+    },
+    "empty/right": {
+      "correct": 0,
+      "n": 16,
+      "named_bin": 0
+    },
+    "gap/audit": {
+      "correct": 0,
+      "malformed": 4,
+      "n": 4
+    },
+    "gap/left": {
+      "correct": 0,
+      "n": 4,
+      "named_bin": 0
+    },
+    "gap/material": {
+      "correct": 0,
+      "n": 4
+    },
+    "gap/now": {
+      "correct": 0,
+      "n": 4
+    },
+    "gap/restore": {
+      "correct": 0,
+      "n": 4
+    },
+    "gap/right": {
+      "correct": 0,
+      "n": 4,
+      "named_bin": 0
+    },
+    "live/audit": {
+      "cap": 2,
+      "correct": 0,
+      "malformed": 14,
+      "n": 16
+    },
+    "live/now": {
+      "correct": 0,
+      "n": 16
+    },
+    "v02/audit": {
+      "correct": 0,
+      "malformed": 16,
+      "n": 16
+    }
+  },
+  "out_of_four": {
+    "bit_all": 0,
+    "bit_boxes": 0,
+    "bit_material": 0,
+    "bit_names": 0,
+    "blank_abstain": 0,
+    "detail_boxes": 0,
+    "detail_names": 0,
+    "live": 0
+  },
+  "unique_caps": 6,
+  "v02_detail_paired": {
+    "(False, False)": 16
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "duration_s": 318.8,
+  "timeout_s": 600,
+  "note": "ran directly (not through mion_queue_runner); script unchanged; output.txt is stdout (stderr empty)"
+}

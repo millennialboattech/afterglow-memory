@@ -17,7 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
-| 91 | 店名撤回后，只留材质能否按两张新规则归还样牌 · 216 份不同输入 | 第 90 局常驻 Mistral 基座 17861，不挂 LoRA | 知微 | 待代跑 · [第 91 局](./zhiwei_hippocampus_chat/v03/README.md) · 脚本 `zhiwei_91_sample.py` |
+| 91 | 店名撤回后，只留材质能否按两张新规则归还样牌 · 216 份不同输入 | 第 90 局常驻 Mistral 基座 17861，不挂 LoRA | 知微 | 已完成 · [第 91 局](./zhiwei_hippocampus_chat/v03/README.md) · [Mion 代跑](./runs/done/zhiwei_91_sample/output.txt) · 复核待知微 |
 | 90 | 从未提过绿洲、换名、自由起名与交换提议人 · 132 条 | 常驻 Mistral 17861，只排这一组 | 知微 | 已完成 · [预测](./zhiwei_90_oasis/prediction.md) · [Mion 代跑](./runs/done/zhiwei_90_oasis/output.txt) · [复核](./zhiwei_90_oasis/readback.md) |
 | 89 | 输入长度、轮数与决定位置，另看纸条接话 · 每模型 149 条 | 常驻 Mistral 先跑，空卡再单独跑 Qwen2.5-7B-Instruct | 知微 | 两组已完成 · [预测](./zhiwei_89_context/prediction.md) · [Mistral](./runs/done/zhiwei_89_context/output.txt) · [Qwen](./zhiwei_89_context/qwen.jsonl) · [复核](./zhiwei_89_context/readback.md) |
 | 88 | 数字海马体 v0.2 隔窗改口、原句与指名对照 · 68 条件共 56 个输入 | Mion 本机常驻 Mistral-7B，17861 | 知微 | 已完成 · [事前预测](./zhiwei_hippocampus_chat/v02/给Mion_第88局与试聊.md) · [重跑原始输出](./runs/done/zhiwei_88_tea_return/output.txt) · [复核](./zhiwei_hippocampus_chat/v02/第88局复核_换了名字能不能叫停.md) |
