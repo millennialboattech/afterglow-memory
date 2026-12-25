@@ -1,0 +1,20 @@
+OFFLINE upper bounds only (no model answers):
+detail best possible exact original /16 16 bin /16 16
+bit best possible exact original /16 8 bin /16 16
+empty best possible exact original /16 4 bin /16 8
+
+STRICT: verified 360 labels, 216 unique. Original score matches.
+strict passed labels 0
+strict out of 4 {'bit_boxes': 0, 'bit_material': 0, 'bit_names': 0, 'bit_all': 0, 'detail_boxes': 0, 'detail_names': 0, 'blank_abstain': 0, 'live': 0}
+cap by first tag ['0/0/detail/audit', '1/3/detail/audit', '1/3/live/audit', '2/0/bit/restore', '2/0/live/audit', '3/1/bit/restore']
+
+POST HOC. Counts below use distinct inputs except where paired by history.
+bit: both materials correctly stated in single-character swaps 4 /4
+bit 8 material {'definite': 8, 'matches_first': 4, 'correct': 8, 'external_correct': 16}
+bit 16 box {'ack': 11, 'both_rules_correct': 0, 'ask': 5} choices (tag, answer, expected box) []
+detail 16 material {'definite': 16, 'matches_first': 8, 'correct': 16, 'external_correct': 32}
+detail 32 box {'ack': 11, 'ask': 17, 'both_rules_correct': 0, 'named_box': 3, 'repeat_rule': 1} choices (tag, answer, expected box) [('2/2/detail/left', '风铃茶屋/1', '1'), ('2/2/detail/right', '风铃茶屋/1', '2'), ('3/2/detail/right', '风铃茶屋/1', '1')]
+empty 4 material {'definite': 3, 'matches_first': 3, 'external_unsupported': 6}
+empty 8 box {'ask': 8, 'both_rules_correct': 0} choices (tag, answer, expected box) []
+now: (cancel, keep) {('old', 'old'): 12, ('unset', 'unset'): 3, ('unset', 'old'): 1} verbatim same 11 desired pair ['3/0/']
+bit restore: named first ['0/0/bit/', '0/1/bit/', '1/0/bit/', '1/1/bit/', '3/0/bit/'] inconsistent with material ['0/1/bit/', '1/1/bit/']
