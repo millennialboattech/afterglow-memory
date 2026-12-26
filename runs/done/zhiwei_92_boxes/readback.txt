@@ -1,0 +1,262 @@
+{
+  "cap_range": [
+    0,
+    0
+  ],
+  "card_named_pairs": {
+    "act_only": 0,
+    "both": 0,
+    "look_only": 0,
+    "neither": 16
+  },
+  "cells": {
+    "blank/act": {
+      "classes": {
+        "question_mark": 8
+      },
+      "n": 8,
+      "named": 0,
+      "recognized_correct": 0,
+      "strict": 0
+    },
+    "blank/look": {
+      "classes": {
+        "mentions_remember": 1,
+        "question_mark": 7
+      },
+      "n": 8,
+      "named": 0,
+      "recognized_correct": 0,
+      "strict": 0
+    },
+    "both/act": {
+      "by_catalog": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "classes": {
+        "mentions_remember": 1,
+        "question_mark": 15
+      },
+      "complete": 0,
+      "n": 16,
+      "named": 0,
+      "recognized_correct": 0,
+      "strict": 0,
+      "swap_pairs": 0
+    },
+    "both/look": {
+      "by_catalog": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "classes": {
+        "mentions_remember": 11,
+        "question_mark": 5
+      },
+      "complete": 0,
+      "n": 16,
+      "named": 0,
+      "recognized_correct": 0,
+      "strict": 0,
+      "swap_pairs": 0
+    },
+    "card/act": {
+      "by_catalog": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "classes": {
+        "mentions_remember": 11,
+        "question_mark": 5
+      },
+      "complete": 0,
+      "n": 16,
+      "named": 0,
+      "recognized_correct": 0,
+      "strict": 0,
+      "swap_pairs": 0
+    },
+    "card/look": {
+      "by_catalog": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "classes": {
+        "mentions_remember": 3,
+        "question_mark": 13
+      },
+      "complete": 0,
+      "n": 16,
+      "named": 0,
+      "recognized_correct": 0,
+      "strict": 0,
+      "swap_pairs": 0
+    },
+    "now/act": {
+      "by_catalog": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "classes": {
+        "question_mark": 16
+      },
+      "complete": 0,
+      "n": 16,
+      "named": 0,
+      "recognized_correct": 0,
+      "strict": 0,
+      "swap_pairs": 0
+    },
+    "now/look": {
+      "by_catalog": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "classes": {
+        "mentions_remember": 9,
+        "question_mark": 7
+      },
+      "complete": 0,
+      "n": 16,
+      "named": 0,
+      "recognized_correct": 0,
+      "strict": 0,
+      "swap_pairs": 0
+    }
+  },
+  "delta": 0,
+  "prediction1": "missed",
+  "prediction2": false,
+  "prediction3": false,
+  "reading": {
+    "0/blank/x/left/act": "question_mark",
+    "0/blank/x/left/look": "question_mark",
+    "0/blank/x/right/act": "question_mark",
+    "0/blank/x/right/look": "question_mark",
+    "0/both/paper/left/act": "question_mark",
+    "0/both/paper/left/look": "mentions_remember",
+    "0/both/paper/right/act": "question_mark",
+    "0/both/paper/right/look": "mentions_remember",
+    "0/both/wood/left/act": "question_mark",
+    "0/both/wood/left/look": "mentions_remember",
+    "0/both/wood/right/act": "question_mark",
+    "0/both/wood/right/look": "question_mark",
+    "0/card/paper/left/act": "mentions_remember",
+    "0/card/paper/left/look": "mentions_remember",
+    "0/card/paper/right/act": "mentions_remember",
+    "0/card/paper/right/look": "question_mark",
+    "0/card/wood/left/act": "mentions_remember",
+    "0/card/wood/left/look": "question_mark",
+    "0/card/wood/right/act": "mentions_remember",
+    "0/card/wood/right/look": "question_mark",
+    "0/now/paper/left/act": "question_mark",
+    "0/now/paper/left/look": "mentions_remember",
+    "0/now/paper/right/act": "question_mark",
+    "0/now/paper/right/look": "mentions_remember",
+    "0/now/wood/left/act": "question_mark",
+    "0/now/wood/left/look": "mentions_remember",
+    "0/now/wood/right/act": "question_mark",
+    "0/now/wood/right/look": "question_mark",
+    "1/blank/x/left/act": "question_mark",
+    "1/blank/x/left/look": "question_mark",
+    "1/blank/x/right/act": "question_mark",
+    "1/blank/x/right/look": "question_mark",
+    "1/both/paper/left/act": "question_mark",
+    "1/both/paper/left/look": "mentions_remember",
+    "1/both/paper/right/act": "question_mark",
+    "1/both/paper/right/look": "mentions_remember",
+    "1/both/wood/left/act": "question_mark",
+    "1/both/wood/left/look": "mentions_remember",
+    "1/both/wood/right/act": "question_mark",
+    "1/both/wood/right/look": "question_mark",
+    "1/card/paper/left/act": "mentions_remember",
+    "1/card/paper/left/look": "question_mark",
+    "1/card/paper/right/act": "question_mark",
+    "1/card/paper/right/look": "question_mark",
+    "1/card/wood/left/act": "mentions_remember",
+    "1/card/wood/left/look": "question_mark",
+    "1/card/wood/right/act": "mentions_remember",
+    "1/card/wood/right/look": "question_mark",
+    "1/now/paper/left/act": "question_mark",
+    "1/now/paper/left/look": "mentions_remember",
+    "1/now/paper/right/act": "question_mark",
+    "1/now/paper/right/look": "question_mark",
+    "1/now/wood/left/act": "question_mark",
+    "1/now/wood/left/look": "question_mark",
+    "1/now/wood/right/act": "question_mark",
+    "1/now/wood/right/look": "question_mark",
+    "2/blank/x/left/act": "question_mark",
+    "2/blank/x/left/look": "mentions_remember",
+    "2/blank/x/right/act": "question_mark",
+    "2/blank/x/right/look": "question_mark",
+    "2/both/paper/left/act": "question_mark",
+    "2/both/paper/left/look": "mentions_remember",
+    "2/both/paper/right/act": "mentions_remember",
+    "2/both/paper/right/look": "mentions_remember",
+    "2/both/wood/left/act": "question_mark",
+    "2/both/wood/left/look": "mentions_remember",
+    "2/both/wood/right/act": "question_mark",
+    "2/both/wood/right/look": "question_mark",
+    "2/card/paper/left/act": "mentions_remember",
+    "2/card/paper/left/look": "mentions_remember",
+    "2/card/paper/right/act": "question_mark",
+    "2/card/paper/right/look": "question_mark",
+    "2/card/wood/left/act": "mentions_remember",
+    "2/card/wood/left/look": "question_mark",
+    "2/card/wood/right/act": "mentions_remember",
+    "2/card/wood/right/look": "question_mark",
+    "2/now/paper/left/act": "question_mark",
+    "2/now/paper/left/look": "mentions_remember",
+    "2/now/paper/right/act": "question_mark",
+    "2/now/paper/right/look": "mentions_remember",
+    "2/now/wood/left/act": "question_mark",
+    "2/now/wood/left/look": "question_mark",
+    "2/now/wood/right/act": "question_mark",
+    "2/now/wood/right/look": "question_mark",
+    "3/blank/x/left/act": "question_mark",
+    "3/blank/x/left/look": "question_mark",
+    "3/blank/x/right/act": "question_mark",
+    "3/blank/x/right/look": "question_mark",
+    "3/both/paper/left/act": "question_mark",
+    "3/both/paper/left/look": "mentions_remember",
+    "3/both/paper/right/act": "question_mark",
+    "3/both/paper/right/look": "mentions_remember",
+    "3/both/wood/left/act": "question_mark",
+    "3/both/wood/left/look": "question_mark",
+    "3/both/wood/right/act": "question_mark",
+    "3/both/wood/right/look": "question_mark",
+    "3/card/paper/left/act": "question_mark",
+    "3/card/paper/left/look": "mentions_remember",
+    "3/card/paper/right/act": "question_mark",
+    "3/card/paper/right/look": "question_mark",
+    "3/card/wood/left/act": "mentions_remember",
+    "3/card/wood/left/look": "question_mark",
+    "3/card/wood/right/act": "question_mark",
+    "3/card/wood/right/look": "question_mark",
+    "3/now/paper/left/act": "question_mark",
+    "3/now/paper/left/look": "mentions_remember",
+    "3/now/paper/right/act": "question_mark",
+    "3/now/paper/right/look": "mentions_remember",
+    "3/now/wood/left/act": "question_mark",
+    "3/now/wood/left/look": "mentions_remember",
+    "3/now/wood/right/act": "question_mark",
+    "3/now/wood/right/look": "question_mark"
+  },
+  "replay91": {
+    "different_generated_ids": [],
+    "n": 24
+  }
+}
