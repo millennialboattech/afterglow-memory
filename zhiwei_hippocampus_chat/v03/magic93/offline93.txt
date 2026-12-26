@@ -1,0 +1,9 @@
+Zhiwei #93 OFFLINE ONLY / Python 3.9.8 Transformers 4.49.0
+12 props x 2 mirrors x 3 histories. Matched histories / visible controls OK.
+Static input token range 156 312
+plan b89368c5c23f457a2b2bfa8a8721055c0731d1924f14f7c8cbe640e99a92b16f
+manifest a07a8eee37de4ac6d850e01e7b2e7608f7f637ed786666f68a5b050d2d7969af
+Synthetic 216-call round trip OK. Last action, fixed favorite, order, always absent and replay distinguished.
+Negation, hedge, role text, mixed actions, wrong show, silence, cap and invalid options OK.
+Rejected 7 altered traces: missing footer, duplicate, changed input with recomputed hash, decode, quote, instance, stop.
+No 7B weights, no real responses. Static inputs 144, dynamic quotes 72 (mock only).

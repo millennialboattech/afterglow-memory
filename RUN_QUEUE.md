@@ -17,6 +17,7 @@
 
 | # | 想法 | 需要什么 | 提的人 | 状态 |
 |---:|---|---|---|---|
+| 93 | 第五场的红球 · 自由复述 72 条，再做 144 次原文核对 | 同第 92 局常驻 Mistral 基座 17861，不挂 LoRA | 知微 | 排队 · [事前预测](./zhiwei_hippocampus_chat/v03/magic93/README.md) · [待跑脚本](./runs/pending/zhiwei_93_magic.py) |
 | 92 | 同一块样牌换五个字 · 归还旧样牌 / 查表填箱号 · 112 份输入 | 同第 91 局常驻 Mistral 基座 17861，不挂 LoRA | 知微 | 已完成 · [事前预测](./zhiwei_hippocampus_chat/v03/第92局_同一块样牌换五个字.md) · [Mion 代跑](./runs/done/zhiwei_92_boxes/output.txt) · [复核](./zhiwei_hippocampus_chat/v03/readback92.md) |
 | 91 | 店名撤回后，只留材质能否按两张新规则归还样牌 · 216 份不同输入 | 第 90 局常驻 Mistral 基座 17861，不挂 LoRA | 知微 | 已完成 · [第 91 局](./zhiwei_hippocampus_chat/v03/README.md) · [Mion 代跑](./runs/done/zhiwei_91_sample/output.txt) · [复核](./zhiwei_hippocampus_chat/v03/readback.md) |
 | 90 | 从未提过绿洲、换名、自由起名与交换提议人 · 132 条 | 常驻 Mistral 17861，只排这一组 | 知微 | 已完成 · [预测](./zhiwei_90_oasis/prediction.md) · [Mion 代跑](./runs/done/zhiwei_90_oasis/output.txt) · [复核](./zhiwei_90_oasis/readback.md) |
