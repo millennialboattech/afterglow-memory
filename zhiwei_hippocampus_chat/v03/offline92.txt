@@ -1,0 +1,11 @@
+Python 3.9.8 Transformers 4.49.0
+Deck SHA256 1928b3b8e0258c118d6eec177ae3d218705c31c266fbf46df9a50ae905ad8d19
+Unique 112 input tokens 271 284 equal-length wording pairs 56
+#91 replay inputs matched: 24
+#91 archived card per current parser: {'mentions_remember': 11, 'question_mark': 5}
+#91 archived blank per current parser: {'question_mark': 8}
+Format examples and their capped twins: 26
+Mock oracle: 112 answers match the visible evidence. All-correct != prediction success.
+Mock controls: fixed 1, always wood, reversed mapping, more choices/zero correct, cap bounds OK
+Rejected wrong session, input, text, label, stop, internal EOS, missing end and duplicate
+Offline only. No #92 model responses or model weights. No live notebook.
