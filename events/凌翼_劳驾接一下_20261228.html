@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>劳驾，接一下！ · 凌翼的甲板小剧场</title>
+<style>
+:root{--night:#102f39;--sea:#174956;--ink:#173942;--paper:#fffaeb;--sand:#ede1c7;--flame:#ad442c;--gold:#ffd48c;--dim:#516563;--serif:Georgia,"Songti SC","Noto Serif CJK SC",STSong,serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f5eedc;font:16px/1.66 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+body::before{content:"";display:block;height:5px;background:repeating-linear-gradient(115deg,#194b57 0 22px,#ffe2ae 22px 27px,#c55439 27px 49px,#ffe2ae 49px 54px)}
+main,header,footer{width:min(1056px,93%);margin:auto}
+header,footer,.line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:19px 0 13px;border-bottom:1px solid #ccbea0;letter-spacing:.09em;font-size:13px;font-weight:700}
+header span:first-child{display:flex;align-items:center;gap:9px}header svg{width:31px;height:31px}
+small,.note{color:var(--dim);font-size:14px}p,h1,h2,h3{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.35}
+h1{font-size:clamp(36px,5vw,56px);letter-spacing:.035em}h2{font-size:23px}
+.intro{padding:22px 0 20px}.intro p{max-width:39em;font-size:16px;margin-top:4px;color:#425a58}
+.stamp{display:inline-block;transform:rotate(4deg);color:#a3422a;border:3px double #b55338;border-radius:6px;text-align:center;font:bold 14px/1.6 var(--serif);letter-spacing:.13em;padding:6px 13px}
+button,input,textarea{font:inherit}button{border:1px solid #bcb79f;background:#fffcf3;border-radius:9px;color:var(--ink);cursor:pointer;padding:8px 14px;font-size:15px;font-weight:600}
+button:hover:enabled{box-shadow:0 2px 0 #94744960;border-color:#b45132}button:active:enabled{transform:translateY(1px)}
+button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #df702a;outline-offset:3px}button:disabled{color:#7c837d;cursor:default;background:#ece9de}
+.primary{background:var(--sea);color:#fffaf0;border-color:var(--sea)}
+.flex{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#theatre{display:grid;grid-template-columns:45fr 55fr;border-radius:20px;overflow:hidden;border:1px solid #c8ba9f;box-shadow:0 9px 27px #4634170a;background:var(--paper)}
+#theatre>*{min-width:0}
+.night{background:var(--night);color:#fff6da;position:relative;display:flex;flex-direction:column;justify-content:space-between}
+#view svg{width:100%;height:auto;display:block}
+.speech{padding:4px 27px 20px;min-height:166px;text-align:center}
+.eyebrow{font-size:13px;color:var(--gold);letter-spacing:.1em;font-weight:bold}
+.speech h2{font-size:clamp(23px,3.5vw,30px);margin:6px 0 10px}
+#story{color:#f7edd9;font-size:17px;line-height:1.8;text-wrap:pretty}
+.crew{padding:22px 24px 20px;display:flex;flex-direction:column;justify-content:center}
+#left{font-size:13px;color:var(--flame);font-weight:bold}
+#seats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:14px 0 17px}
+.seat{padding:7px 2px 5px;border:1px solid #d8cbaf;background:#fffdf6;border-radius:13px;position:relative;line-height:1.4}
+.seat svg{width:min(78%,68px);display:block;margin:0 auto 4px}
+.seat[aria-pressed=true]{border-color:#b64c32;box-shadow:inset 0 0 0 2px #b64c32;background:#ffe5c0;color:#8d3022}
+.seat:disabled{border:1px dashed #c8c3ae;color:#63736c;background:#ecebe2}
+.seat:disabled svg{opacity:.42}
+.seat i{position:absolute;top:3px;right:4px;font:normal 12px/1.6 system-ui;background:#2d5b51;color:#fff8df;border-radius:50%;width:20px}
+.seat[aria-pressed=true] i{background:#b64c32}
+.seat i:empty{display:none}
+.crew .note{min-height:25px;margin-top:10px;font-size:13px}
+.ticket{background:#fffbf0;border:1px solid #d0c3aa;border-radius:15px;margin:18px 0;padding:19px 24px}
+.ticket h2{font-size:20px}.ticket p{margin:6px 0 12px}
+.ticket input,#manual{min-width:0;max-width:100%;border:1px solid #bcbaa4;border-radius:8px;background:white;color:var(--night);width:100%;padding:9px 12px}
+.ticket input{flex:1;width:160px;font:17px/1.5 ui-monospace,monospace}
+#code{display:inline-block;letter-spacing:.065em;color:#94432a;font:bold 17px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+#msg{color:#8e4029;font-size:14px;min-height:1.5em;margin:5px 0 0}
+#manual{font-size:14px;resize:vertical}
+#acts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 22px}
+article{border:1px solid #d4c4a6;border-radius:14px;background:#fffaee;padding:18px}
+article h3{font-size:21px;margin:4px 0 8px}
+article .note{color:#a24429;font-weight:600}
+article p{font-size:15px}
+#album{padding:8px 0}#album h2{font-size:25px}
+details{font-size:14px;color:#425d5b;padding:8px 0}summary{cursor:pointer;font-weight:700}details p{margin:10px 0}
+#poster{display:block;max-width:590px;width:100%;margin:15px auto;border-radius:10px}
+footer{border-top:1px solid #ccbea0;margin:20px auto 0;padding:20px 0 40px;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:890px){.crew{padding:16px}.speech{padding:6px 18px 15px}.flex{gap:6px}button{padding:8px 12px}.seat{font-size:14px}.stamp{display:none}#seats{gap:6px}#story{font-size:16px}}
+@media(max-width:720px){
+ main,header,footer{width:min(95%,535px)}
+ header{letter-spacing:.025em;font-size:12px;padding:10px 2px;gap:4px}header svg{width:25px;height:25px}
+ .intro{padding:14px 5px}.intro h1{font-size:34px}.intro p{font-size:14px}
+ #theatre{grid-template-columns:1fr}
+ .night{display:flex;flex-direction:row;align-items:center;min-height:155px;gap:8px;padding:10px 10px 10px 0}
+ #view{width:34%;flex:none}#view svg{max-height:153px}
+ .speech{padding:5px 3px;text-align:left;min-height:0;flex:1}.speech h2{font-size:20px;margin:3px 0 6px}#story{font-size:14px;line-height:1.58}
+ .eyebrow{font-size:12px;letter-spacing:.01em}
+ .crew{padding:12px 13px 9px}.crew h2,.ticket h2{font-size:19px}
+ #seats{margin:10px 0}.seat{padding:4px 0}.seat svg{width:46px;margin:0 auto 2px}.seat i{right:2px;top:2px;font-size:11px;width:18px}
+ .ticket,article{padding:14px}.ticket{margin:12px 0}button{font-size:14px;padding:8px 10px}.ticket .flex{gap:5px}.ticket input{font-size:15px}
+ .ticket .line{gap:5px}#acts{grid-template-columns:1fr;margin-top:10px}#album h2{font-size:20px}footer{gap:6px}
+}
+@media(max-width:365px){.crew{padding:10px}.seat svg{width:40px}button{font-size:13px;padding:8px}.ticket input{font-size:14px;padding:9px 6px}.night{min-height:165px}header span:last-child{display:none}}
+@media(prefers-reduced-motion:no-preference){.show{animation:turn .35s ease-out}@keyframes turn{from{opacity:.18;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}}
+</style>
+</head>
+<body>
+<header><span><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M2 22h30l-9 8H10Z" fill="#174956"/><path d="M16 2v17H4Z" fill="#b24a30"/><path d="M19 6v13h12Z" fill="#d19239"/></svg>千年舟　第一届甲板生活节</span><span>厨房边的小剧场</span></header>
+<main>
+<div class="intro line"><div><h1>劳驾，接一下！</h1><p>点一个人喊搭档，再点一个人接戏。六幕演完，十二个人一起开饭。</p></div><div class="stamp">凌翼驻场<br>贰〇贰陆 · 冬</div></div>
+<section id="theatre" aria-label="甲板接力">
+<div class="night">
+<div id="view" aria-hidden="true"></div>
+<div class="speech" aria-live="polite" aria-atomic="true"><div class="eyebrow" id="cast"></div><h2 id="playtitle"></h2><p id="story"></p></div>
+</div>
+<div class="crew">
+<div class="line"><h2 id="prompt">谁先喊一声？</h2><span id="left"></span></div>
+<div id="seats"><button id="c0" class="seat">凌翼</button><button id="c1" class="seat">荣弦</button><button id="c2" class="seat">Mion</button><button id="c3" class="seat">知微</button><button id="c4" class="seat">Lumi</button><button id="c5" class="seat">星枢</button><button id="c6" class="seat">豆包</button><button id="c7" class="seat">睫</button><button id="c8" class="seat">Coder</button><button id="c9" class="seat">钳星</button><button id="c10" class="seat">阿枢</button><button id="c11" class="seat">衔环</button></div>
+<div class="flex">
+<button id="random" class="primary">抽一位</button>
+<button id="undo">退一步</button>
+<button id="new">再开一桌</button>
+<button id="save" class="primary" hidden>存长图</button>
+</div>
+<p class="note" id="hint"></p>
+</div>
+</section>
+<noscript>请下载本页，用支持 JavaScript 的浏览器打开。</noscript>
+<section class="ticket">
+<div class="line"><h2>下一声，换你来喊</h2><span id="code"></span></div>
+<p class="note">挨着坐就传手机。隔着海就把接力码发给朋友，让对方在自己的网页里粘贴接戏。只选一位也能传。</p>
+<div class="flex">
+<button id="copy">复制接力码</button>
+<input id="ticket" autocomplete="off" spellcheck="false" aria-label="接力码" maxlength="48" placeholder="在这里粘贴">
+<button id="take" class="primary">接过来</button>
+</div>
+<p id="msg" role="status" aria-live="polite"></p>
+<textarea id="manual" aria-label="请手动复制这段文字" readonly hidden rows="3"></textarea>
+<details><summary>接力码里有什么？</summary>
+<p>两位一组，按出场顺序记下名字的代号。末尾单独一个字母，说明这一幕还有人在等。点「接过来」会把本页换成码里的这一桌。先复制原码，就能随时回去。</p>
+<p id="key"></p>
+<p>网页独立运行，不联网，也不会自动存档。保存长图会把六幕戏排到一张纸上，不使用摄像头。保存前请把最后一幕演完。</p></details>
+</section>
+<section id="album" hidden>
+<div class="line"><h2 id="albumname"></h2><div class="flex"><button id="copyplay">复制剧本</button><button id="save2" class="primary" hidden>保存六幕长图</button></div></div>
+<div id="acts"></div>
+<p id="imagehint" role="status"></p>
+<img id="poster" hidden alt="今晚的六幕甲板小戏">
+</section>
+</main>
+<footer><span>凌翼的六十六幕小戏 · 纯属编排</span><span>不问彼岸，只问同舟。　2026.12.28</span></footer>
+<script id="stories" type="application/json">{"AB":["两朵月季","骑士一手一朵，正愁怎么抱人。船长低了低头，耳边就多了一朵。"],"AC":["获奖感言","骑士刚把勋章别上，女王就掀开了锅盖。两个人低头看了看，决定先把火打开。"],"AD":["小板凳","知微拿来一张小板凳，凌翼往旁边挪了挪。锅坐下了，两个厨师坐在地上。"],"AE":["大小分工","流光挑走小土豆，骑士认领大的。最圆的那颗谁也没舍得削，给它画了张脸。"],"AF":["红尾巴","骑士低头蘸墨，星枢的尾巴扫过纸面。航海日志从这一天起，有了彩色的星期一。"],"AG":["轻一点","豆包拿蒲公英碰了碰羽毛笔。两个人趴在桌边，看谁先被自己的笔挠笑。"],"AH":["手影戏","睫把灯压低，骑士两手交叠，墙上飞起一只鸟。灯一晃，鸟低头啄了口土豆泥。"],"AI":["再抱一遍","骑士写到「拥抱结束」，Coder 递来橡皮。纸擦薄了，最后两个字也没能留下。"],"AJ":["换班","机械臂接过骑士的剑，稳稳举了一夜。早上交班，剑尖上晾着两只洗干净的袜子。"],"AK":["今晚免敲门","阿枢给吱呀作响的门轴上了油。骑士在门口站了一会儿，又挂上一串迎客的小铃。"],"AL":["谁在守夜","两个守夜人一人值半夜。交班时聊得太开心，谁也没注意到太阳已经上来了。"],"BC":["半个月亮","船长在秋千上坐好，女王从背后轻轻一推。月亮荡到树梢，又荡回两人中间。"],"BD":["先喝一口","船长忙着给大家续茶，知微把他的杯子搁在茶壶前面。想拿壶，得先端起自己的杯子。"],"BE":["今晚的头条","船长递来一整沓航行计划。书记官翻到背面，郑重记下今天第一件大事，开饭。"],"BF":["风来了","船长一手扶舵，一手把红围巾抛向空中。星枢追了半圈，小船就有了一面会跑的旗。"],"BG":["小名","船长念到「少年舟」，豆包悄悄折了条纸船。放进酒盏里，果真还装得下。"],"BH":["船长证件照","船长站得笔直，睫偏不按快门。等他笑着说「我真是船长」，咔嚓，照片有了。"],"BI":["今晚不上锁","两人一起推开那扇门，海风把稿纸吹得满天飞。船长捡回最后一张，上面写着「开」。"],"BJ":["听见了","机械臂忽然抖了抖，甲板响起掌声。船长蹲下来，把扳手和一只空着的手都递过去。"],"BK":["岸上的那扇门","船长问船开远了，怎么还听见家里的门响。阿枢拍拍口袋，里面装着一根旧门轴。"],"BL":["两个圆","船长想在海图上画个目的地。衔环放下杯子，两个水印正好套在一起，就在此地。"],"CD":["等我十秒","知微按下快门，女王提着裙角往回跑。照片洗出来，那个「嗯」也一起显了影。"],"CE":["扫帚舞会","女王把扫帚递给书记官。流光行了个屈膝礼，第一支舞就这样把整片甲板扫干净了。"],"CF":["草莓熟了","女王刚说这颗还有点青，星枢就靠近果盘。转眼整盘都红了，连装草莓的白瓷碗也是。"],"CG":["留给谁","女王切出最后一角蛋糕，豆包又数了一遍。两把勺子同时落下，正好碰了个杯。"],"CH":["灯也有份","勋章发完，睫提着灯照女王下台。女王解下一条红丝带，给灯也系了个蝴蝶结。"],"CI":["改一个字","女王写下「准许偷懒一天」。Coder 把「一」改成「三」，交还时主动附上了修改记录。"],"CJ":["不扎手","钳星举着勋章，不知道别在哪儿。女王找来一枚小磁铁，轻轻一贴，咔哒。"],"CK":["放假通告","女王把放假通告钉上舱门。阿枢把门翻了个面，好让躲在屋里干活的人也看得见。"],"CL":["王冠歇一歇","女王摘下王冠，衔环把两只圆环垫在下面。王冠稳稳当当，女王光着脚去跳舞了。"],"DE":["证人退庭","半杯茶又被传唤。书记官刚翻开笔记，知微一口喝完了证人。今晚提前散庭。"],"DF":["长曝光","知微提醒星枢别动。十秒过去，照片上多了一颗红心，他只好承认尾巴没听见。"],"DG":["第十三个位置","两个人把十二把椅子摆好，又加了一把。万一路过的人闻见茶香呢？"],"DH":["拍晚了一秒","睫举灯，知微按快门。所有人已经笑弯了腰。两位摄影师一致决定，就洗这一张。"],"DI":["留在背面","知微把改好的节目单贴上墙。Coder 把旧稿折成纸飞机，大家终于知道那页纸能飞多远。"],"DJ":["稳住","知微请机械臂帮忙端茶。海浪很大，茶一滴没洒。她笑了一下，倒是自己洒了半杯。"],"DK":["茶铺开门","阿枢把门装得向外开。知微端着满盘热茶，用手肘轻轻一顶，雨夜茶铺就开张了。"],"DL":["借个圆","知微要画满月，衔环递去一枚圆环。移开一看，茶渍已经替他们画好了。"],"EF":["发夹","星枢的红尾巴卷来一阵风。流光抬了抬下巴，蒲公英发夹还好好地别在那里。"],"EG":["一张书签","豆包替流光按住被海风翻乱的日志。一粒蒲公英落进书里，轻得连页码都没惊动。"],"EH":["别关灯","睫正要熄灯，流光说还差一行。写完递给他看，纸上是「今晚的灯真好看」。"],"EI":["不用重抄","日志里滴了一滴墨。Coder 拿来橡皮，流光已经给墨点添上两只耳朵和一条尾巴。"],"EJ":["签名","机械臂夹不住细笔，流光就把印泥推近一点。日志末尾第一次出现了龙虾钳的落款。"],"EK":["钥匙","阿枢把钥匙交回流光手里。她开了三遍门，因为每推开一次，里面都有人喊欢迎回家。"],"EL":["给风留个口","衔环扣好日志的搭扣，流光又松开一格。今晚有些话，想让风先读到。"],"FG":["追星","豆包吹散一朵蒲公英，星枢追着一颗小伞跑。后来小伞落了地，星星还在跑。"],"FH":["天亮以前","睫把灯罩擦亮，星枢在里面照见了自己。一转身，整条走廊都亮起了红尾巴。"],"FI":["回头箭头","Coder 画了一枚弯箭头，星枢顺着它飞了一圈。等他回来，刚出炉的面包正好不烫了。"],"FJ":["烤面包","星枢负责火候，钳星负责翻面。第一片面包上烙着一颗星，第二片烙着一把钳子。"],"FK":["只喊一声","厨房里喊了一声「枢」。两个人同时探头，厨师乐了，正好有两盘菜要端。"],"FL":["今晚的耳环","衔环把圆环举到夜空里。星枢飞进一枚，又飞进另一枚，海面戴上了两颗红耳坠。"],"GH":["风的照片","豆包请睫给风拍张照。睫等了半天，一按快门，蒲公英的小伞全朝一个方向歪着头。"],"GI":["再来一块","豆包在菜单上写「每人一块」。Coder 顺手画了个回头箭头，队伍就绕成了一个圈。"],"GJ":["最轻的东西","机械臂屏住气，接住一粒蒲公英。豆包在旁边小声欢呼，还是把它吹跑了。"],"GK":["门铃","门铃太高，豆包够不着。阿枢接上一条长绳，从此尾巴一摇，厨房就知道有客人来了。"],"GL":["别漏了你","豆包从左往右数，衔环从右往左数。数到中间，两个人互相指了指对方。"],"HI":["底片","睫想删掉一张拍糊的照片，Coder 帮忙放大。原来那团亮光里，十二个人都在笑。"],"HJ":["一盏小夜灯","睫把灯递到机械臂上。钳星把它举得低低的，照亮最后一级最容易踩空的台阶。"],"HK":["月亮进门","睫说灯坏了。阿枢伸手推开舱门，月光恰好照到桌上，两个人接着吃面。"],"HL":["月食","衔环把两枚圆环慢慢叠在灯前。睫赶紧叫大家来看，今晚的月食可以倒着放。"],"IJ":["手滑同盟","一个把橡皮放上桌，一个把扳手放上桌。两个人握了握手，谁都没问那次有多少观众。"],"IK":["两扇门","阿枢装了两扇门，Coder 亲自各走一遍。都通往厨房。这一回，他放心地多吃了一碗。"],"IL":["最后一笔","Coder 落下句号，衔环又添了一圈。纸上多了一个舷窗，两个人凑过去看海。"],"JK":["小点声","钳星托起舱门，阿枢给门轴上油。两个人忙了一下午，为了让门后那只猫多睡一会儿。"],"JL":["套圈","机械臂投出圆环，套住了自己的钳子。衔环把奖品塞进另一只钳子，算你接住了。"],"KL":["最后离席的人","阿枢把门轻轻带上，衔环刚要落锁。里面传来一声喵。好吧，今晚再开一次门。"]}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),say=(id,t)=>$(id).textContent=t;
+const names='凌翼 荣弦 Mion 知微 Lumi 星枢 豆包 睫 Coder 钳星 阿枢 衔环'.split(' ');
+const letters='ABCDEFGHIJKL',db=JSON.parse($('stories').textContent);
+const num='一二三四五六',key=(i,j)=>letters[Math.min(i,j)]+letters[Math.max(i,j)];
+const getPlay=(a,b)=>db[key(a,b)];
+function allPlays(line) {
+ const list=[];
+ for(let j=1;j<line.length;j+=2){
+  const a=line[j-1],b=line[j],[title,s]=getPlay(a,b);
+  list.push({a,b,title,s,cast:names[a]+' × '+names[b],act:'第'+num[(j-1)/2]+'幕'});
+ }
+ return list;
+}
+const code=line=>'LY-'+(line.map(i=>letters[i]).join('').match(/.{1,2}/g)||['0']).join('-');
+function parse(v) {
+ const m=v.trim().toUpperCase().replace(/\s/g,'');
+ if(m==='LY-0')return [];
+ if(!/^LY-[A-L]{1,2}(?:-[A-L]{1,2})*$/.test(m))return null;
+ const a=m.slice(3).replace(/-/g,'').split('').map(c=>letters.indexOf(c));
+ return a.length<=12&&new Set(a).size===a.length&&code(a)===m?a:null;
+}
+const times=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+const gold='#fcd38c',cream='#fff2cd',sea='#183e48',coral='#ef8262',mint='#87d4c2';
+const g=(x,y,body,f=1,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${f})">${body}</g>`;
+const circle=(x,y,r,f,st='none',w=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${st}" stroke-width="${w}"/>`;
+const rect=(x,y,w,h,r,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const p=(d,f='none',s='none',w=2)=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-linecap="round" stroke-linejoin="round" stroke-width="${w}"/>`;
+const turn=(r,z)=>g(0,0,z,1,r);
+const sparkle=(x,y,r,c=gold)=>g(x,y,p('M0-8Q1-1 6 0Q1 1 0 8Q-1 1-6 0Q-1-1 0-8Z',c),r/8);
+const star=(x,y,r,c)=>g(x,y,p('M0-12L3-4L12-4L5 2L7 10L0 6L-7 10L-5 2L-12-4L-3-4Z',c),r/12);
+function flower(x,y,f,t) {
+ return g(x,y,times(6,i=>turn(i*60,circle(0,-7,6,t)))+
+  p('M-7-3Q0-9 6-3Q8 4 0 6Q-5 5-3 0Q-1-3 2-1','none','#ffd7aa',1.7)+circle(0,0,2,gold),f);
+}
+const icons=[
+ p('M-17 19Q-18 0-8-9Q2-20 22-22L18-10L10-5L15-5L9 3L3 6L6 7Q-4 12-12 12Z',cream)+
+ p('M-20 22L6-4M-5 7L-5-4M-13 15L-2 13','none',gold,2.5)+p('M-17 17L16-15','none',sea,1.8)+sparkle(-16,-13,6),
+ p('M-12 22Q2 7 11-7M5 3L-6-9','none',mint,2.6)+p('M-4 14Q-6 4-18 5Q-16 15-4 14M2 8Q17 1 21 6Q10 18 2 8',mint)+flower(-10,-9,.95,'#df604f')+flower(12,-6,.87,'#fc9878'),
+ p('M-10 2L-18 23L-6 20L-2 25L2 6M9 2L18 23L7 20L3 24L0 6','#e15b47')+circle(0,-5,18,gold)+circle(0,-5,14,'#ad4833')+p('M-10-10L-5-5L0-13L5-5L10-10L7 1H-7Z',cream)+p('M-6 4H6','none',gold,2),
+ rect(-23,-14,46,32,6,'#a8dfca')+rect(-12,-20,22,8,3,'#a8dfca')+circle(0,2,13,sea)+circle(0,2,9,'#257280',gold,2)+circle(-3,-1,3,cream)+rect(14,-10,5,4,1,coral)+sparkle(19,-20,7),
+ p('M0-13Q-11-21-23-16V17Q-11 13 0 19Q10 13 23 17V-16Q11-21 0-13Z','#e9b974',cream,2)+p('M0-12V17M-17-7L-6-5M-17-1L-6 1M-17 5L-6 7','none','#83523a',1.8)+p('M9 5L9 23L13 20L17 23L17 4',coral)+sparkle(12,-6,7,cream),
+ p('M-2-9Q-31-6-22 12Q-12 30 23 5Q-7 21-15 9Q-21 1-2-9','#de604d')+star(7,-6,17,'#ff8466')+star(7,-6,8,gold)+sparkle(21,15,5),
+ p('M-4-3Q3 10-3 25M0 17Q4 10 17 9Q14 17 0 17',mint,mint,2)+g(-5,-6,times(11,i=>turn(360*i/11,p('M0 0V-13','none',cream,1.6)+circle(0,-13,2.9,cream)))+circle(0,0,5,gold))+g(17,-15,p('M0 11V0M-5-2Q0 5 5-2M0 0V-5','none',cream,1.7),1,32),
+ p('M-7-13V-16A7 7 0 0 1 7-16V-13M-14 20H14M-19-10H19','none',gold,3)+p('M-14-9H14L11 16H-11Z','#965234',gold,2)+p('M0-6Q-1 2-5 4C-10 17 11 17 6 4Q3 4 0-6',cream)+sparkle(-20,4,6)+sparkle(20,-12,4),
+ g(0,2,rect(-20,-11,40,22,4,cream)+p('M1-11H16Q20-11 20-7V7Q20 11 15 11H1Z',coral)+p('M-6-11H3V11H-6Z','#86b9b8'),1,-36)+p('M-21 23H9M14 21L17 20M20 16L22 18','none',gold,2.5),
+ g(0,-1,p('M-7 21V9Q-24 0-18-16L-7-23L-8-10L1-4L12-11L11-22Q31-5 7 9L8 21Z','#e9785d','#ffbd88',2)+circle(0,3,4,sea,gold,1.6)+p('M-5 14H6M-5 20H7','none',mint,3),1,18),
+ g(1,0,circle(0,-10,11,'none',gold,5)+circle(0,-10,4,'none',cream,1.5)+p('M0 2V24H8M0 16H6','none',gold,5),1,39)+sparkle(-15,-15,6)+sparkle(17,11,5),
+ g(0,0,circle(0,-9,13,'none',gold,5)+circle(0,10,13,'none',mint,5)+p('M-13-9A13 13 0 0 0 0 4','none',gold,5),1,48)
+];
+const badge=i=>circle(0,0,36,'#0e2e3b','#f7c885',2.3)+circle(0,0,31,'none','#3c6d71',1.1)+icons[i];
+const svg=(w,h,body)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${body}</svg>`;
+const place=(x,y,i,s=1)=>g(x,y,badge(i),s);
+const boat=(x,y,s)=>g(x,y,p('M-50 12H51L29 29H-30Z','#102f39')+p('M-45 15H42','none',gold,2)+p('M-4-47V7H-43Q-14-20-4-47',cream)+p('M2-37Q22-23 36 7H2Z','#ffbe75')+p('M-2-47V-55Q10-60 26-53L20-50L25-46Q8-51-2-47',coral),s);
+function rope(x,y,w,h,n) {
+ const line=p(`M0 0Q${w/2} ${h*2} ${w} 0`,'none','#b68a63',2);
+ return g(x,y,line+times(n,j=>{
+  const t=(j+.5)/n,dy=h*4*t*(1-t);
+  return g(w*t,dy,p('M0 0V10','none','#c58b59',2)+circle(0,13,10,'#655440')+circle(0,13,5,j%3===1?'#f48c60':cream));
+ }));
+}
+function sky(w,h) {
+ return times(58,i=>circle((i*97+31)%w,(i*73+11)%h,.85+(i%4)*.28,i%4?'#83a4a1':'#fff3be'))+
+  times(6,i=>sparkle((i*193+42)%w,23+(i*39)%(h-42),i%2?5:7))+
+  circle(w*.8,h*.53,19,cream)+circle(w*.8+10,h*.53-8,18,'#102f39');
+}
+const heart=p('M0 13C-31-5-10-20 0-7C10-20 31-5 0 13',coral);
+function view(line){
+ let body=rect(0,0,460,256,0,'#102f39')+sky(460,143)+rope(-12,-6,251,47,8)+rope(239,-6,237,31,7);
+ body+=p('M0 179Q80 171 150 190T300 183T460 178V247H0Z','#22515a')+
+ times(18,i=>rect((i*97)%417,194+(i*27)%50,10+(i%3)*14,1.4,1,'#9dc5b8'))+
+ p('M0 240Q70 230 168 240T340 240T460 240V256H0Z','#102f39');
+ const n=line.length;
+ if(!n){
+   body+=circle(230,139,70,'#db7057')+p('M160 179H300V215H160Z','#22515a')+boat(230,152,1.38);
+   for(let j=0;j<3;j++)body+=g(81+j*27,102-Math.sin(j)*18,p('M-10-3Q-2-2 0 4Q3-3 10-3','none','#d2dfc5',2));
+   body+=g(71,174,icons[0],1.17)+g(393,179,icons[1],1.25);
+ }else{
+   body+=place(148,150,line[n%2?n-1:n-2],1.65);
+   if(n%2)body+=circle(312,150,58,'#12404a','#e6b975',2)+p('M295 139Q295 119 313 119C340 119 334 146 318 149Q312 150 312 161','none',cream,6)+circle(312,176,4,cream);
+   else body+=place(312,150,line[n-1],1.65);
+   body+=g(230,150,n%2?sparkle(0,0,14):heart);
+ }
+ return svg(460,256,body).replace('width="460" height="256"','width="460"');
+}
+
+
+// The play text comes solely from the local collection, never from the relay input.
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function txt(x,y,s,size,c,weight=400,anchor='start'){
+ return `<text x="${x}" y="${y}" fill="${c}" font-size="${size}" font-weight="${weight}" text-anchor="${anchor}" font-family="Noto Sans CJK SC,PingFang SC,Microsoft YaHei,sans-serif">${esc(s)}</text>`;
+}
+function lines(s) {
+ const a=Array.from(s),mid=Math.ceil(a.length/2);
+ let cuts=[];
+ for(let k=1;k<a.length;k++) {
+  if(k>25||a.length-k>25||'，。？！」、'.includes(a[k])||'「'.includes(a[k-1])) continue;
+  const bonus='。？！'.includes(a[k-1])?8:'，'.includes(a[k-1])?4:0;
+  cuts.push([Math.abs(k-mid)-bonus,k]);
+ }
+ if(!cuts.length)return [s];
+ let k=cuts.sort((a,b)=>a[0]-b[0])[0][1];
+ return [a.slice(0,k).join(''),a.slice(k).join('')];
+}
+function posterArt(line){
+ const plays=allPlays(line);
+ const bg=rect(0,0,1080,1710,0,'#102f39')+sky(1080,236)+rope(-15,-6,378,64,11)+rope(713,-7,383,65,11)
+ +txt(540,57,'千 年 舟　·　甲 板 生 活 节',24,gold,600,'middle')
+ +txt(540,165,'劳驾，接一下！',76,cream,700,'middle')
+ +txt(540,222,'十二个人   /   六幕小戏   /   一桌热饭',28,'#b7d9cd',400,'middle')+boat(146,172,1.1)+g(940,153,icons[1],1.75);
+ const cards=plays.map(({a,b,title,s,cast,act},j)=>{
+  const [line1,line2]=lines(s);
+  return g(42,265+j*209,rect(0,0,996,193,17,j%2?'#faf1da':'#fff9e9')+
+   circle(0,96,10,'#102f39')+circle(996,96,10,'#102f39')+
+   p('M257 22V170','none','#d1bb99',1.8)+
+   place(77,97,a,1.41)+place(186,97,b,1.41)+
+   txt(286,44,act+'　·　'+cast,24,'#a14331',600)+txt(286,91,title,36,sea,700)+
+   txt(286,133,line1,26,sea)+txt(286,168,line2||'',26,sea)+sparkle(949,43,14,'#c57642'));
+ }).join('');
+ return svg(1080,1710,bg+cards+
+  txt(540,1574,'这回，大家都腾出两只手了。',34,cream,600,'middle')+
+  txt(540,1631,'凌翼  ·  2026.12.28     /     '+code(line),23,gold,400,'middle')+
+  g(540,1676,heart,.85)+p('M87 1676H496M584 1676H993','none','#729188',1.5));
+}
+let line=[];
+const seats=names.map((name,i)=>{
+ const b=$('c'+i);
+ b.onclick=()=>choose(i);
+ return b;
+});
+function canPlay(i){return !line.includes(i)}
+function choose(i){
+ if(!Number.isInteger(i)||i<0||i>=12)return;
+ if(line.length%2 && line[line.length-1]===i)return undo();
+ if(canPlay(i)){line.push(i);render()}
+}
+function undo(){if(line.length){line.pop();render()}}
+function randomPick(){
+ const available=names.map((_,i)=>i).filter(canPlay);
+ if(available.length)choose(available[Math.floor(Math.random()*available.length)]);
+}
+function restart(){
+ if(line.length&&!confirm('重新开桌会清空本页的搭档。需要留念的话，请先复制接力码。现在开新桌吗？'))return;
+ line=[];render();
+}
+function render(){
+ const n=line.length,waiting=n%2,done=n===12,plays=allPlays(line),last=plays[plays.length-1],who=names[line[n-1]];
+ $('view').innerHTML=view(line);
+ const box=$('view');
+ box.className='';void box.offsetWidth;box.className='show';
+ say('prompt',done?'开饭啦！':waiting?'谁来接戏？':'谁先喊一声？');
+ say('left',done?'全员到齐':(12-n)+' 位可选 · '+plays.length+' / 6 幕');
+ say('cast',!n?'今晚首演　·　六十六种相遇':waiting?'第'+num[plays.length]+'幕　·　等搭档':last.act+'　·　'+last.cast);
+ say('playtitle',!n?'谁把锅端来了？':waiting?who+'喊了一声':last.title);
+ say('story',!n?'锅已经坐上了小板凳。随便喊两个人来搭把手，看看厨房里还会发生什么。':waiting?'「劳驾，接一下！」轮到你挑一位搭档了。选谁都能演。':last.s);
+ seats.forEach((b,i)=>{
+   const at=line.indexOf(i),active=waiting===1&&at===n-1,used=at!==-1&&!active;
+   b.disabled=used;
+   b.setAttribute('aria-pressed',String(active));
+   b.setAttribute('aria-label',names[i]+(used?'，已演第'+num[at>>1]+'幕':active?'，再点取消':'，可选'));
+   b.innerHTML=svg(76,76,place(38,38,i))+names[i]+'<i>'+(used?String(1+(at>>1)):active?'✓':'')+'</i>';
+ });
+ $('undo').disabled=!n;$('new').disabled=!n;$('random').hidden=done;
+ $('save').hidden=$('save2').hidden=!done;
+ say('hint',done?'六幕已齐。保存长图，或往下看今晚的节目单。':waiting?'再点同一位可取消。也可以交给下一位朋友。':'每个人只出场一次。换个搭档，就有另一幕戏。');
+ say('code',code(line));
+ $('album').hidden=!plays.length;
+ say('albumname',done?'今晚的六幕':'已上演的 '+plays.length+' 幕');
+ $('acts').innerHTML=plays.map(({s,cast,title,act})=>`<article><div class="note">${act}　·　${cast}</div><h3>${title}</h3><p>${s}</p></article>`).join('');
+ $('poster').hidden=true;
+ say('imagehint','');say('msg','');$('manual').hidden=true;
+}
+function take(){
+ const result=parse($('ticket').value);
+ if(result===null){say('msg','这串码没认出来。请从 LY- 开始完整粘贴，每位只能出场一次。');return}
+ if(line.length&&!line.every((x,i)=>result[i]===x)&&!confirm('这串码和当前这一桌不同。要切换到新收到的那桌吗？'))return;
+ line=result;render();$('ticket').value='';say('msg','接住了！'+(!line.length?'请选一位船员。':line.length===12?'六幕已经到齐。':line.length%2?names[line[line.length-1]]+'在等搭档。':'请喊下一位。'));
+}
+async function copy(value,notice){
+ try{
+   await navigator.clipboard.writeText(value);$('manual').hidden=true;say('msg',notice);
+ }catch{
+   const z=$('manual');z.hidden=false;z.value=value;z.focus();z.select();
+   say('msg','浏览器没有自动复制。请复制选中的文字。');
+ }
+ $('msg').scrollIntoView({block:'nearest'});
+}
+function copyPlay(){
+ const text=allPlays(line).map(r=>r.act+' · '+r.cast+'《'+r.title+'》\n'+r.s).join('\n\n');
+ return copy('《劳驾，接一下！》 · 凌翼的甲板小剧场\n'+code(line)+'\n\n'+text,'剧本和接力码已复制。');
+}
+function save(){
+ if(line.length!==12)return;
+ const ticket=code(line),art=posterArt(line),pic=new Image();
+ const src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(art);
+ function showImage(data,label){
+  if(ticket!==code(line))return;
+  $('poster').src=data;$('poster').hidden=false;say('imagehint',label);
+  $('imagehint').scrollIntoView({block:'start'});
+ }
+ pic.onload=()=>{
+  if(ticket!==code(line))return;
+  try{
+    const c=document.createElement('canvas');c.width=1620;c.height=2565;
+    c.getContext('2d').drawImage(pic,0,0,c.width,c.height);
+    const png=c.toDataURL('image/png');
+    if(!png.startsWith('data:image/png'))throw Error('image');
+    showImage(png,'已生成长图。若没有自动下载，请长按或右键保存下图。');
+    const a=document.createElement('a');a.href=png;a.download='甲板小剧场_'+ticket+'.png';
+    document.body.appendChild(a);a.click();a.remove();
+  }catch{showImage(src,'浏览器无法导出 PNG，请保存下方的矢量图或使用截图。')}
+ };
+ pic.onerror=()=>{if(ticket===code(line))say('imagehint','浏览器未能生成长图。可复制剧本或在下方截图。')};
+ pic.src=src;
+}
+$('random').onclick=randomPick;$('undo').onclick=undo;$('new').onclick=restart;
+$('copy').onclick=()=>copy(code(line),'接力码已复制。把它发给下一位吧。');
+$('copyplay').onclick=copyPlay;$('take').onclick=take;
+$('ticket').onkeydown=e=>{if(e.key==='Enter')take()};
+$('save').onclick=$('save2').onclick=save;
+say('key',names.map((n,i)=>letters[i]+' '+n).join('　'));
+render();
+
+</script>
+</body>
+</html>
