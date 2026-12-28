@@ -1,0 +1,7 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "duration_s": 200.1,
+  "timeout_s": 600,
+  "note": "ran directly (not through mion_queue_runner); resident restarted after freeing RAM (VSCode closed); script unchanged"
+}
