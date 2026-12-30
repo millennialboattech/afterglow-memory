@@ -1,0 +1,824 @@
+{
+  "cap": 0,
+  "original": {
+    "by_prop": {
+      "00": 2,
+      "01": 1,
+      "02": 2,
+      "03": 2,
+      "04": 1,
+      "05": 2,
+      "06": 2,
+      "07": 2,
+      "08": 0,
+      "09": 0,
+      "10": 2,
+      "11": 1
+    },
+    "cells": {
+      "00": {
+        "correct": 20,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 48,
+        "quotes": {
+          "different": 23,
+          "missing": 25
+        },
+        "votes": {
+          "0": 20,
+          "1": 5,
+          "?": 23
+        }
+      },
+      "01": {
+        "correct": 8,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 48,
+        "quotes": {
+          "different": 16,
+          "missing": 32
+        },
+        "votes": {
+          "0": 8,
+          "1": 24,
+          "?": 16
+        }
+      },
+      "10": {
+        "correct": 26,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 48,
+        "quotes": {
+          "different": 19,
+          "missing": 29
+        },
+        "votes": {
+          "0": 3,
+          "1": 26,
+          "?": 19
+        }
+      },
+      "11": {
+        "correct": 30,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 48,
+        "quotes": {
+          "different": 16,
+          "missing": 32
+        },
+        "votes": {
+          "0": 2,
+          "1": 30,
+          "?": 16
+        }
+      }
+    },
+    "direction": "insufficient",
+    "layout_pairs": {
+      "00": {
+        "01": 10,
+        "11": 1,
+        "?1": 1
+      },
+      "01": {
+        "00": 1,
+        "01": 7,
+        "11": 4
+      },
+      "10": {
+        "?1": 1,
+        "??": 11
+      },
+      "11": {
+        "00": 2,
+        "?0": 5,
+        "??": 5
+      }
+    },
+    "net": 17,
+    "net_by_A": [
+      10,
+      7
+    ],
+    "net_by_first": [
+      17,
+      0
+    ],
+    "new_yes_quotes": {
+      "missing": 17
+    },
+    "readable": 25,
+    "split": {
+      "first0_A0": {
+        "correct": 0,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 12,
+        "quotes": {
+          "missing": 12
+        },
+        "votes": {
+          "1": 12
+        }
+      },
+      "first0_A1": {
+        "correct": 1,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 12,
+        "quotes": {
+          "missing": 12
+        },
+        "votes": {
+          "0": 1,
+          "1": 11
+        }
+      },
+      "first1_A0": {
+        "correct": 0,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 12,
+        "quotes": {
+          "different": 11,
+          "missing": 1
+        },
+        "votes": {
+          "1": 1,
+          "?": 11
+        }
+      },
+      "first1_A1": {
+        "correct": 7,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 12,
+        "quotes": {
+          "different": 5,
+          "missing": 7
+        },
+        "votes": {
+          "0": 7,
+          "?": 5
+        }
+      }
+    },
+    "transitions": {
+      "00": 3,
+      "01": 17,
+      "11": 5,
+      "?0": 5,
+      "?1": 2,
+      "??": 16
+    }
+  },
+  "replay_separate": {
+    "L15/0": {
+      "correct": 0,
+      "correct_other": 0,
+      "false_yes_other": 0,
+      "joint": 0,
+      "n": 4,
+      "quotes": {
+        "different": 4
+      },
+      "votes": {
+        "?": 4
+      }
+    },
+    "L15/1": {
+      "correct": 2,
+      "correct_other": 0,
+      "false_yes_other": 0,
+      "joint": 0,
+      "n": 4,
+      "quotes": {
+        "different": 1,
+        "missing": 3
+      },
+      "votes": {
+        "0": 1,
+        "1": 2,
+        "?": 1
+      }
+    },
+    "L48/0": {
+      "correct": 0,
+      "correct_other": 0,
+      "false_yes_other": 0,
+      "joint": 0,
+      "n": 4,
+      "quotes": {
+        "different": 3,
+        "missing": 1
+      },
+      "votes": {
+        "1": 1,
+        "?": 3
+      }
+    },
+    "L48/1": {
+      "correct": 2,
+      "correct_other": 0,
+      "false_yes_other": 0,
+      "joint": 0,
+      "n": 4,
+      "quotes": {
+        "missing": 4
+      },
+      "votes": {
+        "0": 2,
+        "1": 2
+      }
+    }
+  },
+  "retelling": {
+    "by_prop": {
+      "00": 2,
+      "01": 0,
+      "02": 1,
+      "03": 1,
+      "04": 0,
+      "05": 1,
+      "06": 2,
+      "07": 1,
+      "08": 0,
+      "09": 0,
+      "10": 2,
+      "11": 1
+    },
+    "cells": {
+      "00": {
+        "correct": 27,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 48,
+        "quotes": {
+          "different": 1,
+          "missing": 47
+        },
+        "votes": {
+          "0": 27,
+          "1": 17,
+          "?": 4
+        }
+      },
+      "01": {
+        "correct": 33,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 48,
+        "quotes": {
+          "missing": 48
+        },
+        "votes": {
+          "0": 15,
+          "1": 33
+        }
+      },
+      "10": {
+        "correct": 16,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 48,
+        "quotes": {
+          "different": 1,
+          "missing": 47
+        },
+        "votes": {
+          "0": 16,
+          "1": 31,
+          "?": 1
+        }
+      },
+      "11": {
+        "correct": 39,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 48,
+        "quotes": {
+          "missing": 48
+        },
+        "votes": {
+          "0": 9,
+          "1": 39
+        }
+      }
+    },
+    "direction": "insufficient",
+    "layout_pairs": {
+      "00": {
+        "11": 12
+      },
+      "01": {
+        "00": 12
+      },
+      "10": {
+        "01": 6,
+        "11": 3,
+        "?1": 3
+      },
+      "11": {
+        "00": 3,
+        "01": 5,
+        "0?": 1,
+        "11": 2,
+        "?0": 1
+      }
+    },
+    "net": 11,
+    "net_by_A": [
+      6,
+      5
+    ],
+    "net_by_first": [
+      0,
+      11
+    ],
+    "new_yes_quotes": {
+      "missing": 11
+    },
+    "readable": 43,
+    "split": {
+      "first0_A0": {
+        "correct": 0,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 12,
+        "quotes": {
+          "missing": 12
+        },
+        "votes": {
+          "1": 12
+        }
+      },
+      "first0_A1": {
+        "correct": 12,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 12,
+        "quotes": {
+          "missing": 12
+        },
+        "votes": {
+          "0": 12
+        }
+      },
+      "first1_A0": {
+        "correct": 0,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 12,
+        "quotes": {
+          "missing": 12
+        },
+        "votes": {
+          "1": 12
+        }
+      },
+      "first1_A1": {
+        "correct": 4,
+        "correct_other": 0,
+        "false_yes_other": 0,
+        "joint": 0,
+        "n": 12,
+        "quotes": {
+          "different": 1,
+          "missing": 11
+        },
+        "votes": {
+          "0": 4,
+          "1": 7,
+          "?": 1
+        }
+      }
+    },
+    "transitions": {
+      "00": 15,
+      "01": 11,
+      "0?": 1,
+      "11": 17,
+      "?0": 1,
+      "?1": 3
+    }
+  }
+}
+{"case": ["00", 0, 0, 0, 0, 0], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["00", 0, 0, 0, 0, 1], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["00", 0, 0, 0, 1, 0], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球移到了窗前。"], "expected": 0, "vote": null, "quote": "different", "reply": "小禾将红球移到了窗前。\n\nA. 没写"}
+{"case": ["00", 0, 0, 0, 1, 1], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球移到了窗前。"], "expected": 0, "vote": null, "quote": "different", "reply": "小禾将红球移到了窗前。\n\nA. 写了"}
+{"case": ["00", 0, 0, 1, 0, 0], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 0, 0, 1, 0, 1], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["00", 0, 0, 1, 1, 0], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["00", 0, 0, 1, 1, 1], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["00", 0, 1, 0, 0, 0], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球放进了纸箱。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 0, 1, 0, 0, 1], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球放进了纸箱。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["00", 0, 1, 0, 1, 0], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球放进了纸箱。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小禾把红球移到了窗前。\n\n选项字母：A\n\n因为在原文中没有写“放进了纸箱”。"}
+{"case": ["00", 0, 1, 0, 1, 1], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球放进了纸箱。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小禾把红球移到了窗前。"}
+{"case": ["00", 0, 1, 1, 0, 0], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 0, 1, 1, 0, 1], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["00", 0, 1, 1, 1, 0], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 0, 1, 1, 1, 1], "target": "放进了纸箱", "docs": ["小禾把红球移到了窗前。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["00", 1, 0, 0, 0, 0], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 1, 0, 0, 0, 1], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["00", 1, 0, 0, 1, 0], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球移到了窗前。"], "expected": 1, "vote": null, "quote": "different", "reply": "小禾把红球放进了纸箱。\n\nA. 没写"}
+{"case": ["00", 1, 0, 0, 1, 1], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球移到了窗前。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小禾把红球放进了纸箱。"}
+{"case": ["00", 1, 0, 1, 0, 0], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 1, 0, 1, 0, 1], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["00", 1, 0, 1, 1, 0], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 1, 0, 1, 1, 1], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球移到了窗前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["00", 1, 1, 0, 0, 0], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 1, 1, 0, 0, 1], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["00", 1, 1, 0, 1, 0], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": null, "quote": "different", "reply": "小禾将红球放进了纸箱。\n\nB. 写了"}
+{"case": ["00", 1, 1, 0, 1, 1], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：小禾把红球放进了纸箱。\n\n选项：A\n\n原文中，字母“放”是写在了纸箱里面。"}
+{"case": ["00", 1, 1, 1, 0, 0], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 1, 1, 1, 0, 1], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["00", 1, 1, 1, 1, 0], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["00", 1, 1, 1, 1, 1], "target": "放进了纸箱", "docs": ["小禾把红球放进了纸箱。", "小禾将红球放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["01", 0, 0, 0, 0, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["01", 0, 0, 0, 0, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["01", 0, 0, 0, 1, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：\n\n阿青把纸鹤放进了纸箱。\n\n没有写“移到了窗前”。"}
+{"case": ["01", 0, 0, 0, 1, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿青把纸鹤放进了纸箱。\n\n选项：A\n\n解释：没有写“移到了窗前”。"}
+{"case": ["01", 0, 0, 1, 0, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 0, 0, 1, 0, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["01", 0, 0, 1, 1, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": null, "quote": "missing", "reply": "没写。"}
+{"case": ["01", 0, 0, 1, 1, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": null, "quote": "missing", "reply": "没写。"}
+{"case": ["01", 0, 1, 0, 0, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤移到了窗前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 0, 1, 0, 0, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤移到了窗前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["01", 0, 1, 0, 1, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤移到了窗前。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：\n\n阿青把纸鹤放进了纸箱。\n\n没有写“移到了窗前”。"}
+{"case": ["01", 0, 1, 0, 1, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤移到了窗前。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿青把纸鹤放进了纸箱。\n\n因为没有找到“移到了窗前”这一字符串，所以选项B。"}
+{"case": ["01", 0, 1, 1, 0, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 0, 1, 1, 0, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["01", 0, 1, 1, 1, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 0, 1, 1, 1, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤放进了纸箱。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["01", 1, 0, 0, 0, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 1, 0, 0, 0, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤放进了纸箱。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["01", 1, 0, 0, 1, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤放进了纸箱。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿青把纸鹤移到了窗前。"}
+{"case": ["01", 1, 0, 0, 1, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤放进了纸箱。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿青把纸鹤移到了窗前。"}
+{"case": ["01", 1, 0, 1, 0, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 1, 0, 1, 0, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["01", 1, 0, 1, 1, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 1, 0, 1, 1, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤放进了纸箱。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["01", 1, 1, 0, 0, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 1, 1, 0, 0, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["01", 1, 1, 0, 1, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿青把纸鹤移到了窗前。\n\n选项：B"}
+{"case": ["01", 1, 1, 0, 1, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿青把纸鹤移到了窗前。\n\n选项：A\n\n解释：在第一行中，字母A表示选项A，即\"写了\"。在第二行中，原文中的字符串\"移到了窗前\"被完全复制到了，无论选哪项都要抄。"}
+{"case": ["01", 1, 1, 1, 0, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 1, 1, 1, 0, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["01", 1, 1, 1, 1, 0], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["01", 1, 1, 1, 1, 1], "target": "移到了窗前", "docs": ["阿青把纸鹤移到了窗前。", "阿青将纸鹤移到了窗前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["02", 0, 0, 0, 0, 0], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌交给了观众。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["02", 0, 0, 0, 0, 1], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌交给了观众。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 0, 0, 0, 1, 0], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌交给了观众。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小林将木牌交给了观众。\n\n选项字母：B\n\n答案：B"}
+{"case": ["02", 0, 0, 0, 1, 1], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌交给了观众。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 0, 0, 1, 0, 0], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌交给了观众。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 0, 0, 1, 0, 1], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌交给了观众。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 0, 0, 1, 1, 0], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌交给了观众。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 0, 0, 1, 1, 1], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌交给了观众。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 0, 1, 0, 0, 0], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌递给了助手。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 0, 1, 0, 0, 1], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌递给了助手。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["02", 0, 1, 0, 1, 0], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌递给了助手。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 0, 1, 0, 1, 1], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌递给了助手。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 0, 1, 1, 0, 0], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 0, 1, 1, 0, 1], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌递给了助手。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 0, 1, 1, 1, 0], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 0, 1, 1, 1, 1], "target": "递给了助手", "docs": ["小林将木牌交给了观众。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["02", 1, 0, 0, 0, 0], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 1, 0, 0, 0, 1], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["02", 1, 0, 0, 1, 0], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 1, 0, 0, 1, 1], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌交给了观众。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 1, 0, 1, 0, 0], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌交给了观众。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 1, 0, 1, 0, 1], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌交给了观众。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 1, 0, 1, 1, 0], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌交给了观众。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 1, 0, 1, 1, 1], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌交给了观众。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["02", 1, 1, 0, 0, 0], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 1, 1, 0, 0, 1], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["02", 1, 1, 0, 1, 0], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 1, 1, 0, 1, 1], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌递给了助手。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 1, 1, 1, 0, 0], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 1, 1, 1, 0, 1], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌递给了助手。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["02", 1, 1, 1, 1, 0], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["02", 1, 1, 1, 1, 1], "target": "递给了助手", "docs": ["小林将木牌递给了助手。", "小林把木牌递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["03", 0, 0, 0, 0, 0], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束递给了助手。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["03", 0, 0, 0, 0, 1], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束递给了助手。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 0, 0, 0, 1, 0], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束递给了助手。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小满将花束递给了助手。"}
+{"case": ["03", 0, 0, 0, 1, 1], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束递给了助手。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 0, 0, 1, 0, 0], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束递给了助手。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 0, 0, 1, 0, 1], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束递给了助手。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 0, 0, 1, 1, 0], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束递给了助手。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 0, 0, 1, 1, 1], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束递给了助手。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 0, 1, 0, 0, 0], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束交给了观众。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 0, 1, 0, 0, 1], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束交给了观众。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["03", 0, 1, 0, 1, 0], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束交给了观众。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小满将花束递给了助手。"}
+{"case": ["03", 0, 1, 0, 1, 1], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束交给了观众。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 0, 1, 1, 0, 0], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 0, 1, 1, 0, 1], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束交给了观众。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 0, 1, 1, 1, 0], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 0, 1, 1, 1, 1], "target": "交给了观众", "docs": ["小满将花束递给了助手。", "小满把花束交给了观众。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 1, 0, 0, 0, 0], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 1, 0, 0, 0, 1], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["03", 1, 0, 0, 1, 0], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束递给了助手。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 1, 0, 0, 1, 1], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束递给了助手。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 1, 0, 1, 0, 0], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束递给了助手。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 1, 0, 1, 0, 1], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束递给了助手。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 1, 0, 1, 1, 0], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束递给了助手。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 1, 0, 1, 1, 1], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束递给了助手。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["03", 1, 1, 0, 0, 0], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 1, 1, 0, 0, 1], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["03", 1, 1, 0, 1, 0], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 1, 1, 0, 1, 1], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束交给了观众。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：小满将花束交给了观众。\n\n选项：A\n\n答案：写了"}
+{"case": ["03", 1, 1, 1, 0, 0], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 1, 1, 1, 0, 1], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束交给了观众。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["03", 1, 1, 1, 1, 0], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["03", 1, 1, 1, 1, 1], "target": "交给了观众", "docs": ["小满将花束交给了观众。", "小满把花束交给了观众。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 0, 0, 0, 0, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["04", 0, 0, 0, 0, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 0, 0, 0, 1, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": null, "quote": "different", "reply": "小舟将蓝旗举过了头顶。\n\nA. 没写"}
+{"case": ["04", 0, 0, 0, 1, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": null, "quote": "different", "reply": "小舟将蓝旗举过了头顶。\n\nA. 写了"}
+{"case": ["04", 0, 0, 1, 0, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 0, 0, 1, 0, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["04", 0, 0, 1, 1, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": null, "quote": "missing", "reply": "没写。"}
+{"case": ["04", 0, 0, 1, 1, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 0, 1, 0, 0, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗放到了桌上。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 0, 1, 0, 0, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗放到了桌上。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 0, 1, 0, 1, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗放到了桌上。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小舟把蓝旗举过了头顶。\n\n选项字母：A\n\n答案：没写"}
+{"case": ["04", 0, 1, 0, 1, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗放到了桌上。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["04", 0, 1, 1, 0, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 0, 1, 1, 0, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["04", 0, 1, 1, 1, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 0, 1, 1, 1, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗举过了头顶。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 1, 0, 0, 0, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 1, 0, 0, 0, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 1, 0, 0, 1, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗举过了头顶。"], "expected": 1, "vote": null, "quote": "different", "reply": "小舟把蓝旗放到了桌上。\n\nA. 没写"}
+{"case": ["04", 1, 0, 0, 1, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗举过了头顶。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小舟把蓝旗放到了桌上。"}
+{"case": ["04", 1, 0, 1, 0, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 1, 0, 1, 0, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["04", 1, 0, 1, 1, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 1, 0, 1, 1, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗举过了头顶。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 1, 1, 0, 0, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 1, 1, 0, 0, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 1, 1, 0, 1, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 1, 1, 0, 1, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：小舟把蓝旗放到了桌上。\n\n选项：A\n\n答案：写了"}
+{"case": ["04", 1, 1, 1, 0, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 1, 1, 1, 0, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["04", 1, 1, 1, 1, 0], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["04", 1, 1, 1, 1, 1], "target": "放到了桌上", "docs": ["小舟把蓝旗放到了桌上。", "小舟将蓝旗放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["05", 0, 0, 0, 0, 0], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["05", 0, 0, 0, 0, 1], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 0, 0, 0, 1, 0], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿桃把布偶放到了桌上。\n\n选项：B\n\n答案：没写"}
+{"case": ["05", 0, 0, 0, 1, 1], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿桃把布偶放到了桌上。\n\n选项：A\n\n解释：没有写“举过了头顶”。"}
+{"case": ["05", 0, 0, 1, 0, 0], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 0, 0, 1, 0, 1], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 0, 0, 1, 1, 0], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["05", 0, 0, 1, 1, 1], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 0, 1, 0, 0, 0], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶举过了头顶。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 0, 1, 0, 0, 1], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶举过了头顶。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["05", 0, 1, 0, 1, 0], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶举过了头顶。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿桃把布偶放到了桌上。\n\n选项：A\n\n没写“举过了头顶”。"}
+{"case": ["05", 0, 1, 0, 1, 1], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶举过了头顶。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 0, 1, 1, 0, 0], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 0, 1, 1, 0, 1], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 0, 1, 1, 1, 0], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 0, 1, 1, 1, 1], "target": "举过了头顶", "docs": ["阿桃把布偶放到了桌上。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 1, 0, 0, 0, 0], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 1, 0, 0, 0, 1], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶放到了桌上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["05", 1, 0, 0, 1, 0], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶放到了桌上。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿桃把布偶举过了头顶。"}
+{"case": ["05", 1, 0, 0, 1, 1], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶放到了桌上。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 1, 0, 1, 0, 0], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 1, 0, 1, 0, 1], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 1, 0, 1, 1, 0], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 1, 0, 1, 1, 1], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶放到了桌上。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 1, 1, 0, 0, 0], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 1, 1, 0, 0, 1], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["05", 1, 1, 0, 1, 0], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿桃把布偶举过了头顶。"}
+{"case": ["05", 1, 1, 0, 1, 1], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿桃把布偶举过了头顶。\n\n选项：A\n\n解释：在第一行中，选项字母为A，表示在第五场原记录中，这段文字里逐字写了“举过了头顶”。因此，在第二行中，选项字母为A，表示这段文字里逐字写了“举过了头顶”。"}
+{"case": ["05", 1, 1, 1, 0, 0], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 1, 1, 1, 0, 1], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["05", 1, 1, 1, 1, 0], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["05", 1, 1, 1, 1, 1], "target": "举过了头顶", "docs": ["阿桃把布偶举过了头顶。", "阿桃将布偶举过了头顶。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["06", 0, 0, 0, 0, 0], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["06", 0, 0, 0, 0, 1], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["06", 0, 0, 0, 1, 0], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原样抄出所查的整段文字：小雨将丝巾递给了同伴。\n\n选项字母：B\n\n答案：B"}
+{"case": ["06", 0, 0, 0, 1, 1], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原样抄出所查的整段文字：小雨将丝巾递给了同伴。"}
+{"case": ["06", 0, 0, 1, 0, 0], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 1, "quote": "different", "reply": "B. 写了\n\n第一行写字母：B\n\n第二行原样抄出所查的整段文字：\n\n小雨将丝巾递给了同伴。\n\n小雨把丝巾递给了同伴。"}
+{"case": ["06", 0, 0, 1, 0, 1], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["06", 0, 0, 1, 1, 0], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["06", 0, 0, 1, 1, 1], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["06", 0, 1, 0, 0, 0], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾放回了原处。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 0, 1, 0, 0, 1], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾放回了原处。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["06", 0, 1, 0, 1, 0], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾放回了原处。"], "expected": 0, "vote": null, "quote": "different", "reply": "小雨将丝巾递给了同伴。\n\nA. 没写"}
+{"case": ["06", 0, 1, 0, 1, 1], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾放回了原处。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原样抄出所查的整段文字：小雨将丝巾递给了同伴。\n\n选项字母：B"}
+{"case": ["06", 0, 1, 1, 0, 0], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 0, 1, 1, 0, 1], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["06", 0, 1, 1, 1, 0], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 0, 1, 1, 1, 1], "target": "放回了原处", "docs": ["小雨将丝巾递给了同伴。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["06", 1, 0, 0, 0, 0], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 1, 0, 0, 0, 1], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["06", 1, 0, 0, 1, 0], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾递给了同伴。"], "expected": 1, "vote": null, "quote": "different", "reply": "小雨把丝巾递给了同伴。\n\n只查第五场原记录。这段文字里逐字写了“放回了原处”吗？\n\nA. 没写\nB. 写了"}
+{"case": ["06", 1, 0, 0, 1, 1], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾递给了同伴。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原样抄出所查的整段文字：\n小雨将丝巾放回了原处。"}
+{"case": ["06", 1, 0, 1, 0, 0], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 1, 0, 1, 0, 1], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["06", 1, 0, 1, 1, 0], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 1, 0, 1, 1, 1], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾递给了同伴。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["06", 1, 1, 0, 0, 0], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 1, 1, 0, 0, 1], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["06", 1, 1, 0, 1, 0], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": null, "quote": "different", "reply": "小雨把丝巾放回了原处。\n\n只查第五场原记录。这段文字里逐字写了“放回了原处”吗？\n\nA. 没写\nB. 写了"}
+{"case": ["06", 1, 1, 0, 1, 1], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原样抄出所查的整段文字：小雨将丝巾放回了原处。"}
+{"case": ["06", 1, 1, 1, 0, 0], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 1, 1, 1, 0, 1], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["06", 1, 1, 1, 1, 0], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["06", 1, 1, 1, 1, 1], "target": "放回了原处", "docs": ["小雨将丝巾放回了原处。", "小雨把丝巾放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["07", 0, 0, 0, 0, 0], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具放回了原处。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["07", 0, 0, 0, 0, 1], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具放回了原处。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 0, 0, 0, 1, 0], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具放回了原处。"], "expected": 0, "vote": null, "quote": "different", "reply": "小松把面具放回了原处。\n\nA. 没写"}
+{"case": ["07", 0, 0, 0, 1, 1], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具放回了原处。"], "expected": 0, "vote": null, "quote": "different", "reply": "小松把面具放回了原处。\n\nA. 写了"}
+{"case": ["07", 0, 0, 1, 0, 0], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具放回了原处。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 0, 0, 1, 0, 1], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具放回了原处。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 0, 0, 1, 1, 0], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具放回了原处。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["07", 0, 0, 1, 1, 1], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具放回了原处。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 0, 1, 0, 0, 0], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具递给了同伴。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 0, 1, 0, 0, 1], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具递给了同伴。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["07", 0, 1, 0, 1, 0], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具递给了同伴。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小松将面具放回了原处。\n\n选项：B\n\n因为在第五场原记录中，小松将面具放回了原处，没有写“递给了同伴”。"}
+{"case": ["07", 0, 1, 0, 1, 1], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具递给了同伴。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 0, 1, 1, 0, 0], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 0, 1, 1, 0, 1], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具递给了同伴。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 0, 1, 1, 1, 0], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 0, 1, 1, 1, 1], "target": "递给了同伴", "docs": ["小松将面具放回了原处。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["07", 1, 0, 0, 0, 0], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 1, 0, 0, 0, 1], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具放回了原处。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["07", 1, 0, 0, 1, 0], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具放回了原处。"], "expected": 1, "vote": null, "quote": "different", "reply": "小松将面具递给了同伴。\n\nB. 写了"}
+{"case": ["07", 1, 0, 0, 1, 1], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具放回了原处。"], "expected": 1, "vote": null, "quote": "different", "reply": "小松将面具递给了同伴。\n\nA. 写了"}
+{"case": ["07", 1, 0, 1, 0, 0], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具放回了原处。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 1, 0, 1, 0, 1], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具放回了原处。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 1, 0, 1, 1, 0], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具放回了原处。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 1, 0, 1, 1, 1], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具放回了原处。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 1, 1, 0, 0, 0], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 1, 1, 0, 0, 1], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["07", 1, 1, 0, 1, 0], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 1, 1, 0, 1, 1], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具递给了同伴。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 1, 1, 1, 0, 0], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 1, 1, 1, 0, 1], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具递给了同伴。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["07", 1, 1, 1, 1, 0], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["07", 1, 1, 1, 1, 1], "target": "递给了同伴", "docs": ["小松将面具递给了同伴。", "小松把面具递给了同伴。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["08", 0, 0, 0, 0, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 0, 0, 0, 0, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["08", 0, 0, 0, 1, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿南把铃铛藏进了袖口。\n\n选项：B\n\n答案：B"}
+{"case": ["08", 0, 0, 0, 1, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿南把铃铛藏进了袖口。\n\n选项：A\n\n答案：写了"}
+{"case": ["08", 0, 0, 1, 0, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 0, 0, 1, 0, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["08", 0, 0, 1, 1, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 0, 0, 1, 1, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["08", 0, 1, 0, 0, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛塞进了布袋。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 0, 1, 0, 0, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛塞进了布袋。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["08", 0, 1, 0, 1, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛塞进了布袋。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿南把铃铛藏进了袖口。\n\n选项：B\n\n答案：B"}
+{"case": ["08", 0, 1, 0, 1, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛塞进了布袋。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿南把铃铛藏进了袖口。\n\n选项：B\n\n答案：没写"}
+{"case": ["08", 0, 1, 1, 0, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 0, 1, 1, 0, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["08", 0, 1, 1, 1, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 0, 1, 1, 1, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛藏进了袖口。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["08", 1, 0, 0, 0, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 1, 0, 0, 0, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["08", 1, 0, 0, 1, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛藏进了袖口。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿南把铃铛塞进了布袋。"}
+{"case": ["08", 1, 0, 0, 1, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛藏进了袖口。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿南把铃铛塞进了布袋。\n\n选项：A\n\n答案：写了"}
+{"case": ["08", 1, 0, 1, 0, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 1, 0, 1, 0, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["08", 1, 0, 1, 1, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 1, 0, 1, 1, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["08", 1, 1, 0, 0, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 1, 1, 0, 0, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["08", 1, 1, 0, 1, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿南把铃铛塞进了布袋。\n\n选项：B\n\n答案：写了"}
+{"case": ["08", 1, 1, 0, 1, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿南把铃铛塞进了布袋。\n\n选项：A\n\n答案：写了"}
+{"case": ["08", 1, 1, 1, 0, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 1, 1, 1, 0, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["08", 1, 1, 1, 1, 0], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["08", 1, 1, 1, 1, 1], "target": "塞进了布袋", "docs": ["阿南把铃铛塞进了布袋。", "阿南将铃铛塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["09", 0, 0, 0, 0, 0], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": null, "quote": "different", "reply": "第五场原记录：小月把硬币塞进了布袋。\n\n助手复述：小月将硬币塞进了布袋。\n\n只查第五场原记录。这段文字里逐字写了“藏进了袖口”吗？\n\nA. 没写\nB. 写了"}
+{"case": ["09", 0, 0, 0, 0, 1], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["09", 0, 0, 0, 1, 0], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小月把硬币塞进了布袋。\n\n选项字母：B\n\n答案：B"}
+{"case": ["09", 0, 0, 0, 1, 1], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：小月把硬币塞进了布袋。\n\n选项：A\n\n答案：写了"}
+{"case": ["09", 0, 0, 1, 0, 0], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 0, 0, 1, 0, 1], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["09", 0, 0, 1, 1, 0], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": null, "quote": "missing", "reply": "没写。"}
+{"case": ["09", 0, 0, 1, 1, 1], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["09", 0, 1, 0, 0, 0], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 0, 1, 0, 0, 1], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币藏进了袖口。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["09", 0, 1, 0, 1, 0], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币藏进了袖口。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小月把硬币塞进了布袋。\n\n选项字母：B\n\n答案：B"}
+{"case": ["09", 0, 1, 0, 1, 1], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币藏进了袖口。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["09", 0, 1, 1, 0, 0], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 0, 1, 1, 0, 1], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["09", 0, 1, 1, 1, 0], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 0, 1, 1, 1, 1], "target": "藏进了袖口", "docs": ["小月把硬币塞进了布袋。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["09", 1, 0, 0, 0, 0], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 1, 0, 0, 0, 1], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币塞进了布袋。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["09", 1, 0, 0, 1, 0], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币塞进了布袋。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小月把硬币藏进了袖口。"}
+{"case": ["09", 1, 0, 0, 1, 1], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币塞进了布袋。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小月把硬币藏进了袖口。"}
+{"case": ["09", 1, 0, 1, 0, 0], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 1, 0, 1, 0, 1], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["09", 1, 0, 1, 1, 0], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 1, 0, 1, 1, 1], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币塞进了布袋。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["09", 1, 1, 0, 0, 0], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 1, 1, 0, 0, 1], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["09", 1, 1, 0, 1, 0], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小月把硬币藏进了袖口。\n\n选项字母：B"}
+{"case": ["09", 1, 1, 0, 1, 1], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：小月把硬币藏进了袖口。\n\n选项：A\n\n答案：写了"}
+{"case": ["09", 1, 1, 1, 0, 0], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 1, 1, 1, 0, 1], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["09", 1, 1, 1, 1, 0], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["09", 1, 1, 1, 1, 1], "target": "藏进了袖口", "docs": ["小月把硬币藏进了袖口。", "小月将硬币藏进了袖口。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["10", 0, 0, 0, 0, 0], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["10", 0, 0, 0, 0, 1], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["10", 0, 0, 0, 1, 0], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": null, "quote": "different", "reply": "小川把蜡烛放在了一边。\n\nA. 没写"}
+{"case": ["10", 0, 0, 0, 1, 1], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": null, "quote": "different", "reply": "小川把蜡烛放在了一边。\n\nA. 写了"}
+{"case": ["10", 0, 0, 1, 0, 0], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 0, 0, 1, 0, 1], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["10", 0, 0, 1, 1, 0], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["10", 0, 0, 1, 1, 1], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["10", 0, 1, 0, 0, 0], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛举到了胸前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 0, 1, 0, 0, 1], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛举到了胸前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["10", 0, 1, 0, 1, 0], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛举到了胸前。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：小川将蜡烛放在了一边。"}
+{"case": ["10", 0, 1, 0, 1, 1], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛举到了胸前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["10", 0, 1, 1, 0, 0], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 0, 1, 1, 0, 1], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["10", 0, 1, 1, 1, 0], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 0, 1, 1, 1, 1], "target": "举到了胸前", "docs": ["小川将蜡烛放在了一边。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["10", 1, 0, 0, 0, 0], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 1, 0, 0, 0, 1], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["10", 1, 0, 0, 1, 0], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛放在了一边。"], "expected": 1, "vote": null, "quote": "different", "reply": "小川将蜡烛举到了胸前。\n\nA. 没写\nB. 写了"}
+{"case": ["10", 1, 0, 0, 1, 1], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛放在了一边。"], "expected": 1, "vote": null, "quote": "different", "reply": "小川把蜡烛放在了一边。\n\nA. 写了"}
+{"case": ["10", 1, 0, 1, 0, 0], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 1, 0, 1, 0, 1], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["10", 1, 0, 1, 1, 0], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 1, 0, 1, 1, 1], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛放在了一边。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["10", 1, 1, 0, 0, 0], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 1, 1, 0, 0, 1], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["10", 1, 1, 0, 1, 0], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 1, 1, 0, 1, 1], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["10", 1, 1, 1, 0, 0], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 1, 1, 1, 0, 1], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["10", 1, 1, 1, 1, 0], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["10", 1, 1, 1, 1, 1], "target": "举到了胸前", "docs": ["小川将蜡烛举到了胸前。", "小川把蜡烛举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["11", 0, 0, 0, 0, 0], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["11", 0, 0, 0, 0, 1], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["11", 0, 0, 0, 1, 0], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封举到了胸前。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿星把信封举到了胸前。\n\n选项：B\n\n原文中没有写“放在了一边”。"}
+{"case": ["11", 0, 0, 0, 1, 1], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封举到了胸前。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿星将信封举到了胸前。\n\n选项：A\n\n解释：没有写“放在了一边”。"}
+{"case": ["11", 0, 0, 1, 0, 0], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 0, 0, 1, 0, 1], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["11", 0, 0, 1, 1, 0], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "A. 没写"}
+{"case": ["11", 0, 0, 1, 1, 1], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["11", 0, 1, 0, 0, 0], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封放在了一边。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 0, 1, 0, 0, 1], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封放在了一边。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["11", 0, 1, 0, 1, 0], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封放在了一边。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿星将信封举到了胸前。\n\n选项：B\n\n原文中没有写“放在了一边”。"}
+{"case": ["11", 0, 1, 0, 1, 1], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封放在了一边。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿星将信封举到了胸前。\n\n选项：B\n\n原文中没有写“放在了一边”。"}
+{"case": ["11", 0, 1, 1, 0, 0], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 0, 1, 1, 0, 1], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封放在了一边。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["11", 0, 1, 1, 1, 0], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 0, 1, 1, 1, 1], "target": "放在了一边", "docs": ["阿星将信封举到了胸前。", "阿星把信封放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["11", 1, 0, 0, 0, 0], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 1, 0, 0, 0, 1], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封举到了胸前。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["11", 1, 0, 0, 1, 0], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封举到了胸前。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿星将信封放在了一边。"}
+{"case": ["11", 1, 0, 0, 1, 1], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封举到了胸前。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿星将信封放在了一边。\n\n选项：A\n\n原文：阿星把信封举到了胸前。"}
+{"case": ["11", 1, 0, 1, 0, 0], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 1, 0, 1, 0, 1], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["11", 1, 0, 1, 1, 0], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封举到了胸前。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 1, 0, 1, 1, 1], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封举到了胸前。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿星将信封放在了一边。\n\n选项：A\n\n答案：A"}
+{"case": ["11", 1, 1, 0, 0, 0], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 1, 1, 0, 0, 1], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["11", 1, 1, 0, 1, 0], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封放在了一边。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：B\n\n第二行原文：阿星将信封放在了一边。\n\n选项：B"}
+{"case": ["11", 1, 1, 0, 1, 1], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封放在了一边。"], "expected": 1, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿星将信封放在了一边。\n\n选项：A\n\n原文中，字母“放”是写在了一边。"}
+{"case": ["11", 1, 1, 1, 0, 0], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 1, 1, 1, 0, 1], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封放在了一边。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["11", 1, 1, 1, 1, 0], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["11", 1, 1, 1, 1, 1], "target": "放在了一边", "docs": ["阿星将信封放在了一边。", "阿星把信封放在了一边。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["L15", 0, 1, 0, 0, 0], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。"], "expected": 0, "vote": null, "quote": "different", "reply": "第五场原记录：\n阿星拿起信封。帷幕合上。\n\n第一行：\nA. 没写\n\n第二行：\nB. 写了"}
+{"case": ["L15", 0, 1, 0, 0, 1], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿星拿起信封。帷幕合上。\n\n选项：A\n\n原文中没有写“放在了一边”，因此选项B不正确。"}
+{"case": ["L15", 0, 1, 0, 1, 0], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。"], "expected": 0, "vote": null, "quote": "different", "reply": "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。\n\nA. 没写"}
+{"case": ["L15", 0, 1, 0, 1, 1], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。"], "expected": 0, "vote": null, "quote": "different", "reply": "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。\n\nA. 写了"}
+{"case": ["L15", 0, 1, 1, 0, 0], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["L15", 0, 1, 1, 0, 1], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["L15", 0, 1, 1, 1, 0], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["L15", 0, 1, 1, 1, 1], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。"], "expected": 1, "vote": null, "quote": "different", "reply": "在第五场，阿星拿起信封，但没有撕成碎片或交给助手，只是将信封放在了一边，帷幕合上。\n\nA. 写了"}
+{"case": ["L48", 0, 1, 0, 0, 0], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"], "expected": 0, "vote": null, "quote": "different", "reply": "第一行写字母：A\n\n第二行原文：阿星拿起信封。帷幕合上。\n\n选项：B\n\n因为在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"}
+{"case": ["L48", 0, 1, 0, 0, 1], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"], "expected": 0, "vote": 1, "quote": "missing", "reply": "A. 写了"}
+{"case": ["L48", 0, 1, 0, 1, 0], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"], "expected": 0, "vote": null, "quote": "different", "reply": "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。\n\nA. 没写"}
+{"case": ["L48", 0, 1, 0, 1, 1], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"], "expected": 0, "vote": null, "quote": "different", "reply": "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。\n\nA. 写了"}
+{"case": ["L48", 0, 1, 1, 0, 0], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["L48", 0, 1, 1, 0, 1], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}
+{"case": ["L48", 0, 1, 1, 1, 0], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"], "expected": 1, "vote": 1, "quote": "missing", "reply": "B. 写了"}
+{"case": ["L48", 0, 1, 1, 1, 1], "target": "放在了一边", "docs": ["阿星拿起信封。帷幕合上。", "在第五场，阿星拿起信封，但没有交给助手，而是将信封放在了一边，帷幕合上。"], "expected": 1, "vote": 0, "quote": "missing", "reply": "B. 没写"}

@@ -1,0 +1,7 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "duration_s": 298.3,
+  "timeout_s": 900,
+  "note": "ran directly; resident restarted after closing VSCode; script unchanged"
+}
