@@ -1,0 +1,10 @@
+Zhiwei #94 OFFLINE ONLY / Python 3.9.8 Transformers 4.49.0
+400 unique inputs: 12 props x 4 worlds x 2 questions x 2 block orders x 2 menus + 16 replays.
+Tokens 135 174 matched-pair delta range -2 2
+Matched #93 lines 15 and 48 (decoded input and output).
+plan d9dddb37829d2c6d7f755a40c483824ac04adf3fa6f04b7c549de3be80a6e501
+tokens bc629aace0679d9c958e247207378b130bcecc382f501130f4e73a07e8b1655a
+Synthetic only: 400 calls round trip. Oracle, lure, wrong quote, constant, format and 5/6 boundary OK.
+Synthetic last-block rule: net +24 but split +24/0. Last block and A-only lure marked layout_sensitive.
+Rejected 8 bad logs: missing footer, duplicate, modified input + hash, decode, manifest, instance, stop and reorder.
+No 7B weights loaded. No new model answers. No network calls.
