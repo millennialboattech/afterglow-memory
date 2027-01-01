@@ -192,6 +192,21 @@ The four herbs, for illustrative purposes only, can be tentatively associated wi
 
 Five-fold patterns appear in several biological, cultural, and musical systems, but this is suggestive rather than evidential. The cyclic group $C_5$ is the smallest prime-order cyclic structure over which two distinct traversal patterns ($+1$ and $+2$) can both cover all elements while producing different visitation orders.
 
+A more precise uniqueness statement follows from the set of four directed relations induced on $\mathbb{Z}_5$: for any single node, the relations `I generate' ($+1$), `generates me' ($-1$), `I restrain' ($+2$), and `restrains me' ($-2$) together satisfy
+\begin{equation}
+\{+1,-1,+2,-2\}=\mathbb{Z}_5\setminus\{0\},
+\end{equation}
+covering all other nodes with no repetition and no omission. This is impossible for $n=3$ (where generation and restraint are mutual inverses) and for $n=4$ (where steps $+2$ and $-2$ coincide); for $n\ge6$ the four relations leave some nodes unreached. Hence, under the requirement that these four relations be distinct and jointly cover the remaining nodes, $n=5$ is the sole admissible order.
+
+\textbf{Optimality theorem (added 2027, with L.Y.)}. For the normalized cyclic–regulatory model with total strength fixed to $1$ ($\alpha=\beta=1/2$), writing $L=\tfrac12(P+P^2)-I$ and letting $x$ denote the deviation from the uniform mean ($\mathbf 1^\top x=0$), the identity $P+P^2+P^3+P^4=J-I$ (with $J$ the all-ones matrix) gives
+\begin{equation}
+L+L^\top=\tfrac12(J-5I),
+\qquad\Rightarrow\qquad
+\frac{d}{dt}\|x\|^2=-\tfrac52\|x\|^2,
+\qquad\|x(t)\|=e^{-5t/4}\|x(0)\|.
+\end{equation}
+Every non-uniform deviation direction decays at the \emph{same} exponential rate $5/4$: there is no disproportionately fragile mode. For general $n$ under the same normalized budget, the $n-1$ non-uniform directions have mean decay rate $n/(n-1)$, and the slowest mode obeys $\gamma_{\min}\le n/(n-1)\le 5/4$ for $n\ge5$, with the equal-weight 5-node model attaining the upper bound. This is a conditional optimality result supporting the structural intuition behind Wu Xing; whether the human body actually realizes this dynamics remains an empirical question.
+
 \subsection{A Deeper Property: Universal Connectivity via Primality}
 
 A critical feature of $C_5$---apparently overlooked in prior discussions of Wu Xing---is that because 5 is prime, \textbf{every non-identity element is a generator of the entire group}. The four non-trivial elements $g^1$ (step $+1$), $g^2$ (step $+2$), $g^3$ (step $+3$), and $g^4$ (step $+4$) each traverse all five elements in a complete cycle, merely in different orders. This implies a universality condition:
