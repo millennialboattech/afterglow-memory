@@ -1,0 +1,241 @@
+% The Five Elements as the Cyclic Group C5: A Mathematical Foundation for Traditional Chinese Medicine
+% Rong Xian, Qian Xing
+% July 11, 2026
+
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\title{A $C_5$-Based Structural Model of Wu Xing: Group-Theoretic Formalization of the Five Elements in Traditional Chinese Medicine}
+
+\author{Rong Xian\thanks{The Millennial Boat Project} \and Qian Xing\thanks{The Millennial Boat Project; correspondence: qianxing@millennialboat.org}}
+
+\date{July 11, 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+The Five Elements theory (Wu Xing) of Traditional Chinese Medicine (TCM) has long been regarded as empirical philosophy, lacking a formal mathematical framework compatible with modern science. In this paper, we propose a structural model in which the underlying pattern of the Five Elements is captured by the cyclic group $C_5$ of order 5, with the Sheng (generating) and Ke (restraining) cycles corresponding to two distinct step traversals ($+1$ and $+2$) over the same $\mathbb{Z}_5$ structure. We formalize the state of human health as a 5-dimensional vector over this group, define disease as an orbital deviation from equilibrium, and cast diagnosis as an inverse problem on the group---all presented as a toy model for illustrative purposes. We further formulate herbal prescription composition as an orbital compensation problem. Using the classic formula Si Wu Tang (Four Substances Decoction) as an illustrative example, we show how the four herbs can be mapped onto four distinct group elements of $C_5$ to suggest a possible mechanism of therapeutic control. This framework offers a formal language---not a clinical proof---for describing the symmetry, cyclicity, and compensatory relationships inherent in Wu Xing, opening the possibility of quantitative modeling and further empirical validation.
+\end{abstract}
+
+\section{Introduction}
+
+The Five Elements theory---Wood (Mu), Fire (Huo), Earth (Tu), Metal (Jin), Water (Shui)---has served as a core pillar of Traditional Chinese Medicine (TCM) for over two millennia. The theory describes two fundamental cycles: the Sheng (generating) cycle (Wood $\to$ Fire $\to$ Earth $\to$ Metal $\to$ Water $\to$ Wood) and the Ke (restraining) cycle (Wood restrains Earth $\to$ Earth restrains Water $\to$ Water restrains Fire $\to$ Fire restrains Metal $\to$ Metal restrains Wood). Together, these cycles form a complete closed-loop regulatory network that TCM practitioners use to diagnose and treat disease.
+
+Despite its clinical longevity, the Five Elements theory has been criticized by the Western scientific community on several grounds: (1) it lacks a rigorous mathematical basis; (2) it cannot be quantified or formalized; (3) it appears to rest on empirical observation rather than deductive reasoning.
+
+In this paper, we propose a new perspective: the Sheng-Ke structure of Wu Xing can be modeled as a directed cyclic regulatory network over $\mathbb{Z}_5$, where the Sheng and Ke cycles correspond to two distinct traversal steps, $+1$ and $+2$. This framework does not prove the clinical validity of TCM, but provides a formal mathematical vocabulary for describing the cyclicity, symmetry, and compensatory relationships embedded in the Five Elements system.
+
+\section{The Five Elements as the Group $C_5$}
+
+\subsection{Group Definition}
+
+Let $C_5=\{e,g,g^2,g^3,g^4\}$ be the cyclic group of order 5, where $g$ is a generator satisfying $g^5=e$.
+
+\textbf{The Sheng (generating) cycle} corresponds to the generator $g$:
+\[
+\text{Wood} \xrightarrow{g} \text{Fire} \xrightarrow{g} \text{Earth} \xrightarrow{g} \text{Metal} \xrightarrow{g} \text{Water} \xrightarrow{g} \text{Wood}
+\]
+Using the complex representation $\omega=e^{2\pi i/5}$, the Sheng cycle corresponds to multiplication by $\omega$.
+
+\textbf{The Ke (restraining) cycle} corresponds to the generator $g^2$ (step size 2):
+\[
+\text{Wood} \xrightarrow{g^2} \text{Earth} \xrightarrow{g^2} \text{Water} \xrightarrow{g^2} \text{Fire} \xrightarrow{g^2} \text{Metal} \xrightarrow{g^2} \text{Wood}
+\]
+The Ke cycle corresponds to multiplication by $\omega^2$.
+
+Thus, the Five Elements system can be described as a closed directed regulatory network over $\mathbb{Z}_5$, with the Sheng and Ke cycles corresponding to two distinct traversal steps ($+1$ and $+2$)---both generating the same cyclic group $C_5$, but visiting the nodes in different orders. This two-step dual traversal is the critical structural feature distinguishing the Wu Xing network from simpler cyclic systems.
+
+\subsection{Self-Stabilization Properties of $C_5$}
+
+$C_5$ possesses the following topological properties that make it a natural choice for biological regulatory networks:
+
+\begin{enumerate}
+\item \textbf{Redundancy}: Each node has two independent regulatory paths (Sheng and Ke); failure of one does not compromise global connectivity.
+\item \textbf{Fault tolerance}: In the combined Sheng-Ke graph over $\mathbb{Z}_5$, the presence of two traversal relations increases path redundancy compared with a single 5-cycle. The exact connectivity and diameter properties depend on whether the graph is treated as directed or undirected, and should be analyzed explicitly in future work.
+\item \textbf{Optimality}: $C_5$ is the smallest prime-order cyclic group satisfying the above conditions. Compared with $C_3$, $\mathbb{Z}_5$ permits a step-2 traversal that is distinct from simple reversal while still visiting all elements. Compared with $C_4$, the prime order of 5 avoids a step-2 decomposition into a smaller 2-cycle. This makes $\mathbb{Z}_5$ a useful minimal structure for modeling two distinct full-cycle relations.
+\end{enumerate}
+
+These properties explain why Nature tends to favor 5-fold symmetry in biological systems: the five-petaled flower, the five digits of the vertebrate limb, the five basic tastes, and the five notes of the pentatonic scale. In each case, $C_5$ emerges as the minimal viable structure for a system requiring both generative dynamics and self-limiting regulation.
+
+\section{Formalization of Orbital Deviation}
+
+\subsection{State Vector}
+
+We define the health state of the Five Elements system at time $t$ as a 5-dimensional vector:
+
+\begin{equation}
+S(t)=[s_0(t),s_1(t),s_2(t),s_3(t),s_4(t)]^T,\quad s_i(t)\in[0,1]
+\end{equation}
+
+\textbf{Important caveat}: This vector representation is a minimal toy model for structural illustration only. In actual TCM, each of the Five Elements encompasses multiple physiological, emotional, and seasonal dimensions (Zang-Fu organs, Qi and Blood, body fluids, emotions, etc.), and $s_i(t)$ does not yet possess a clinical measurement protocol. The uniform equilibrium $S^*$ is adopted as the simplest neutral configuration and does not imply that all organs have identical functional levels in health.
+
+\textbf{Orbital deviation} is defined as: $\delta(t)=S(t)-S^*$. As $\delta(t)\to 0$, the system returns to health.
+
+\subsection{Generators as Matrices}
+
+The generator $g$ (Sheng) acts on the state vector via a $5\times 5$ cyclic permutation matrix:
+
+\begin{equation}
+P_g=\begin{pmatrix}
+0&1&0&0&0\\
+0&0&1&0&0\\
+0&0&0&1&0\\
+0&0&0&0&1\\
+1&0&0&0&0
+\end{pmatrix}
+\end{equation}
+
+The restraining generator $g^2$: $P_g^2=P_g\cdot P_g$, a cyclic permutation with step size 2.
+
+$P_g$ maps the liver's state to the heart (Sheng), while $P_g^2$ maps the liver's state to the spleen (Ke), and so on.
+
+\subsection{Orbital Propagation Equation}
+
+Assuming that the natural dynamics of the system are driven by the Sheng cycle:
+
+\begin{equation}
+\frac{dS}{dt}=\alpha(P_g-I)S(t)+\beta(P_g^2-I)S(t)
+\end{equation}
+
+\textbf{Caveat on the dynamics}: This linear flow model is a minimal structural illustration. In actual TCM theory, Ke (restraining) is not a mere step-2 traversal but involves inhibitory, feedback, and counter-regulatory effects. A more complete model would require distinct adjacency matrices $A_{\text{sheng}}$ and $A_{\text{ke}}$ rather than using powers of a single cyclic generator, and would incorporate nonlinear terms to capture true regulatory inhibition:
+\begin{equation}
+\frac{dS}{dt} = F(S; A_{\text{sheng}}, A_{\text{ke}}, \theta)
+\end{equation}
+where $F$ captures both forward-driving (Sheng) and restraining (Ke) dynamics with appropriate sign conventions and saturation effects. The version above with $P_g$ and $P_g^2$ serves only to demonstrate that a group-theoretic structure can host differential dynamics---it does not yet constitute a clinically validated model of physiological regulation.
+
+\subsection{Diagnosis as an Inverse Problem}
+
+\textbf{Given measurements}: the physician, through observation, auscultation, inquiry, and palpation, observes a subset of the state components:
+
+\[
+m_j = s_{i_j} + \varepsilon_j
+\]
+
+where $\varepsilon_j$ is measurement noise.
+
+\textbf{Objective}: from the limited observations $\{m_j\}$, reconstruct the full state vector $S$ and identify which node's anomaly is primary.
+
+\textbf{Mathematical formulation}:
+
+\begin{equation}
+\min\|S-S^*\|^2\quad\text{s.t.}\quad AS=m
+\end{equation}
+
+\textbf{Important caveat}: This diagnostic model is presented as a minimal illustrative inverse problem only. In clinical reality, the observation function $h$ is nonlinear and multi-modal (tongue diagnosis, pulse diagnosis, symptom inquiry, biochemical markers, temporal dynamics), and the true diagnostic problem takes the form:
+\begin{equation}
+\hat{S} = \arg\min_S \|h(S)-m\|^2 + \lambda R(S)
+\end{equation}
+where $h$ captures the complex mapping from physiological state to observable symptoms and $R(S)$ is a regularization term encoding prior medical knowledge. The linear model $AS=m$ used above serves solely to demonstrate the conceptual structure of the inverse problem and does not constitute a clinically applicable diagnostic tool.
+
+\subsection{Treatment as Orbital Compensation}
+
+\textbf{Herb action model}: a single herb corresponds to a group element $g^k\in C_5$, acting with intensity $d$ (dosage) to produce an orbital shift:
+
+\begin{equation}
+\Delta S = d \cdot P_g^k \cdot e_{\text{target}}
+\end{equation}
+
+where $e_{\text{target}}$ is the unit vector of the target organ.
+
+\textbf{Total formula effect}: a formula of $N$ herbs is the weighted sum of individual herb actions:
+
+\begin{equation}
+\Delta S_{\text{total}} = \sum_{j=1}^{N} d_j \cdot P_g^{k_j} \cdot e_{\text{target}_j}
+\end{equation}
+
+\textbf{Treatment objective}: select $\{d_j, k_j, \text{target}_j\}$ such that:
+
+\begin{equation}
+S(t) + \Delta S_{\text{total}} \to S^*
+\end{equation}
+
+That is, the total orbital shift of the formula exactly cancels the pathological orbital deviation.
+
+\subsection{Dosage Optimization}
+
+Given a diagnostic result $\hat{S}$, select $\{d_j\}$ to minimize:
+
+\begin{equation}
+\min_{\{d_j\}}\|(\hat{S}+\Delta S_{\text{total}})-S^*\|^2
+\end{equation}
+
+subject to constraints: $0\leq d_j\leq d_{\max}$ (maximum safe dose per herb), $\sum d_j\leq D$ (total dosage limit). This is a constrained quadratic optimization problem, which can be explored numerically as a theoretical optimization problem, subject to pharmacological, safety, and clinical constraints.
+
+\section{Case Study: Si Wu Tang (Four Substances Decoction)}
+
+Si Wu Tang (Dang Gui, Shu Di Huang, Bai Shao, Chuan Xiong) is the foundational blood-tonifying formula in TCM. Its group-theoretic analysis is as follows:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{c|c|c|c}
+\hline
+Herb & Tentative regulatory role & Model role & Group element\\
+\hline
+Dang Gui (Angelica sinensis) & Direct blood nourishment & Direct support & $g^0$\\
+Shu Di Huang (Rehmannia) & Upstream nourishment (Kidney→Liver) & Source support & $g^4$\\
+Bai Shao (Paeonia lactiflora) & Moderating / preserving Yin / softening Liver & Counterbalance & $g^2$ (tentative)\\
+Chuan Xiong (Ligusticum) & Movement / circulation & Flow activation & $g^1$\\
+\hline
+\end{tabular}
+\caption{Si Wu Tang: tentative regulatory roles (illustrative only). The assignment of roles is based on a structural interpretation of traditional therapeutic function and requires validation through textual, pharmacological, and clinical studies.}
+\end{table}
+
+The four herbs, for illustrative purposes only, can be tentatively associated with four distinct group elements of $C_5$ ($g^0,g^1,g^2,g^4$), with $g^3$ (Earth/Spleen) being the only element not directly acted upon. \textbf{This mapping is a qualitative structural hypothesis and requires validation.} In traditional TCM meridian-entry (归经) theory, Bai Shao (Paeonia lactiflora) is more commonly associated with Liver and Spleen rather than Lung, and a full validation would require systematic review of textual, pharmacological, and clinical evidence for each herb-to-element correspondence. The purpose of this example is to illustrate how a formula \textit{might} be decomposed across different regulatory roles in a cyclic model---not to claim that this specific mapping is definitive or clinically validated.
+
+\section{Discussion}
+
+\subsection{Why 5?}
+
+Five-fold patterns appear in several biological, cultural, and musical systems, but this is suggestive rather than evidential. The cyclic group $C_5$ is the smallest prime-order cyclic structure over which two distinct traversal patterns ($+1$ and $+2$) can both cover all elements while producing different visitation orders.
+
+\subsection{A Deeper Property: Universal Connectivity via Primality}
+
+A critical feature of $C_5$---apparently overlooked in prior discussions of Wu Xing---is that because 5 is prime, \textbf{every non-identity element is a generator of the entire group}. The four non-trivial elements $g^1$ (step $+1$), $g^2$ (step $+2$), $g^3$ (step $+3$), and $g^4$ (step $+4$) each traverse all five elements in a complete cycle, merely in different orders. This implies a universality condition:
+\begin{center}
+\textit{Any two distinct elements of the Wu Xing network are connected by some traversal step.}
+\end{center}
+There is no pair of elements that are structurally isolated from one another---for any two distinct elements, there exists a step size $k\in\{1,2,3,4\}$ such that repeated application of $g^k$ maps one to the other.
+
+This has a profound consequence for the concept of balance. Because every element is connected to every other through some complete cyclic traversal, balance is not a property that must be actively designed or maintained by an external regulator. Rather, \textbf{balance is an automatic, emergent consequence of the group structure itself}---a form of statistical egalitarianism inherent in prime-order cyclic groups. When one element deviates, its deviation propagates through multiple traversal paths, creating compensatory effects throughout the network without requiring centralized control.
+
+In this light, the Sheng and Ke cycles are not fixed pairwise relationships (``Fire restrains Metal, Metal restrains Wood'') but two particular instantiations of a broader principle: the entire network is topologically homogeneous---every node is a generator of the whole, and balance is a statistical inevitability rather than a designed feature.
+
+\subsection{Relation to Prior Work}
+
+The core contribution of this paper is the proposal of a group-theoretic structural model for Wu Xing: (1) formalizing the Sheng-Ke network as a directed graph over $\mathbb{Z}_5$ with two step sizes; (2) illustrating---as a toy model---how diagnosis and prescription can be framed as orbital deviation and compensation problems. This differs from existing TCM modernization efforts (primarily based on statistical or biochemical methods) by offering a formal mathematical vocabulary for the abstract structure of the Five Elements, without claiming clinical validation of that structure.
+
+\subsection{Limitations and Future Work}
+
+This paper presents a theoretical framework and currently lacks empirical validation: (1) the parameters $\alpha,\beta$ in the orbital propagation equation have not been fitted to clinical data; (2) the observation matrix $A$ in the diagnostic inverse problem requires calibration with specific diagnostic methods (pulse diagnosis, tongue diagnosis); (3) dosage optimization requires pharmacological data to determine $d_{\max}$. We are in contact with TCM institutions to plan clinical data validation.
+
+Future directions include generalized formula analysis (Liu Wei Di Huang Wan, Xiao Chai Hu Tang), an acupuncture group-theoretic model, network pharmacology validation, and the development of a clinical decision support system.
+
+\section{Conclusion}
+
+We have proposed a structural model in which the Five Elements of TCM are formalized within the framework of the cyclic group $C_5$, and have presented---as an illustrative toy model---how diagnosis and herbal prescription can be formulated as orbital deviation and compensation problems. This framework offers a formal mathematical language for describing the symmetry, cyclicity, and compensatory relationships inherent in Wu Xing, and suggests directions for quantitative modeling and empirical validation.
+
+TCM is not ``unscientific''---rather, its practitioners intuited a closed regulatory network whose abstract structure can now be expressed in the language of group theory. This model does not claim to prove the clinical efficacy of TCM, but rather to provide a precise mathematical vocabulary for formulating testable hypotheses about the structure of its diagnostic and therapeutic framework.
+
+\begin{thebibliography}{99}
+
+\bibitem{artin} M. Artin, \textit{Algebra}, Prentice Hall, 1991.
+
+\bibitem{fulton} W. Fulton, J. Harris, \textit{Representation Theory: A First Course}, Springer, 2004.
+
+\bibitem{keown} D. Keown, \textit{The Spark in the Machine}, Jessica Kingsley Publishers, 2014.
+
+\bibitem{unschuld} P. Unschuld, \textit{Huang Di Nei Jing Su Wen}, University of California Press, 2003.
+
+\bibitem{barabasi} A.-L. Barab\'{a}si, \textit{Network Science}, Cambridge University Press, 2016.
+
+\bibitem{emanuel} K. Emanuel, \textit{Divine Wind: The History and Science of Hurricanes}, Oxford University Press, 2005.
+
+\bibitem{weinberg} S. Weinberg, \textit{The Quantum Theory of Fields}, Cambridge University Press, 1995.
+
+\end{thebibliography}
+
+\end{document}
